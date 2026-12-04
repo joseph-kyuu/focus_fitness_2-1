@@ -1,0 +1,99 @@
+$utilities: map-merge(
+  $utilities,
+  (
+    "font-size": (
+      property: font-size,
+      class: fs,
+      values: $font-sizes,
+      responsive: true,
+    ),
+    "line-height": (
+      property: line-height,
+      class: lh,
+      values: $line-height,
+    ),
+    "letter-spacing": (
+      property: letter-spacing,
+      class: ls,
+      values: $letter-spacing,
+    ),
+    // "max-width": (
+    //   property: max-width,
+    //   class: mw,
+    //   values: $max-width,
+    //   responsive: true,
+    // ),
+    // "min-width": (
+    //   property: min-width,
+    //   class: min-w,
+    //   values: $min-width,
+    //   responsive: true,
+    // ),
+    // "max-height": (
+    //   property: max-height,
+    //   class: mh,
+    //   values: $max-height,
+    //   responsive: true,
+    // ),
+    // "min-height": (
+    //   property: min-height,
+    //   class: min-h,
+    //   values: $min-height,
+    //   responsive: true,
+    // ),
+    // "rounded": (
+    //   property: border-radius,
+    //   class: rounded,
+    //   values: $radius,
+    //   responsive: true,
+    // ),
+    // "rounded-top": (
+    //   property: border-top-left-radius border-top-right-radius,
+    //   class: rounded-top,
+    //   values: $radius,
+    //   responsive: true,
+    // ),
+    // "rounded-end": (
+    //   property: border-top-right-radius border-bottom-right-radius,
+    //   class: rounded-end,
+    //   values: $radius,
+    //   responsive: true,
+    // ),
+    // "rounded-bottom": (
+    //   property: border-bottom-right-radius border-bottom-left-radius,
+    //   class: rounded-bottom,
+    //   values: $radius,
+    //   responsive: true,
+    // ),
+    // "rounded-start": (
+    //   property: border-bottom-left-radius border-top-left-radius,
+    //   class: rounded-start,
+    //   values: $radius,
+    //   responsive: true,
+    // ),
+    // "rounded-top-start": (
+    //   property: border-top-left-radius,
+    //   class: rounded-top-start,
+    //   values: $radius,
+    //   responsive: true,
+    // ),
+    // "rounded-top-end": (
+    //   property: border-top-right-radius,
+    //   class: rounded-top-end,
+    //   values: $radius,
+    //   responsive: true,
+    // ),
+    // "rounded-bottom-start": (
+    //   property: border-bottom-left-radius,
+    //   class: rounded-bottom-start,
+    //   values: $radius,
+    //   responsive: true,
+    // ),
+    // "rounded-bottom-end": (
+    //   property: border-bottom-right-radius,
+    //   class: rounded-bottom-end,
+    //   values: $radius,
+    //   responsive: true,
+     // ),
+  )
+);

@@ -1,0 +1,299 @@
+/* 
+  ===============
+  !!!!! BS5 Options !!!!!
+  ===============
+*/
+
+// 關閉 響應式字體
+$enable-rfs: false;
+
+// 關閉 !important
+$enable-important-utilities: false;
+
+// 開啟負值 margin
+$enable-negative-margins: true;
+
+// $font-size-base,因為這裡就要先用到，所以需要先設定
+$font-size-base: 1rem;
+
+// $spacer,因為這裡就要先用到，所以需要先設定
+$spacer-base: 1rem;
+
+// $radius
+$radius-base: 1rem;
+
+/* 
+  ===============
+  !!!!! font-family !!!!!
+  ===============
+*/
+
+$font-family-sans-serif:
+  "Noto Sans",
+  system-ui,
+  -apple-system,
+  "Segoe UI",
+  sans-serif;
+
+/* 
+  ===============
+  !!!!! color !!!!!
+  ===============
+*/
+
+/*
+===========
+Primary
+===========
+*/
+$primary-50: #ffffe4;
+$primary-100: #fdffc4;
+$primary-200: #faff90;
+$primary-300: #f1ff50;
+$primary-400: #e1ff00;
+$primary-500: #c5e600;
+$primary-600: #99b800;
+$primary-700: #738b00;
+$primary-800: #5b6d07;
+$primary-900: #4c5c0b;
+$primary-950: #283400;
+
+/*
+===========
+Secondary
+===========
+*/
+$secondary-50: #f7f7ee;
+$secondary-100: #ededda;
+$secondary-200: #dddeb8;
+$secondary-300: #c5c88e;
+$secondary-400: #acb16a;
+$secondary-500: #90964c;
+$secondary-600: #6b7137;
+$secondary-700: #575c2f;
+$secondary-800: #464a2a;
+$secondary-900: #3d4027;
+$secondary-950: #1f2211;
+
+/*
+===========
+Blue
+===========
+*/
+$blue-600: #31374d;
+$blue-700: #292d43;
+$blue-800: #1c202d;
+$blue-900: #171a29;
+
+/*
+===========
+Grey
+===========
+*/
+$grey-0: #ffffff;
+$grey-50: #f2f2f2;
+$grey-100: #dbdbdb;
+$grey-200: #c4c4c4;
+$grey-300: #adadad;
+$grey-400: #969696;
+$grey-500: #808080;
+$grey-600: #666666;
+$grey-700: #4d4d4d;
+$grey-800: #333333;
+$grey-900: #1a1a1a;
+$grey-1000: #000000;
+
+/*
+===========
+Alert / Success
+===========
+*/
+$alert-success-light: #eafddf;
+$alert-success-normal: #5fdd5a;
+$alert-success-dark: #2d9f3c;
+
+/*
+===========
+Alert / Warning
+===========
+*/
+$alert-warning-light: #fff9d0;
+$alert-warning-normal: #ffd416;
+$alert-warning-dark: #cc8e00;
+
+/*
+===========
+Text
+===========
+*/
+$text-primay: #f3f4ef;
+$text-secondary: #c4c4c4;
+$text-muted: #c4c4c4;
+
+/* 
+  ===============
+  !!!!! font-size !!!!!
+  ===============
+*/
+// $h1-font-size:40px
+// $h2-font-size:32px
+// $h3-font-size:28px
+// $h4-font-size:24px
+// $h5-font-size:20px
+// $h6-font-size:16px
+$fs-7: $font-size-base * 0.75; // 12px
+$fs-8: $font-size-base * 0.875; // 14px
+$fs-9: $font-size-base * 1.125; // 18px
+$fs-10: $font-size-base * 4.5; // 72px
+
+/*
+===========
+!!!!! font-weight !!!!!
+===========
+*/
+// btn的font-weight要用到，所以需要先設定
+$font-weight-lighter: lighter;
+$font-weight-light: 300;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+$font-weight-bolder: bolder;
+
+/* 
+  ===============
+  !!!!! line height !!!!!
+  ===============
+*/
+$line-height-base: 1.5;
+$line-height-sm: 1.25;
+$line-height-lg: 2;
+$line-height-md: 1.2;
+
+/* 
+  ===============
+  !!!!! spacing !!!!!
+  ===============
+*/
+// 0: 0,
+// 1: $spacer * .25, 50px
+// 2: $spacer * .5, 8px
+// 3: $spacer, 16px
+// 4: $spacer * 1.5, 24px
+// 5: $spacer * 3, 48px
+// 4px
+$spacer-6: $spacer-base * 0.25;
+// 12px
+$spacer-7: $spacer-base * 0.75;
+// 20px
+$spacer-8: $spacer-base * 1.25;
+// 32px
+$spacer-9: $spacer-base * 2;
+// 40px
+$spacer-10: $spacer-base * 2.5;
+// 56px
+$spacer-11: $spacer-base * 3.5;
+// 64px
+$spacer-12: $spacer-base * 4;
+
+/* 
+  ===============
+  !!!!! letter spacing !!!!!
+  ===============
+*/
+$letter-sapcing-5: 0.05em;
+
+/*
+===========
+!!!!! radius !!!!!
+===========
+*/
+
+// 6px
+$border-radius: $radius-base * 0.375;
+// 4px
+$border-radius-sm: $radius-base * 0.25;
+// 8px
+$border-radius-lg: $radius-base * 0.5;
+// 16px
+$border-radius-xl: $radius-base * 1;
+// 32px
+$border-radius-xxl: $radius-base * 2;
+// pill
+$border-radius-pill: $radius-base * 50;
+// 12px
+$border-radius-24: $radius-base * 0.75;
+
+/* 
+  ===============
+  !!!!! btn !!!!!
+  ===============
+*/
+
+/*
+===========
+size
+===========
+*/
+$input-btn-padding-y: $spacer-base * 0.5; // 8px
+$input-btn-padding-x: 1.5; // 24px
+
+$input-btn-padding-y-sm: $spacer-base * 0.5; // 8px
+$input-btn-padding-x-sm: $spacer-base; // 16px
+
+$input-btn-padding-y-lg: $spacer-base; // 16px
+$input-btn-padding-x-lg: $spacer-base * 2.5; // 40px
+
+/*
+===========
+font
+===========
+*/
+$btn-font-size: $font-size-base; // 16px
+$btn-font-size-sm: $font-size-base * 0.75; // 12px
+$btn-font-size-lg: $font-size-base * 1.125; // 18px
+$btn-font-weight: $font-weight-bold; // bold
+
+/*
+===========
+radius
+===========
+*/
+$btn-border-radius: $radius-base * 0.75; // 12px
+$btn-border-radius-sm: $radius-base * 0.25; // 4px
+$btn-border-radius-lg: $radius-base * 0.75; //12px
+
+/* 
+  ===============
+  !!!!! form !!!!!
+  ===============
+*/
+
+/*
+===========
+bg
+===========
+*/
+$input-bg: transparent;
+
+/*
+===========
+disabled
+===========
+*/
+$input-disabled-bg: transparent;
+$input-disabled-border-color: $grey-600;
+
+/*
+===========
+radius
+===========
+*/
+$input-border-radius: $radius-base * 0.25;
+
+/*
+===========
+placeholder-color
+===========
+*/
+$input-placeholder-color: $grey-300;

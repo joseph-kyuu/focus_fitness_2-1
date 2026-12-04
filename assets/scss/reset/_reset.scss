@@ -1,0 +1,38 @@
+body {
+  font-family: "Noto Sans", sans-serif;
+  line-height: $line-height-base;
+  color: $text-primay;
+  letter-spacing: $letter-sapcing-5;
+  background-color: $blue-900;
+}
+
+a {
+  text-decoration: none;
+  display: inline-block;
+  color: $text-primay;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol {
+  margin: 0;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
