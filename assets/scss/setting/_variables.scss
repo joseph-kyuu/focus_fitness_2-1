@@ -57,6 +57,7 @@ $primary-700: #738b00;
 $primary-800: #5b6d07;
 $primary-900: #4c5c0b;
 $primary-950: #283400;
+$primary-400-o50: rgba(225, 255, 0, 0.5);
 
 /*
 ===========
@@ -195,6 +196,10 @@ $spacer-10: $spacer-base * 2.5;
 $spacer-11: $spacer-base * 3.5;
 // 64px
 $spacer-12: $spacer-base * 4;
+// 390px
+$spacer-13: $spacer-base * 24.375;
+// 265px
+$spacer-14: $spacer-base * 16.5625;
 
 /* 
   ===============

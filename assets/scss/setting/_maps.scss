@@ -16,6 +16,7 @@ Primary
     "primary-800": $primary-800,
     "primary-900": $primary-900,
     "primary-950": $primary-950,
+    "primary-400-o50": $primary-400-o50,
 
     /*
 ===========
@@ -88,14 +89,14 @@ $font-sizes: map-merge(
     // $h4-font-size:24px
     // $h5-font-size:20px
     // $h6-font-size:16px
-    7: $fs-7,
     // 12px
-    8: $fs-8,
+    7: $fs-7,
     // 14px
-    9: $fs-9,
+    8: $fs-8,
     // 18px
-    10: $fs-10,
+    9: $fs-9,
     // 72px
+    10: $fs-10
   )
 );
 
@@ -121,7 +122,11 @@ $spacers: map-merge(
     // 56px
     11: $spacer-11,
     // 64px
-    12: $spacer-12
+    12: $spacer-12,
+    // 390px
+    13: $spacer-13,
+    // 265px
+    14: $spacer-14
   )
 );
 
