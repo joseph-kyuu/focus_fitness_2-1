@@ -8,7 +8,27 @@
   </head>
   <body>
     <%- include('./layout/header'); -%>
-    <section class="pt-13 pb-10 bg-1">
+    <section class="pt-13 pb-10 bg-1 position-relative">
+      <!-- 上下頁按鈕 -->
+      <button
+        class="btn btn-primary-50-o20-custom py-10 px-7 rounded-top-start-0 rounded-bottom-start-0 position-absolute top-50 start-0 translate-middle-y"
+      >
+        <img
+          src="../assets/images/ic_chevron_left.png"
+          alt="上一頁按鈕"
+          title="上一頁按鈕"
+        />
+      </button>
+      <button
+        class="btn btn-primary-50-o20-custom py-10 px-7 rounded-top-end-0 rounded-bottom-end-0 position-absolute top-50 end-0 translate-middle-y"
+      >
+        <img
+          src="../assets/images/ic_chevron_right.png"
+          alt="下一頁按鈕"
+          title="下一頁按鈕"
+        />
+      </button>
+
       <div class="container">
         <!-- 標題、副標、標語、CTA -->
         <div class="mb-14">
