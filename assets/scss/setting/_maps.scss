@@ -131,7 +131,11 @@ $spacers: map-merge(
     // 25px
     15: $spacer-15,
     // 10px
-    16: $spacer-16
+    16: $spacer-16,
+    // 80px
+    17: $spacer-17,
+    // 102px
+    18: $spacer-18
   )
 );
 
@@ -156,4 +160,16 @@ $line-height: (
 // BS5 沒有 maps
 $letter-spacing: (
   5: $letter-sapcing-5,
+);
+
+/*
+===========
+!!!!! max-width !!!!!
+===========
+*/
+// BS5 沒有 maps
+$max-width: (
+  100: $max-width-100,
+  // 240px
+  1: $max-width-240,
 );

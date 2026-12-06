@@ -207,6 +207,10 @@ $spacer-14: $spacer-base * 16.5625;
 $spacer-15: $spacer-base * 1.5625;
 // 10px
 $spacer-16: $spacer-base * 0.625;
+// 80px
+$spacer-17: $spacer-base * 5;
+// 102px
+$spacer-18: $spacer-base * 6.375;
 
 /* 
   ===============
@@ -248,7 +252,7 @@ size
 ===========
 */
 $input-btn-padding-y: $spacer-base * 0.5; // 8px
-$input-btn-padding-x: 1.5; // 24px
+$input-btn-padding-x: $spacer-base * 1.5; // 24px
 
 $input-btn-padding-y-sm: $spacer-base * 0.5; // 8px
 $input-btn-padding-x-sm: $spacer-base; // 16px
@@ -309,3 +313,11 @@ placeholder-color
 ===========
 */
 $input-placeholder-color: $grey-300;
+
+/*
+===========
+!!!!! max-width !!!!!
+===========
+*/
+$max-width-100: 100%;
+$max-width-240: $spacer-base * 15;
