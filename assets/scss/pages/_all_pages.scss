@@ -2,6 +2,28 @@
   backdrop-filter: blur(30px);
 }
 
+// header
+
 .inner-glow {
-  box-shadow: inset -6px -6px 4px 0 rgba(127, 127, 127, 0.08);
+  box-shadow: inset 4px 4px 4px rgba(255, 255, 255, 25%);
+}
+
+// index
+.pagination-1:hover {
+  padding-bottom: $spacer-6;
+  padding-top: $spacer-6;
+  padding-left: $spacer-15;
+  padding-right: $spacer-15;
+  background-color: $primary-400;
+}
+
+.bg-1 {
+  background-image: url("/assets/images/index-hero.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.top-10 {
+  top: $spacer-10;
 }

@@ -57,7 +57,9 @@ $primary-700: #738b00;
 $primary-800: #5b6d07;
 $primary-900: #4c5c0b;
 $primary-950: #283400;
-$primary-400-o50: rgba(225, 255, 0, 0.5);
+$primary-400-o50: rgba(#e1ff00, 0.5);
+$primary-50-o20: rgba(#ffffe4, 20%);
+$primary-50-o10: rgba(#ffffe4, 10%);
 
 /*
 ===========
@@ -103,6 +105,7 @@ $grey-700: #4d4d4d;
 $grey-800: #333333;
 $grey-900: #1a1a1a;
 $grey-1000: #000000;
+$grey-0-o30: rgba(#ffffff, 30%);
 
 /*
 ===========
@@ -200,6 +203,10 @@ $spacer-12: $spacer-base * 4;
 $spacer-13: $spacer-base * 24.375;
 // 265px
 $spacer-14: $spacer-base * 16.5625;
+// 25px
+$spacer-15: $spacer-base * 1.5625;
+// 10px
+$spacer-16: $spacer-base * 0.625;
 
 /* 
   ===============
