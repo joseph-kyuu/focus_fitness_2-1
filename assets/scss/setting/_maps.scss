@@ -17,6 +17,7 @@ Primary
     "primary-900": $primary-900,
     "primary-950": $primary-950,
     "primary-400-o50": $primary-400-o50,
+    "primary-50-o20": $primary-50-o20,
 
     /*
 ===========
@@ -126,7 +127,11 @@ $spacers: map-merge(
     // 390px
     13: $spacer-13,
     // 265px
-    14: $spacer-14
+    14: $spacer-14,
+    // 25px
+    15: $spacer-15,
+    // 10px
+    16: $spacer-16
   )
 );
 

@@ -1,4 +1,4 @@
-.btn-primary-custom {
+.btn-primary-400-custom {
   @include button-variant(
     $background: $primary-400,
     $border: $primary-400,
@@ -12,5 +12,22 @@
     $disabled-background: $primary-400-o50,
     $disabled-border: $primary-400-o50,
     $disabled-color: $grey-900
+  );
+}
+
+.btn-primary-50-o20-custom {
+  @include button-variant(
+    $background: $primary-50-o20,
+    $border: $primary-50-o20,
+    $color: $grey-0,
+    $hover-background: $grey-0-o30,
+    $hover-border: $grey-0-o30,
+    $hover-color: $grey-0,
+    $active-background: $grey-0-o30,
+    $active-border: $grey-0-o30,
+    $active-color: $grey-0,
+    $disabled-background: $primary-50-o10,
+    $disabled-border: $primary-50-o10,
+    $disabled-color: $grey-0
   );
 }
