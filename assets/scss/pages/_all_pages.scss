@@ -18,10 +18,14 @@
 }
 
 .bg-1 {
-  background-image: url("/assets/images/index-hero.png");
+  background-image: url("/assets/images/index-hero-sm.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+
+  @media (min-width: 576px) {
+    background-image: url("/assets/images/index-hero.png");
+  }
 }
 
 .top-10 {
