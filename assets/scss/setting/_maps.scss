@@ -97,7 +97,9 @@ $font-sizes: map-merge(
     // 18px
     9: $fs-9,
     // 72px
-    10: $fs-10
+    10: $fs-10,
+    // 36px
+    11: $fs-11
   )
 );
 
@@ -139,7 +141,9 @@ $spacers: map-merge(
     // 306px
     19: $spacer-19,
     // 218px
-    20: $spacer-20
+    20: $spacer-20,
+    // 100px
+    21: $spacer-21
   )
 );
 
@@ -180,6 +184,8 @@ $max-width: (
   2: $max-width-350,
   // 200px
   3: $max-width-200,
+  // 390px
+  4: $max-width-390,
 );
 
 /*
