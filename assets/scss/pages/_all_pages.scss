@@ -31,3 +31,7 @@
 .top-10 {
   top: $spacer-10;
 }
+
+.service li:nth-child(even) {
+  flex-direction: row-reverse;
+}

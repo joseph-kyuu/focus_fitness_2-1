@@ -149,6 +149,7 @@ $fs-7: $font-size-base * 0.75; // 12px
 $fs-8: $font-size-base * 0.875; // 14px
 $fs-9: $font-size-base * 1.125; // 18px
 $fs-10: $font-size-base * 4.5; // 72px
+$fs-11: $font-size-base * 2.25; // 36px
 
 /*
 ===========
@@ -215,6 +216,8 @@ $spacer-18: $spacer-base * 6.375;
 $spacer-19: $spacer-base * 19.125;
 // 218px
 $spacer-20: $spacer-base * 13.625;
+// 100px
+$spacer-21: $spacer-base * 6.25;
 
 /* 
   ===============
@@ -336,3 +339,5 @@ $max-width-240: $spacer-base * 15;
 $max-width-350: $spacer-base * 21.875;
 // 200px
 $max-width-200: $spacer-base * 12.5;
+// 390px
+$max-width-390: $spacer-base * 24.375;
