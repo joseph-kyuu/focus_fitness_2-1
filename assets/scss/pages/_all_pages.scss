@@ -39,3 +39,18 @@
     flex-direction: row-reverse;
   }
 }
+
+/*
+===========
+!!!!! 保留元素的捲動功能，但隱藏瀏覽器顯示的捲軸 !!!!!
+===========
+*/
+
+.no-scrollbar {
+  overflow: auto;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
