@@ -23,12 +23,12 @@ $utilities: map-merge(
       values: $max-width,
       responsive: true,
     ),
-    // "min-width": (
-    //   property: min-width,
-    //   class: min-w,
-    //   values: $min-width,
-    //   responsive: true,
-    // ),
+    "min-width": (
+      property: min-width,
+      class: min-w,
+      values: $min-width,
+      responsive: true,
+    ),
     // "max-height": (
     //   property: max-height,
     //   class: mh,
