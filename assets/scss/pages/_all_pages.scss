@@ -33,5 +33,9 @@
 }
 
 .service li:nth-child(even) {
-  flex-direction: row-reverse;
+  flex-direction: column-reverse;
+
+  @media (min-width: 992px) {
+    flex-direction: row-reverse;
+  }
 }
