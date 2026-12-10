@@ -77,7 +77,24 @@ Alert / Warning
 */
     "alert-warning-light": $alert-warning-light,
     "alert-warning-normal": $alert-warning-normal,
-    "alert-warning-dark": $alert-warning-dark
+    "alert-warning-dark": $alert-warning-dark,
+
+    /*
+===========
+Alert / Danger
+===========
+*/
+    "alert-danger-light": $alert-danger-light,
+    "alert-danger-normal": $alert-danger-normal,
+    "alert-danger-dark": $alert-danger-dark,
+
+    /*
+===========
+Alert / Info
+===========
+*/ "alert-info-light": $alert-info-light,
+    "alert-info-normal": $alert-info-normal,
+    "alert-info-dark": $alert-info-dark
   )
 );
 
@@ -143,7 +160,15 @@ $spacers: map-merge(
     // 218px
     20: $spacer-20,
     // 100px
-    21: $spacer-21
+    21: $spacer-21,
+    // 358px
+    22: $spacer-22,
+    // 160px
+    23: $spacer-23,
+    // 50px
+    24: $spacer-24,
+    // 14px
+    25: $spacer-25
   )
 );
 
