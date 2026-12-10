@@ -95,5 +95,43 @@ $utilities: map-merge(
       values: $radius,
       responsive: true,
     ),
+    "position": (
+      property: position,
+      values: static relative absolute fixed sticky,
+      responsive: true,
+    ),
+    "top": (
+      property: top,
+      values: $position-values,
+      responsive: true,
+    ),
+    "bottom": (
+      property: bottom,
+      values: $position-values,
+      responsive: true,
+    ),
+    "start": (
+      property: left,
+      class: start,
+      values: $position-values,
+      responsive: true,
+    ),
+    "end": (
+      property: right,
+      class: end,
+      values: $position-values,
+      responsive: true,
+    ),
+    "translate-middle": (
+      property: transform,
+      class: translate-middle,
+
+      values: (
+        null: translate(-50%, -50%),
+        x: translateX(-50%),
+        y: translateY(-50%),
+      ),
+      responsive: true,
+    ),
   )
 );
