@@ -127,6 +127,24 @@ $alert-warning-dark: #cc8e00;
 
 /*
 ===========
+Alert / Danger
+===========
+*/
+$alert-danger-light: #ffe8db;
+$alert-danger-normal: #ff514f;
+$alert-danger-dark: #b7273e;
+
+/*
+===========
+Alert / Info
+===========
+*/
+$alert-info-light: #d8f2fe;
+$alert-info-normal: #3e99f9;
+$alert-info-dark: #1f58b3;
+
+/*
+===========
 Text
 ===========
 */
@@ -181,7 +199,7 @@ $line-height-md: 1.2;
   ===============
 */
 // 0: 0,
-// 1: $spacer * .25, 50px
+// 1: $spacer * .25, 4px
 // 2: $spacer * .5, 8px
 // 3: $spacer, 16px
 // 4: $spacer * 1.5, 24px
@@ -218,6 +236,14 @@ $spacer-19: $spacer-base * 19.125;
 $spacer-20: $spacer-base * 13.625;
 // 100px
 $spacer-21: $spacer-base * 6.25;
+// 358px
+$spacer-22: $spacer-base * 22.375;
+// 160px
+$spacer-23: $spacer-base * 10;
+// 50px
+$spacer-24: $spacer-base * 3.125;
+// 14px
+$spacer-25: $spacer-base * 0.875;
 
 /* 
   ===============
@@ -300,10 +326,25 @@ $btn-border-radius-lg: $radius-base * 0.75; //12px
 
 /*
 ===========
+color
+===========
+*/
+$input-color: $text-primay;
+
+/*
+===========
 bg
 ===========
 */
 $input-bg: transparent;
+
+/*
+===========
+focus
+===========
+*/
+$input-focus-border-color: $primary-400;
+$input-focus-box-shadow: 0 0 0 0.25rem $primary-900;
 
 /*
 ===========
