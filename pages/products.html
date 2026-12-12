@@ -13,17 +13,17 @@
         <!-- 麵包屑 -->
         <div>
           <nav aria-label="breadcrumb ">
-            <ol class="breadcrumb mb-8">
+            <ol class="breadcrumb mb-sm-8 mb-7">
               <li class="breadcrumb-item">
-                <a class="fs text-grey-200 fw-bold hover-1" href="./index.html"
+                <a class="fs-sm-6 fs-7 text-grey-200 fw-bold hover-1" href="./index.html"
                   >首頁</a
                 >
               </li>
               <li class="breadcrumb-item">
-                <a class="fs-6 text-grey-200 fw-bold hover-1" href="#">商城</a>
+                <a class="fs-sm-6 fs-7 text-grey-200 fw-bold hover-1" href="#">商城</a>
               </li>
               <li class="breadcrumb-item">
-                <a class="fs-6 text-grey-200 fw-bold active-1 hover-1" href="#"
+                <a class="fs-sm-6 fs-7 text-grey-200 fw-bold active-1 hover-1" href="#"
                   >所有商品</a
                 >
               </li>
@@ -31,11 +31,12 @@
           </nav>
         </div>
         <!-- 選單、卡片 -->
-        <div class="row">
+        <div class="row flex-md-row flex-column">
           <!-- 選單 -->
-          <div class="col-3">
-            <nav>
-              <ul class="list-unstyled d-flex flex-column gap-8">
+          <div class="col-md-3 col">
+            <!-- 手風琴式選單(電腦版) -->
+            <nav class="d-md-block d-none">
+              <ul class="list-unstyled d-flex flex-md-column flex-row gap-md-8 gap-7">
                 <li>
                   <button
                     class="btn btn-lg btn-grey-0-o20-custom px-7 w-100 text-start active-1"
@@ -64,7 +65,7 @@
                         class="accordion-collapse collapse show"
                         data-bs-parent="#accordionExample"
                       >
-                        <div class="">
+                        <div>
                           <ul class="list-unstyled">
                             <li>
                               <button
@@ -232,19 +233,154 @@
                 </li>
               </ul>
             </nav>
+            <!-- 下拉選單(手機版) -->
+            <nav class="d-md-none d-block mb-7">
+              <ul class="list-unstyled d-flex gap-7">
+                <li>
+                  <button
+                    class="btn btn-sm fs-8  btn-grey-0-o20-custom rounded-3 text-start  active-1"
+                  >
+                    所有商品
+                  </button>
+                </li>
+                <li>
+                <!-- 下拉選單 -->
+                <div class="dropdown">
+                  <button
+                    class="btn btn-grey-0-o20-custom fs-8 rounded-3 px-3 bg-grey-0-o20 border-none  d-flex align-items-center justify-content-between"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    <span>健身裝備</span>
+                    <span>
+                      <svg
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M18 9L11.5 16L5 9"
+                          stroke-linecap="square"
+                          stroke="white"
+                        />
+                      </svg>
+                    </span>
+                  </button>
+                  <ul class="dropdown-menu">
+                    <li>
+                      <a class="dropdown-item fs-8">重量訓練專區</a>
+                    </li>
+                    <li><a class="dropdown-item fs-8" href="#">瑜伽伸展專區</a></li>
+                    <li>
+                      <a class="dropdown-item fs-8" href="#">核心訓練專區</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item fs-8" href="#">有氧訓練專區</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item fs-8" href="#">按摩放鬆專區</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item fs-8" href="#">輔助訓練專區</a>
+                    </li>
+                  </ul>
+                </div>
+                </li>
+                <li>
+                  <!-- 下拉選單 -->
+                  <div class="dropdown ">
+                    <button
+                      class="btn btn-grey-0-o20-custom fs-8 rounded-3 px-3 bg-grey-0-o20 border-none  d-flex align-items-center justify-content-between"
+                      type="button"
+                      data-bs-toggle="dropdown"
+                      aria-expanded="false"
+                    >
+                      <span>健身課程</span>
+                      <span>
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M18 9L11.5 16L5 9"
+                            stroke-linecap="square"
+                            stroke="white"
+                          />
+                        </svg>
+                      </span>
+                    </button>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item fs-8 ">重量訓練</a>
+                      </li>
+                      <li><a class="dropdown-item fs-8" href="#">瑜珈</a></li>
+                      <li>
+                        <a class="dropdown-item fs-8" href="#">有氧</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item fs-8" href="#">筋膜放鬆</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item fs-8" href="#">知識講座</a>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                 <li>
+                  <!-- 下拉選單 -->
+                  <div class="dropdown ">
+                    <button
+                      class="btn btn-grey-0-o20-custom fs-8 rounded-3 px-3 bg-grey-0-o20 border-none  d-flex align-items-center justify-content-between"
+                      type="button"
+                      data-bs-toggle="dropdown"
+                      aria-expanded="false"
+                    >
+                      <span>入場方案</span>
+                      <span>
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M18 9L11.5 16L5 9"
+                            stroke-linecap="square"
+                            stroke="white"
+                          />
+                        </svg>
+                      </span>
+                    </button>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item fs-8">單次入場</a>
+                      </li>
+                      <li><a class="dropdown-item fs-8" href="#">包月入場</a></li>
+                    </ul>
+                  </div>
+                </li>
+              </ul>
+            </nav>
           </div>
           <!-- 卡片、下拉選單 -->
           <div class="col">
             <!-- 共有、下拉選單 -->
-            <div class="mb-8 d-flex justify-content-between align-items-center">
+            <div class="mb-sm-8 mb-7 d-flex justify-content-between align-items-center">
               <!-- 共有 -->
-              <p class="fs-8 fw-bold">
+              <p class="fs-sm-8 fs-7 fw-bold">
                 共有<span class="px-2 fs-9 fw-bold">65</span>樣商品
               </p>
               <!-- 下拉選單 -->
               <div class="dropdown ">
                 <button
-                  class="btn btn-grey-0-o20-custom px-7 bg-grey-0-o20 border-none min-w-2 d-flex align-items-center justify-content-between"
+                  class="btn btn-grey-0-o20-custom px-7 fs-sm-6 fs-7 bg-grey-0-o20 border-none min-w-2 d-flex align-items-center justify-content-between"
                   type="button"
                   data-bs-toggle="dropdown"
                   aria-expanded="false"
@@ -268,23 +404,23 @@
                 </button>
                 <ul class="dropdown-menu">
                   <li>
-                    <button class="dropdown-item">熱銷排行</button>
+                    <a class="dropdown-item fs-sm-6 fs-7">熱銷排行</a>
                   </li>
-                  <li><a class="dropdown-item" href="#">最新上市</a></li>
+                  <li><a class="dropdown-item fs-sm-6 fs-7" href="#">最新上市</a></li>
                   <li>
-                    <a class="dropdown-item" href="#">商城推薦</a>
-                  </li>
-                  <li>
-                    <a class="dropdown-item" href="#">價格高至低</a>
+                    <a class="dropdown-item fs-sm-6 fs-7" href="#">商城推薦</a>
                   </li>
                   <li>
-                    <a class="dropdown-item" href="#">價格低至高</a>
+                    <a class="dropdown-item fs-sm-6 fs-7" href="#">價格高至低</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item fs-sm-6 fs-7" href="#">價格低至高</a>
                   </li>
                 </ul>
               </div>
             </div>
             <!-- 卡片 -->
-            <ul class="list-unstyled row row-cols-3 mb-4 gy-4">
+            <ul class="list-unstyled row row-cols-lg-3 row-cols-2 g-md-4 g-7 mb-sm-3 mb-2">
               <li class="col">
                 <a href="#">
                   <div
