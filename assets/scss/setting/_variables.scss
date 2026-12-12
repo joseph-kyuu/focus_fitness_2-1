@@ -107,6 +107,7 @@ $grey-900: #1a1a1a;
 $grey-1000: #000000;
 $grey-0-o30: rgba(#ffffff, 30%);
 $grey-0-o20: rgba(#ffffff, 20%);
+$grey-600-o70: rgba(#666666, 70%);
 
 /*
 ===========
@@ -445,7 +446,7 @@ $accordion-icon-active-color: $grey-0;
 */
 
 $dropdown-padding-y: $spacer-7;
-$dropdown-bg: $grey-0-o20;
+$dropdown-bg: $grey-600-o70;
 
 $dropdown-link-color: $text-primay;
 $dropdown-link-hover-color: $primary-400;
@@ -475,3 +476,24 @@ $position-values: (
   // 12px
   1: $spacer-base * 0.75,
 );
+
+/*
+===========
+!!!!! pagination !!!!!
+===========
+*/
+$pagination-color: $grey-500;
+$pagination-bg: transparent;
+$pagination-border-width: none;
+
+$pagination-focus-color: $grey-900;
+$pagination-focus-bg: $primary-400;
+$pagination-focus-box-shadow: $primary-400;
+
+$pagination-hover-color: $grey-900;
+$pagination-hover-bg: $primary-400;
+$pagination-hover-border-color: $primary-400;
+
+$pagination-active-color: $grey-900;
+$pagination-active-bg: $primary-400;
+$pagination-active-border-color: $primary-400;
