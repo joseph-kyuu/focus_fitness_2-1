@@ -31,3 +31,20 @@
     $disabled-color: $grey-0
   );
 }
+
+.btn-grey-0-o20-custom {
+  @include button-variant(
+    $background: $grey-0-o20,
+    $border: transparent,
+    $color: $grey-200,
+    $hover-background: $primary-900,
+    $hover-border: transparent,
+    $hover-color: $primary-400,
+    $active-background: $grey-0-o30,
+    $active-border: transparent,
+    $active-color: $grey-0-o30,
+    $disabled-background: transparent,
+    $disabled-border: $primary-50-o10,
+    $disabled-color: $grey-200
+  );
+}

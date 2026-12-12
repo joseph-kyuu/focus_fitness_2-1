@@ -54,3 +54,39 @@
     display: none;
   }
 }
+
+// products
+
+.active-1 {
+  color: $primary-400;
+}
+
+.hover-1:hover {
+  color: $primary-400;
+}
+
+.hover-2:hover {
+  color: $primary-400;
+  background: $primary-900;
+}
+
+.hover-3 {
+  .empty-favorite {
+    display: inline-block;
+  }
+  .solid-favorite {
+    display: none;
+  }
+  &:hover {
+    .empty-favorite {
+      display: none;
+    }
+    .solid-favorite {
+      display: inline-block;
+    }
+  }
+}
+
+.bg-grey-0-o20 {
+  background-color: $grey-0-o20;
+}

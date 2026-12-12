@@ -106,6 +106,7 @@ $grey-800: #333333;
 $grey-900: #1a1a1a;
 $grey-1000: #000000;
 $grey-0-o30: rgba(#ffffff, 30%);
+$grey-0-o20: rgba(#ffffff, 20%);
 
 /*
 ===========
@@ -150,7 +151,7 @@ Text
 */
 $text-primay: #f3f4ef;
 $text-secondary: #c4c4c4;
-$text-muted: #c4c4c4;
+$text-muted: #808080;
 
 /* 
   ===============
@@ -244,6 +245,8 @@ $spacer-23: $spacer-base * 10;
 $spacer-24: $spacer-base * 3.125;
 // 14px
 $spacer-25: $spacer-base * 0.875;
+// 144px
+$spacer-26: $spacer-base * 9;
 
 /* 
   ===============
@@ -391,6 +394,8 @@ $max-width-350: $spacer-base * 21.875;
 $max-width-200: $spacer-base * 12.5;
 // 390px
 $max-width-390: $spacer-base * 24.375;
+// 306px
+$max-width-306: $spacer-base * 19.125;
 
 /*
 ===========
@@ -399,3 +404,74 @@ $max-width-390: $spacer-base * 24.375;
 */
 // 294px
 $min-width-294: $spacer-base * 18.375;
+// 200px
+$min-width-200: $spacer-base * 12.5;
+
+/*
+===========
+!!!!! bread !!!!!
+===========
+*/
+$breadcrumb-divider-color: $grey-0;
+$breadcrumb-divider: quote(">");
+
+/*
+===========
+!!!!! accordion !!!!!
+===========
+*/
+
+$accordion-padding-x: $spacer-7;
+$accordion-color: $grey-200;
+$accordion-bg: $grey-0-o20;
+$accordion-border-color: transparent;
+$accordion-border-radius: $border-radius-12;
+
+$accordion-button-color: $grey-200;
+$accordion-button-bg: transparent;
+$accordion-button-active-bg: transparent;
+$accordion-button-active-color: $grey-200;
+$accordion-button-focus-border-color: transparent;
+$accordion-button-focus-box-shadow: transparent;
+
+$accordion-icon-width: 1.5rem;
+$accordion-icon-color: $grey-0;
+$accordion-icon-active-color: $grey-0;
+
+/*
+===========
+!!!!! dropdown !!!!!
+===========
+*/
+
+$dropdown-padding-y: $spacer-7;
+$dropdown-bg: $grey-0-o20;
+
+$dropdown-link-color: $text-primay;
+$dropdown-link-hover-color: $primary-400;
+$dropdown-link-hover-bg: $primary-900;
+
+$dropdown-item-padding-x: $spacer-7;
+
+/*
+===========
+!!!!! badge !!!!!
+===========
+*/
+$badge-font-size: $fs-8;
+$badge-color: $text-primay;
+$badge-padding-y: $spacer-base * 0.25;
+$badge-padding-x: $spacer-7;
+
+/*
+===========
+!!!!! position !!!!!
+===========
+*/
+$position-values: (
+  0: 0,
+  50: 50%,
+  100: 100%,
+  // 12px
+  1: $spacer-base * 0.75,
+);
