@@ -60,6 +60,7 @@ Grey
     "grey-800": $grey-800,
     "grey-900": $grey-900,
     "grey-1000": $grey-1000,
+    "grey-0-o20": $grey-0-o20,
 
     /*
 ===========
@@ -168,7 +169,9 @@ $spacers: map-merge(
     // 50px
     24: $spacer-24,
     // 14px
-    25: $spacer-25
+    25: $spacer-25,
+    // 144px
+    26: $spacer-26
   )
 );
 
@@ -211,6 +214,8 @@ $max-width: (
   3: $max-width-200,
   // 390px
   4: $max-width-390,
+  // 306px
+  5: $max-width-306,
 );
 
 /*
@@ -222,6 +227,7 @@ $max-width: (
 // BS5 沒有 maps
 $min-width: (
   1: $min-width-294,
+  2: $min-width-200,
 );
 
 /*
