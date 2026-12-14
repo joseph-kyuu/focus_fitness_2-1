@@ -48,3 +48,19 @@
     $disabled-color: $grey-200
   );
 }
+
+.btn-check + .btn-outline-text-primay-custom {
+  @include button-outline-variant(
+    $color: $text-primay,
+    $color-hover: $text-primay,
+    $active-background: transparent,
+    $active-border: $primary-400,
+    $active-color: $text-primay
+  );
+
+  &:hover {
+    border: 1px solid $primary-400;
+    // box-shadow: 水平位移 垂直位移 模糊半徑 擴散半徑 顏色;
+    box-shadow: 0 0 0 2px $primary-400-o15;
+  }
+}

@@ -60,6 +60,7 @@ $primary-950: #283400;
 $primary-400-o50: rgba(#e1ff00, 0.5);
 $primary-50-o20: rgba(#ffffe4, 20%);
 $primary-50-o10: rgba(#ffffe4, 10%);
+$primary-400-o15: rgba(#e1ff00, 15%);
 
 /*
 ===========
@@ -407,6 +408,16 @@ $max-width-306: $spacer-base * 19.125;
 $min-width-294: $spacer-base * 18.375;
 // 200px
 $min-width-200: $spacer-base * 12.5;
+// 111px
+$min-width-111: $spacer-base * 6.9375;
+
+/*
+===========
+!!!!! min-height !!!!!
+===========
+*/
+// 796px
+$min-height-796: $spacer-base * 49.75;
 
 /*
 ===========
@@ -481,6 +492,8 @@ $position-values: (
   3: $spacer-base * 2.5,
   // 20px
   4: $spacer-base * 1.25,
+  // 16px
+  5: $spacer-base,
 );
 
 /*

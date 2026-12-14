@@ -91,3 +91,22 @@
 .bg-grey-0-o20 {
   background-color: $grey-0-o20;
 }
+
+// product_detail
+
+.hover-4:hover {
+  border: 2px solid $primary-400;
+  // box-shadow: 水平位移 垂直位移 模糊半徑 擴散半徑 顏色;
+  box-shadow: 0 0 0 3px $primary-400-o15;
+}
+
+// 選到帶有 .accordion-button 類別的元素，但這個元素本身『沒有』.collapsed 這個類別。
+.accordion-button:not(.collapsed) {
+  border-bottom: 0;
+  padding-bottom: 0.5rem;
+  color: $text-primay;
+}
+
+.accordion-collapse.show {
+  border-top: 0;
+}
