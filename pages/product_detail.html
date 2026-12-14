@@ -9,6 +9,7 @@
   <body>
     <%- include('./layout/header'); -%>
     <main class="pt-sm-26 pt-21">
+      <!-- product -->
       <section class="container">
         <!-- 麵包屑 -->
         <div>
@@ -49,9 +50,9 @@
         <!-- 商品 -->
         <div class="row flex-lg-row flex-column">
           <!-- 圖片、分享 -->
-          <div class="col-lg-6 col">
+          <div class="col-lg-6 col mb-sm-0 mb-4">
             <!-- 電腦版圖片 -->
-            <div class="mb-4 position-relative">
+            <div class="mb-sm-4 mb-2 position-relative">
               <img
                 class="rounded-4 object-fit-cover min-h-lg-1"
                 src="../assets/images/products/pulling straps/pulling straps-1.png"
@@ -129,7 +130,7 @@
               </ul>
             </div>
             <!-- 手機版圖片 -->
-            <div>
+            <div class="mb-2 d-sm-none d-block">
               <ul
                 class="list-unstyled d-flex gap-7 end-lg-5 end-2 bottom-lg-5 bottom-2 start-lg-5 start-2 no-scrollbar d-sm-none d-flex"
               >
@@ -202,7 +203,7 @@
             </div>
             <!-- 社群媒體 -->
             <div class="d-flex align-items-center gap-7">
-              <p>分享</p>
+              <p class="fs-sm-6 fs-7">分享</p>
               <ul class="list-unstyled d-flex align-items-center gap-3">
                 <li class="d-flex align-items-center">
                   <a href="#">
@@ -250,17 +251,20 @@
           <!-- 介紹 -->
           <div class="col">
             <!-- 名稱、評價、價格 -->
-            <div class="mb-9">
+            <div class="mb-sm-9 mb-4">
               <!-- 名稱 -->
-              <div class="mb-4">
-                <h2 class="fs-2 fw-bold">Focus 耐磨皮革拉力帶</h2>
+              <div class="mb-sm-4 mb-2">
+                <h2 class="fs-sm-2 fs-9 fw-bold">Focus 耐磨皮革拉力帶</h2>
               </div>
               <!-- 評價 -->
-              <div class="mb-4">
+              <div class="mb-sm-4 mb-7">
                 <ul class="list-unstyled d-flex">
-                  <li class="pe-3 me-3 d-flex align-items-center border-end">
-                    <span class="me-1 fs-8 fw-bold">4.9</span>
-                    <span class="d-flex align-items-center">
+                  <li
+                    class="pe-sm-3 pe-2 me-sm-3 me-2 d-flex align-items-center border-end"
+                  >
+                    <span class="me-1 fs-sm-8 fs-7 fw-bold">4.9</span>
+                    <!-- 電腦版星星 -->
+                    <span class="d-flex align-items-center d-sm-flex d-none">
                       <svg
                         width="24"
                         height="24"
@@ -322,17 +326,84 @@
                         />
                       </svg>
                     </span>
+                    <!-- 手機版星星 -->
+                    <span class="d-flex align-items-center d-sm-none d-flex">
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                          fill="#FFD416"
+                        />
+                      </svg>
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                          fill="#FFD416"
+                        />
+                      </svg>
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                          fill="#FFD416"
+                        />
+                      </svg>
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                          fill="#FFD416"
+                        />
+                      </svg>
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                          fill="#FFD416"
+                        />
+                      </svg>
+                    </span>
                   </li>
-                  <li class="pe-3 me-3 border-end">
+                  <li class="pe-sm-3 pe-2 me-sm-3 me-2 border-end">
                     <p class="d-flex align-items-center">
-                      <span class="me-1 fs-6 fw-bold">10,000</span>
-                      <span class="fs-8 text-grey-500 fw-bold">評價</span>
+                      <span class="me-1 fs-sm-6 fs-7 fw-bold">10,000</span>
+                      <span class="fs-sm-8 fs-7 text-grey-500 fw-bold"
+                        >評價</span
+                      >
                     </p>
                   </li>
-                  <li class="pe-3 me-3">
+                  <li>
                     <p class="d-flex align-items-center">
-                      <span class="me-1 fs-6 fw-bold">30,000+</span>
-                      <span class="fs-8 text-grey-500 fw-bold">已售出</span>
+                      <span class="me-1 fs-sm-6 fs-7 fw-bold">30,000+</span>
+                      <span class="fs-sm-8 fs-7 text-grey-500 fw-bold"
+                        >已售出</span
+                      >
                     </p>
                   </li>
                 </ul>
@@ -340,9 +411,9 @@
               <!-- 價格 -->
               <div>
                 <p class="d-flex align-items-center">
-                  <span class="me-7 fs-4 fw-bold lh-md">NT$1,280</span>
+                  <span class="me-7 fs-sm-4 fs-6 fw-bold lh-md">NT$1,280</span>
                   <span
-                    class="fs-9 text-grey-500 fw-bold text-decoration-line-through"
+                    class="fs-sm-9 fs-8 text-grey-500 fw-bold text-decoration-line-through"
                     >NT$1,580</span
                   >
                 </p>
