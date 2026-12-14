@@ -35,18 +35,18 @@ $utilities: map-merge(
     //   values: $max-height,
     //   responsive: true,
     // ),
-    // "min-height": (
-    //   property: min-height,
-    //   class: min-h,
-    //   values: $min-height,
-    //   responsive: true,
-    // ),
-    "rounded": (
-        property: border-radius,
-        class: rounded,
-        values: $radius,
+    "min-height": (
+        property: min-height,
+        class: min-h,
+        values: $min-height,
         responsive: true,
       ),
+    "rounded": (
+      property: border-radius,
+      class: rounded,
+      values: $radius,
+      responsive: true,
+    ),
     "rounded-top": (
       property: border-top-left-radius border-top-right-radius,
       class: rounded-top,
