@@ -10,7 +10,7 @@
     <%- include('./layout/header'); -%>
     <main class="pt-sm-26 pt-21">
       <!-- product -->
-      <section class="container">
+      <section class="container mb-12">
         <!-- 麵包屑 -->
         <div>
           <nav aria-label="breadcrumb ">
@@ -894,6 +894,604 @@
               </div>
             </div>
           </div>
+        </div>
+      </section>
+      <!-- reviews -->
+      <section class="container">
+        <div class="mb-9">
+          <h2 class="fs-11 text-text-primay fw-bold">商品評價</h2>
+        </div>
+        <div class="position-relative">
+          <!-- 輪播按鈕 -->
+          <button
+            class="btn btn-grey-0-o20-custom p-2 border-0 rounded-circle shadow position-absolute top-50 start-0 translate-middle slider-prev d-md-block d-none"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M15 19L8 12.5L15 6"
+                stroke-linecap="square"
+                stroke="#F3F4EF"
+              />
+            </svg>
+          </button>
+          <button
+            class="btn btn-grey-0-o20-custom p-2 border-0 rounded-circle shadow position-absolute top-50 start-100 translate-middle slider-next d-md-block d-none"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M8 19L15 12.5L8 6"
+                stroke-linecap="square"
+                stroke="#F3F4EF"
+              />
+            </svg>
+          </button>
+          <!-- 卡片 -->
+          <ul class="list-unstyled row row-cols-4 flex-nowrap no-scrollbar">
+            <li class="col min-w-4">
+              <div class="p-8 bg-blue-600 rounded-6">
+                <!-- 名稱 -->
+                <div class="mb-7 d-flex align-items-center">
+                  <div class="me-7">
+                    <img
+                      src="../assets/images/customer-1.png"
+                      alt="客戶"
+                      title="客戶"
+                    />
+                  </div>
+                  <p class="fs-9 fw-bold">Alex Lee</p>
+                </div>
+                <!-- 星星 -->
+                <div class="mb-7 d-flex gap-1">
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                </div>
+                <!-- 評論 -->
+                <p class="fs-8 text-text-secondary fw-normal">
+                  收到覺得品質非常好，質量好，使用感覺專業，而且出貨速度我覺得算蠻快的，售後服務也蠻好的，老闆很有耐心，客服耐心解答疑問，售後服務到位。總體而言很推！
+                </p>
+              </div>
+            </li>
+            <li class="col min-w-4">
+              <div class="p-8 bg-blue-600 rounded-6">
+                <!-- 名稱 -->
+                <div class="mb-7 d-flex align-items-center">
+                  <div class="me-7">
+                    <img
+                      src="../assets/images/customer-1.png"
+                      alt="客戶"
+                      title="客戶"
+                    />
+                  </div>
+                  <p class="fs-9 fw-bold">Alex Lee</p>
+                </div>
+                <!-- 星星 -->
+                <div class="mb-7 d-flex gap-1">
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                </div>
+                <!-- 評論 -->
+                <p class="fs-8 text-text-secondary fw-normal">
+                  收到覺得品質非常好，質量好，使用感覺專業，而且出貨速度我覺得算蠻快的，售後服務也蠻好的，老闆很有耐心，客服耐心解答疑問，售後服務到位。總體而言很推！
+                </p>
+              </div>
+            </li>
+            <li class="col min-w-4">
+              <div class="p-8 bg-blue-600 rounded-6">
+                <!-- 名稱 -->
+                <div class="mb-7 d-flex align-items-center">
+                  <div class="me-7">
+                    <img
+                      src="../assets/images/customer-1.png"
+                      alt="客戶"
+                      title="客戶"
+                    />
+                  </div>
+                  <p class="fs-9 fw-bold">Alex Lee</p>
+                </div>
+                <!-- 星星 -->
+                <div class="mb-7 d-flex gap-1">
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                </div>
+                <!-- 評論 -->
+                <p class="fs-8 text-text-secondary fw-normal">
+                  收到覺得品質非常好，質量好，使用感覺專業，而且出貨速度我覺得算蠻快的，售後服務也蠻好的，老闆很有耐心，客服耐心解答疑問，售後服務到位。總體而言很推！
+                </p>
+              </div>
+            </li>
+            <li class="col min-w-4">
+              <div class="p-8 bg-blue-600 rounded-6">
+                <!-- 名稱 -->
+                <div class="mb-7 d-flex align-items-center">
+                  <div class="me-7">
+                    <img
+                      src="../assets/images/customer-1.png"
+                      alt="客戶"
+                      title="客戶"
+                    />
+                  </div>
+                  <p class="fs-9 fw-bold">Alex Lee</p>
+                </div>
+                <!-- 星星 -->
+                <div class="mb-7 d-flex gap-1">
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                </div>
+                <!-- 評論 -->
+                <p class="fs-8 text-text-secondary fw-normal">
+                  收到覺得品質非常好，質量好，使用感覺專業，而且出貨速度我覺得算蠻快的，售後服務也蠻好的，老闆很有耐心，客服耐心解答疑問，售後服務到位。總體而言很推！
+                </p>
+              </div>
+            </li>
+            <li class="col min-w-4">
+              <div class="p-8 bg-blue-600 rounded-6">
+                <!-- 名稱 -->
+                <div class="mb-7 d-flex align-items-center">
+                  <div class="me-7">
+                    <img
+                      src="../assets/images/customer-1.png"
+                      alt="客戶"
+                      title="客戶"
+                    />
+                  </div>
+                  <p class="fs-9 fw-bold">Alex Lee</p>
+                </div>
+                <!-- 星星 -->
+                <div class="mb-7 d-flex gap-1">
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                </div>
+                <!-- 評論 -->
+                <p class="fs-8 text-text-secondary fw-normal">
+                  收到覺得品質非常好，質量好，使用感覺專業，而且出貨速度我覺得算蠻快的，售後服務也蠻好的，老闆很有耐心，客服耐心解答疑問，售後服務到位。總體而言很推！
+                </p>
+              </div>
+            </li>
+            <li class="col min-w-4">
+              <div class="p-8 bg-blue-600 rounded-6">
+                <!-- 名稱 -->
+                <div class="mb-7 d-flex align-items-center">
+                  <div class="me-7">
+                    <img
+                      src="../assets/images/customer-1.png"
+                      alt="客戶"
+                      title="客戶"
+                    />
+                  </div>
+                  <p class="fs-9 fw-bold">Alex Lee</p>
+                </div>
+                <!-- 星星 -->
+                <div class="mb-7 d-flex gap-1">
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 17.9119L5.81935 21.1577L7 14.2829L2 9.41462L8.90967 8.41236L12 2.15771L15.0903 8.41236L22 9.41462L17 14.2829L18.1807 21.1577L12 17.9119Z"
+                        fill="#FFD416"
+                      />
+                    </svg>
+                  </span>
+                </div>
+                <!-- 評論 -->
+                <p class="fs-8 text-text-secondary fw-normal">
+                  收到覺得品質非常好，質量好，使用感覺專業，而且出貨速度我覺得算蠻快的，售後服務也蠻好的，老闆很有耐心，客服耐心解答疑問，售後服務到位。總體而言很推！
+                </p>
+              </div>
+            </li>
+          </ul>
         </div>
       </section>
     </main>
