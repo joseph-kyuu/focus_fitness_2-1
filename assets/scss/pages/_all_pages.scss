@@ -62,6 +62,12 @@
   background: $primary-400;
 }
 
+.active-3 {
+  border: 2px solid $primary-400;
+  // box-shadow: 水平位移 垂直位移 模糊半徑 擴散半徑 顏色;
+  box-shadow: 0 0 0 3px $primary-400-o15;
+}
+
 .hover-1:hover {
   color: $primary-400;
 }
