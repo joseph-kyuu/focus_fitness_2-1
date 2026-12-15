@@ -202,50 +202,90 @@
               </ul>
             </div>
             <!-- 社群媒體 -->
-            <div class="d-flex align-items-center gap-7">
-              <p class="fs-sm-6 fs-7">分享</p>
-              <ul class="list-unstyled d-flex align-items-center gap-3">
-                <li class="d-flex align-items-center">
-                  <a href="#">
-                    <img
-                      class=""
-                      src="../assets/images/ic_fb.png"
-                      alt="facebook"
-                      title="facebook"
+            <div
+              class="d-flex justify-content-between align-items-center gap-7"
+            >
+              <div>
+                <p class="fs-sm-6 fs-7">分享</p>
+                <ul class="list-unstyled d-flex align-items-center gap-3">
+                  <li class="d-flex align-items-center">
+                    <a href="#">
+                      <img
+                        class=""
+                        src="../assets/images/ic_fb.png"
+                        alt="facebook"
+                        title="facebook"
+                      />
+                    </a>
+                  </li>
+                  <li class="d-flex align-items-center">
+                    <a href="#">
+                      <img
+                        class=""
+                        src="../assets/images/ic_ig.png"
+                        alt="ig"
+                        title="ig"
+                      />
+                    </a>
+                  </li>
+                  <li class="d-flex align-items-center">
+                    <a href="#">
+                      <img
+                        class=""
+                        src="../assets/images/ic_line.png"
+                        alt="line"
+                        title="line"
+                      />
+                    </a>
+                  </li>
+                  <li class="d-flex align-items-center">
+                    <a href="#">
+                      <img
+                        class=""
+                        src="../assets/images/ic_share.png"
+                        alt="share"
+                        title="share"
+                      />
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <!-- 收藏按鈕 -->
+              <div class="hover-3">
+                <a class="d-flex align-items-center empty-favorite" href="#">
+                  <svg
+                    width="36"
+                    height="36"
+                    viewBox="0 0 24 24"
+                    fill="#E1FF00"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M6.19094 21.8547C5.6948 22.2117 5.00293 21.8571 5.00293 21.2459V6.25C5.00293 4.45507 6.458 3 8.25293 3H15.7513C17.5462 3 19.0013 4.45507 19.0013 6.25V21.2459C19.0013 21.8571 18.3094 22.2117 17.8133 21.8547L12.0021 17.6738L6.19094 21.8547ZM17.5013 6.25C17.5013 5.2835 16.7178 4.5 15.7513 4.5H8.25293C7.28643 4.5 6.50293 5.2835 6.50293 6.25V19.7824L11.5641 16.141C11.8258 15.9528 12.1785 15.9528 12.4401 16.141L17.5013 19.7824V6.25Z"
+                      fill="#E1FF00"
+                      stroke-width="0.5"
+                      stroke="#E1FF00"
                     />
-                  </a>
-                </li>
-                <li class="d-flex align-items-center">
-                  <a href="#">
-                    <img
-                      class=""
-                      src="../assets/images/ic_ig.png"
-                      alt="ig"
-                      title="ig"
+                  </svg>
+                </a>
+                <a
+                  class="p-2 d-flex align-items-center solid-favorite"
+                  href="#"
+                >
+                  <svg
+                    width="36"
+                    height="36"
+                    viewBox="0 0 24 24"
+                    fill="#E1FF00"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M15.751 3C17.5459 3 19.001 4.45507 19.001 6.25V21.2461C19.0008 21.8572 18.3095 22.2114 17.8135 21.8545L12.002 17.6738L6.19141 21.8545C5.69532 22.2115 5.00308 21.8572 5.00293 21.2461V6.25C5.00293 4.45507 6.458 3 8.25293 3H15.751Z"
+                      fill="#E1FF00"
                     />
-                  </a>
-                </li>
-                <li class="d-flex align-items-center">
-                  <a href="#">
-                    <img
-                      class=""
-                      src="../assets/images/ic_line.png"
-                      alt="line"
-                      title="line"
-                    />
-                  </a>
-                </li>
-                <li class="d-flex align-items-center">
-                  <a href="#">
-                    <img
-                      class=""
-                      src="../assets/images/ic_share.png"
-                      alt="share"
-                      title="share"
-                    />
-                  </a>
-                </li>
-              </ul>
+                  </svg>
+                </a>
+              </div>
             </div>
           </div>
           <!-- 介紹 -->
@@ -420,12 +460,14 @@
               </div>
             </div>
             <!-- 顏色 -->
-            <div class="mb-9">
+            <div class="mb-sm-9 mb-4">
+              <!-- 標題 -->
               <div class="mb-7">
                 <h3 class="fs-6 text-grey-200 fw-normal">顏色</h3>
               </div>
-              <ul class="list-unstyled d-flex gap-7">
-                <li>
+              <!-- 按鈕 -->
+              <ul class="list-unstyled d-flex gap-7 flex-wrap">
+                <li class="flex-shrink-0">
                   <input
                     type="radio"
                     class="btn-check"
@@ -434,12 +476,12 @@
                     autocomplete="off"
                   />
                   <label
-                    class="btn btn-sm btn-outline-text-primay-custom rounded-3"
+                    class="btn btn-sm btn-outline-text-primay-custom fs-6 rounded-3"
                     for="option1"
                     >牛皮棕</label
                   >
                 </li>
-                <li>
+                <li class="flex-shrink-0">
                   <input
                     type="radio"
                     class="btn-check"
@@ -448,12 +490,12 @@
                     autocomplete="off"
                   />
                   <label
-                    class="btn btn-sm btn-outline-text-primay-custom rounded-3"
+                    class="btn btn-sm btn-outline-text-primay-custom fs-6 rounded-3"
                     for="option2"
                     >牛皮棕</label
                   >
                 </li>
-                <li>
+                <li class="flex-shrink-0">
                   <input
                     type="radio"
                     class="btn-check"
@@ -462,12 +504,12 @@
                     autocomplete="off"
                   />
                   <label
-                    class="btn btn-sm btn-outline-text-primay-custom rounded-3"
+                    class="btn btn-sm btn-outline-text-primay-custom fs-6 rounded-3"
                     for="option3"
                     >牛皮棕</label
                   >
                 </li>
-                <li>
+                <li class="flex-shrink-0">
                   <input
                     type="radio"
                     class="btn-check"
@@ -476,12 +518,12 @@
                     autocomplete="off"
                   />
                   <label
-                    class="btn btn-sm btn-outline-text-primay-custom rounded-3"
+                    class="btn btn-sm btn-outline-text-primay-custom fs-6 rounded-3"
                     for="option4"
                     >牛皮棕</label
                   >
                 </li>
-                <li>
+                <li class="flex-shrink-0">
                   <input
                     type="radio"
                     class="btn-check"
@@ -490,7 +532,7 @@
                     autocomplete="off"
                   />
                   <label
-                    class="btn btn-sm btn-outline-text-primay-custom rounded-3"
+                    class="btn btn-sm btn-outline-text-primay-custom fs-6 rounded-3"
                     for="option5"
                     >牛皮棕</label
                   >
@@ -498,7 +540,7 @@
               </ul>
             </div>
             <!-- 尺寸 -->
-            <div class="mb-9">
+            <div class="mb-sm-9 mb-4">
               <div class="mb-7">
                 <h3 class="fs-6 text-grey-200 fw-normal">尺寸</h3>
               </div>
@@ -512,7 +554,7 @@
                     autocomplete="off"
                   />
                   <label
-                    class="btn btn-sm btn-outline-text-primay-custom rounded-3"
+                    class="btn btn-sm btn-outline-text-primay-custom fs-6 rounded-3"
                     for="free"
                     >單一尺寸</label
                   >
@@ -520,12 +562,14 @@
               </ul>
             </div>
             <!-- 數量 -->
-            <div class="mb-9">
+            <div class="mb-sm-9 mb-4">
+              <!-- 標題 -->
               <div class="mb-7">
                 <h3 class="fs-6 text-grey-200 fw-normal">數量</h3>
               </div>
+              <!-- 按鈕 -->
               <div
-                class="d-inline-flex align-items-center bg-grey-0-o20 rounded-pill px-2"
+                class="d-inline-lg-flex d-flex justify-content-between align-items-center bg-grey-0-o20 rounded-pill px-2"
               >
                 <!-- 增加 -->
                 <button class="btn border-none p-2 text-grey-0">
@@ -559,65 +603,28 @@
               </div>
             </div>
             <!-- CTA -->
-            <div class="mb-9 d-flex gap-7">
-              <!-- 加入購物車、直接購買 -->
-              <div class="d-flex gap-7">
-                <button class="btn btn-lg btn-primary-50-o20-custom">
-                  加入購物車
-                </button>
-                <button class="btn btn-lg btn-primary-400-custom">
-                  加入購物車
-                </button>
-              </div>
-              <!-- 收藏按鈕 -->
-              <div class="hover-3">
-                <a
-                  class="p-2 d-flex align-items-center empty-favorite"
-                  href="#"
-                >
-                  <svg
-                    width="36"
-                    height="36"
-                    viewBox="0 0 24 24"
-                    fill="#E1FF00"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M6.19094 21.8547C5.6948 22.2117 5.00293 21.8571 5.00293 21.2459V6.25C5.00293 4.45507 6.458 3 8.25293 3H15.7513C17.5462 3 19.0013 4.45507 19.0013 6.25V21.2459C19.0013 21.8571 18.3094 22.2117 17.8133 21.8547L12.0021 17.6738L6.19094 21.8547ZM17.5013 6.25C17.5013 5.2835 16.7178 4.5 15.7513 4.5H8.25293C7.28643 4.5 6.50293 5.2835 6.50293 6.25V19.7824L11.5641 16.141C11.8258 15.9528 12.1785 15.9528 12.4401 16.141L17.5013 19.7824V6.25Z"
-                      fill="#E1FF00"
-                      stroke-width="0.5"
-                      stroke="#E1FF00"
-                    />
-                  </svg>
-                </a>
-                <a
-                  class="p-2 d-flex align-items-center solid-favorite"
-                  href="#"
-                >
-                  <svg
-                    width="36"
-                    height="36"
-                    viewBox="0 0 24 24"
-                    fill="#E1FF00"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M15.751 3C17.5459 3 19.001 4.45507 19.001 6.25V21.2461C19.0008 21.8572 18.3095 22.2114 17.8135 21.8545L12.002 17.6738L6.19141 21.8545C5.69532 22.2115 5.00308 21.8572 5.00293 21.2461V6.25C5.00293 4.45507 6.458 3 8.25293 3H15.751Z"
-                      fill="#E1FF00"
-                    />
-                  </svg>
-                </a>
-              </div>
+            <div
+              class="mb-sm-9 mb-4 d-flex gap-7 flex-sm-row flex-column w-100"
+            >
+              <button class="btn btn-lg btn-primary-50-o20-custom w-100">
+                加入購物車
+              </button>
+              <button class="btn btn-lg btn-primary-400-custom w-100">
+                加入購物車
+              </button>
             </div>
             <!-- 其他說明 -->
             <div>
               <!-- 商品資訊 -->
-              <div class="accordion mb-3" id="accordionPanelsStayOpenExample">
+              <div
+                class="accordion mb-sm-3 mb-2"
+                id="accordionPanelsStayOpenExample"
+              >
                 <div class="accordion-item">
                   <!-- 標題按鈕 -->
                   <h2 class="accordion-header">
                     <button
-                      class="accordion-button p-8 fs-9 text-text-primay fw-bold border border-secondary-600"
+                      class="accordion-button p-sm-8 p-7 fs-9 text-text-primay fw-bold border border-secondary-600"
                       type="button"
                       data-bs-toggle="collapse"
                       data-bs-target="#product-info"
@@ -633,7 +640,9 @@
                     class="accordion-collapse collapse show border border-secondary-600"
                   >
                     <!-- 段落 -->
-                    <div class="accordion-body pt-0 pe-8 pb-8 ps-8">
+                    <div
+                      class="accordion-body pt-0 pe-sm-8 pe-7 pb-sm-8 pb-7 ps-sm-8 ps-7"
+                    >
                       <!-- 段落一 -->
                       <div class="mb-8">
                         <div>
@@ -673,12 +682,11 @@
                         </div>
                       </div>
                       <!-- 段落三 -->
-                      <ul class="list-unstyled">
-                        <li>・材質：牛皮 / SBR</li>
-                        <li>・顏色：牛皮棕 / 牛皮黑 / 牛皮紅</li>
+                      <ul>
+                        <li>材質：牛皮 / SBR</li>
+                        <li>顏色：牛皮棕 / 牛皮黑 / 牛皮紅</li>
                         <li>
-                          ・尺寸：寬18cm / 長21cm / 綁帶長 35.5cm
-                          (男女皆可適用)。
+                          尺寸：寬18cm / 長21cm / 綁帶長 35.5cm (男女皆可適用)。
                         </li>
                       </ul>
                     </div>
@@ -686,12 +694,15 @@
                 </div>
               </div>
               <!-- 購物須知 -->
-              <div class="accordion mb-3" id="accordionPanelsStayOpenExample">
+              <div
+                class="accordion mb-sm-3 mb-2"
+                id="accordionPanelsStayOpenExample"
+              >
                 <div class="accordion-item">
                   <!-- 標題按鈕 -->
                   <h2 class="accordion-header">
                     <button
-                      class="accordion-button p-8 fs-9 text-text-primay fw-bold border border-secondary-600"
+                      class="accordion-button p-sm-8 p-7 fs-9 text-text-primay fw-bold border border-secondary-600"
                       type="button"
                       data-bs-toggle="collapse"
                       data-bs-target="#shopping-info"
@@ -707,7 +718,9 @@
                     class="accordion-collapse collapse show border border-secondary-600"
                   >
                     <!-- 段落 -->
-                    <div class="accordion-body pt-0 pe-8 pb-8 ps-8">
+                    <div
+                      class="accordion-body pt-0 pe-sm-8 pe-7 pb-sm-8 pb-7 ps-sm-8 ps-7"
+                    >
                       <div>
                         <div>
                           <ul class="list-unstyled">
@@ -715,7 +728,7 @@
                             <li class="mb-3 d-flex">
                               <!-- 圖片 -->
                               <div
-                                class="me-3 p-2 bg-primary-950 rounded-circle"
+                                class="me-3 p-2 bg-primary-950 rounded-circle align-self-sm-center align-self-start flex-shrink-0"
                               >
                                 <img
                                   src="../assets/images/ic_box.png"
@@ -739,7 +752,7 @@
                             <li class="mb-3 d-flex">
                               <!-- 圖片 -->
                               <div
-                                class="me-3 p-2 bg-primary-950 rounded-circle"
+                                class="me-3 p-2 bg-primary-950 rounded-circle align-self-sm-center align-self-start flex-shrink-0"
                               >
                                 <img
                                   src="../assets/images/ic_wallet.png"
@@ -763,7 +776,7 @@
                             <li class="mb-3 d-flex">
                               <!-- 圖片 -->
                               <div
-                                class="me-3 p-2 bg-primary-950 rounded-circle align-self-center flex-shrink-0"
+                                class="me-3 p-2 bg-primary-950 rounded-circle align-self-sm-center align-self-start flex-shrink-0"
                               >
                                 <img
                                   src="../assets/images/ic_nfo.png"
@@ -791,12 +804,15 @@
                 </div>
               </div>
               <!-- 優惠活動 -->
-              <div class="accordion mb-3" id="accordionPanelsStayOpenExample">
+              <div
+                class="accordion mb-sm-3 mb-2"
+                id="accordionPanelsStayOpenExample"
+              >
                 <div class="accordion-item">
                   <!-- 標題按鈕 -->
                   <h2 class="accordion-header">
                     <button
-                      class="accordion-button p-8 fs-9 text-text-primay fw-bold border border-secondary-600"
+                      class="accordion-button p-sm-8 p-7 fs-9 text-text-primay fw-bold border border-secondary-600"
                       type="button"
                       data-bs-toggle="collapse"
                       data-bs-target="#promotional-events"
@@ -812,7 +828,9 @@
                     class="accordion-collapse collapse show border border-secondary-600"
                   >
                     <!-- 段落 -->
-                    <div class="accordion-body pt-0 pe-8 pb-8 ps-8">
+                    <div
+                      class="accordion-body pt-0 pe-sm-8 pe-7 pb-sm-8 pb-7 ps-sm-8 ps-7"
+                    >
                       <div>
                         <div>
                           <ul class="list-unstyled">
@@ -820,7 +838,7 @@
                             <li class="mb-3 d-flex align-items-center">
                               <!-- 圖片 -->
                               <div
-                                class="me-3 p-2 bg-primary-950 rounded-circle"
+                                class="me-3 p-2 bg-primary-950 rounded-circle align-self-sm-center align-self-start flex-shrink-0"
                               >
                                 <img
                                   src="../assets/images/ic_coupon.png"
@@ -837,7 +855,7 @@
                             <li class="mb-3 d-flex align-items-center">
                               <!-- 圖片 -->
                               <div
-                                class="me-3 p-2 bg-primary-950 rounded-circle"
+                                class="me-3 p-2 bg-primary-950 rounded-circle align-self-sm-center align-self-start flex-shrink-0"
                               >
                                 <img
                                   src="../assets/images/ic_coupon.png"
@@ -854,7 +872,7 @@
                             <li class="mb-3 d-flex align-items-center">
                               <!-- 圖片 -->
                               <div
-                                class="me-3 p-2 bg-primary-950 rounded-circle"
+                                class="me-3 p-2 bg-primary-950 rounded-circle align-self-sm-center align-self-start flex-shrink-0"
                               >
                                 <img
                                   src="../assets/images/ic_coupon.png"
