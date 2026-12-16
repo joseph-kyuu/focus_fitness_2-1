@@ -8,7 +8,169 @@
   </head>
   <body>
     <%- include('./layout/header'); -%>
-    <main></main>
+    <main class="pt-27">
+      <section class="container">
+        <div
+          class="p-sm-8 p-7 bg-grey-0 bg-opacity-25 inner-glow backdrop-filter-30 rounded-4"
+        >
+          <div class="row align-items-center flex-lg-row flex-column">
+            <!-- 圖片 -->
+            <div class="col">
+              <img
+                class="rounded-4 d-lg-block d-none"
+                src="../assets/images/content.png"
+                alt="形象圖"
+                title="形象圖"
+              />
+              <img
+                class="d-lg-none w-100"
+                src="../assets/images/content-2.png"
+                alt="形象圖"
+                title="形象圖"
+              />
+            </div>
+            <!-- 表單 -->
+            <div class="col">
+              <div class="p-8">
+                <!-- 標題、副標 -->
+                <div class="mb-8">
+                  <!-- 標題 -->
+                  <div class="mb-sm-3 mb-7">
+                    <h2 class="fs-sm-9 fs-8 text-primary-400 fw-bold lh-base">
+                      / Log in /
+                    </h2>
+                  </div>
+                  <!-- 副標 -->
+                  <div class="mb-sm-3 mb-7">
+                    <h2 class="fs-sm-2 fs-5 fw-bold">會員登入</h2>
+                  </div>
+                </div>
+                <!-- 表單 -->
+                <form class="mb-3">
+                  <!-- 帳號 -->
+                  <div class="mb-3">
+                    <label for="account" class="form-label"
+                      >帳號<span class="text-alert-danger-normal"
+                        >*</span
+                      ></label
+                    >
+                    <input
+                      type="text"
+                      class="form-control px-7"
+                      id="account"
+                      aria-describedby="account"
+                      placeholder="輸入手機號碼 / 電子郵件帳號"
+                    />
+                  </div>
+                  <!-- 密碼 -->
+                  <div class="mb-3">
+                    <label for="password" class="form-label"
+                      >密碼<span class="text-alert-danger-normal"
+                        >*</span
+                      ></label
+                    >
+                    <input
+                      type="password"
+                      class="form-control px-7"
+                      id="password"
+                      aria-describedby="password"
+                      placeholder="輸入密碼"
+                    />
+                  </div>
+                  <!-- 忘記密碼 -->
+                  <div class="mb-8">
+                    <a
+                      href="#"
+                      class="fs-8 text-primary-400 fw-bold text-decoration-underline"
+                      >忘記密碼</a
+                    >
+                  </div>
+                  <!-- CTA -->
+                  <button
+                    type="submit"
+                    class="btn btn-primary-400-custom w-100"
+                  >
+                    登入
+                  </button>
+                </form>
+                <!-- 或 -->
+                <div class="mb-3 d-flex align-items-center">
+                  <hr class="w-100 me-3" />
+                  <p class="fs-8 text-text-secondary fw-noraml">或</p>
+                  <hr class="w-100 ms-3" />
+                </div>
+                <!-- 其他登入按鈕 -->
+                <ul
+                  class="mb-3 list-unstyled d-flex gap-sm-8 gap-3 flex-xl-row flex-column"
+                >
+                  <li class="w-100">
+                    <button
+                      class="btn btn-sm bg-opacity-25 inner-glow backdrop-filter-30 rounded-6 d-flex gap-1 justify-content-center align-items-center w-100"
+                    >
+                      <span>
+                        <img
+                          src="../assets/images/ic_google.png"
+                          alt="google"
+                          title="google"
+                        />
+                      </span>
+                      <span class="fs-8 text-text-primay bg-normal"
+                        >Google 登入</span
+                      >
+                    </button>
+                  </li>
+                  <li class="w-100">
+                    <button
+                      class="btn btn-sm bg-opacity-25 inner-glow backdrop-filter-30 rounded-6 d-flex gap-1 justify-content-center align-items-center w-100"
+                    >
+                      <span>
+                        <img
+                          src="../assets/images/ic_line2.png"
+                          alt="line"
+                          title="line"
+                        />
+                      </span>
+                      <span class="fs-8 text-text-primay bg-normal"
+                        >Line 登入</span
+                      >
+                    </button>
+                  </li>
+                  <li class="w-100">
+                    <button
+                      class="btn btn-sm bg-opacity-25 inner-glow backdrop-filter-30 rounded-6 d-flex gap-1 justify-content-center align-items-center w-100"
+                    >
+                      <span>
+                        <img
+                          src="../assets/images/ic_fb2.png"
+                          alt="fb"
+                          title="fb"
+                        />
+                      </span>
+                      <span class="fs-8 text-text-primay bg-normal"
+                        >Facebook 登入</span
+                      >
+                    </button>
+                  </li>
+                </ul>
+                <!-- 註冊 -->
+                <div>
+                  <p class="text-end">
+                    <span class="fs-8 text-text-primay fw-normal"
+                      >還沒有帳號？</span
+                    >
+                    <a
+                      href="#"
+                      class="fs-8 text-primary-400 fw-bold text-decoration-underline"
+                      >點擊這裡註冊</a
+                    >
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
     <%- include('./layout/footer'); -%>
     <script type="module" src="../main.js"></script>
   </body>
