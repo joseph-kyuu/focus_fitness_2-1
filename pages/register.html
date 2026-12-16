@@ -4,11 +4,286 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>登入 / 註冊</title>
+    <title>註冊</title>
   </head>
   <body>
     <%- include('./layout/header'); -%>
-    <main class="pt-sm-27 pt-21 bg-2"></main>
+    <main class="pt-sm-27 pt-21 bg-2">
+      <section class="container">
+        <div
+          class="p-sm-8 p-7 bg-grey-0 bg-opacity-25 inner-glow backdrop-filter-30 rounded-4"
+        >
+          <div class="row align-items-center flex-lg-row flex-column">
+            <!-- 圖片 -->
+            <div class="col">
+              <img
+                class="rounded-4 d-lg-block d-none object-fit-cover"
+                src="../assets/images/content-1.png"
+                alt="形象圖"
+                title="形象圖"
+              />
+              <img
+                class="d-lg-none w-100 object-fit-cover"
+                src="../assets/images/content-3.png"
+                alt="形象圖"
+                title="形象圖"
+              />
+            </div>
+            <!-- 表單 -->
+            <div class="col">
+              <div class="p-8">
+                <!-- 標題、副標 -->
+                <div class="mb-8">
+                  <!-- 標題 -->
+                  <div class="mb-sm-3 mb-7">
+                    <h2 class="fs-sm-9 fs-8 text-primary-400 fw-bold lh-base">
+                      / Sign up /
+                    </h2>
+                  </div>
+                  <!-- 副標 -->
+                  <div class="mb-sm-3 mb-7">
+                    <h2 class="fs-sm-2 fs-5 fw-bold">註冊會員</h2>
+                  </div>
+                </div>
+                <!-- 表單 -->
+                <form class="mb-3">
+                  <div class="mb-3 d-flex gap-3 d-flex-sm-row flex-column">
+                    <!-- 姓名 -->
+                    <div class="w-100">
+                      <label for="name" class="form-label"
+                        >姓名<span class="text-alert-danger-normal"
+                          >*</span
+                        ></label
+                      >
+                      <input
+                        type="text"
+                        class="form-control px-7"
+                        id="name"
+                        aria-describedby="name"
+                        placeholder="輸入姓名"
+                      />
+                    </div>
+                    <!-- 聯絡電話 -->
+                    <div class="w-100">
+                      <label for="phone" class="form-label"
+                        >聯絡電話<span class="text-alert-danger-normal"
+                          >*</span
+                        ></label
+                      >
+                      <input
+                        type="text"
+                        class="form-control px-7"
+                        id="phone"
+                        aria-describedby="phone"
+                        placeholder="輸入聯絡電話"
+                      />
+                    </div>
+                  </div>
+                  <!-- 電子郵件 -->
+                  <div class="mb-3 w-100">
+                    <label for="email" class="form-label"
+                      >電子郵件<span class="text-alert-danger-normal"
+                        >*</span
+                      ></label
+                    >
+                    <input
+                      type="email"
+                      class="form-control px-7"
+                      id="email"
+                      aria-describedby="email"
+                      placeholder="輸入電子郵件"
+                    />
+                  </div>
+                  <!-- 電子郵件驗證碼 -->
+                  <div class="mb-3 d-flex gap-3 align-items-end">
+                    <!-- 電子郵件驗證碼 -->
+                    <div class="w-100">
+                      <label for="validationNum" class="form-label"
+                        >電子郵件驗證碼<span class="text-alert-danger-normal"
+                          >*</span
+                        ></label
+                      >
+                      <input
+                        type="text"
+                        class="form-control px-7"
+                        id="validationNum"
+                        aria-describedby="validationNum"
+                        placeholder="輸入驗證碼"
+                      />
+                    </div>
+                    <button class="btn btn-primary-50-o20-custom flex-shrink-0">
+                      發送驗證碼
+                    </button>
+                  </div>
+                  <!-- 密碼 -->
+                  <div class="mb-3 w-100">
+                    <label for="password" class="form-label"
+                      >密碼<span class="text-alert-danger-normal"
+                        >*</span
+                      ></label
+                    >
+                    <div class="position-relative">
+                      <input
+                        type="password"
+                        class="form-control px-7"
+                        id="password"
+                        aria-describedby="password"
+                        placeholder="輸入密碼"
+                      />
+                      <button
+                        class="btn position-absolute top-50 end-0 translate-middle-y py-2 px-7 border-0"
+                      >
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M12 5C18.263 5 21.7705 11.8337 21.9375 12.167C22.0208 12.3337 22.0208 12.6663 21.9375 12.833C21.7705 13.1663 18.263 20 12 20C5.73832 20 2.23094 13.1698 2.0625 12.917C1.97903 12.6671 1.9791 12.4169 2.0625 12.167C2.22951 11.8337 5.73695 5 12 5ZM12 6.66699C7.49088 6.66699 4.48422 11.1664 3.73242 12.5C4.56749 13.8333 7.49061 18.334 12 18.334C16.5092 18.3337 19.4315 13.8333 20.2666 12.5C19.4313 11.1663 16.5088 6.66723 12 6.66699ZM12 9.16699C13.8371 9.16699 15.3406 10.6668 15.3408 12.5C15.3408 14.3333 13.8372 15.834 12 15.834C10.163 15.8337 8.66016 14.3332 8.66016 12.5C8.66033 10.667 10.1632 9.16724 12 9.16699ZM12 10.833C11.0815 10.8331 10.3301 11.5834 10.3301 12.5C10.3303 13.4164 11.0816 14.1659 12 14.166C12.9185 14.166 13.6697 13.4165 13.6699 12.5C13.6699 11.5833 12.9186 10.833 12 10.833Z"
+                            fill="#F3F4EF"
+                          />
+                          <path
+                            d="M2.45933 2.45962C2.71317 2.20578 3.19838 2.27944 3.54309 2.62414L21.4992 20.5803C21.8439 20.925 21.9176 21.4102 21.6637 21.664C21.4099 21.9179 20.9247 21.8442 20.58 21.4995L2.62385 3.54338C2.27914 3.19868 2.20549 2.71346 2.45933 2.45962Z"
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            fill="#F3F4EF"
+                          />
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                  <!-- 再次輸入密碼 -->
+                  <div class="mb-3 w-100">
+                    <label for="repassword" class="form-label"
+                      >再次輸入密碼<span class="text-alert-danger-normal"
+                        >*</span
+                      ></label
+                    >
+                    <div class="position-relative">
+                      <input
+                        type="password"
+                        class="form-control px-7"
+                        id="repassword"
+                        aria-describedby="repassword"
+                        placeholder="再次輸入密碼"
+                      />
+                      <button
+                        class="btn position-absolute top-50 end-0 translate-middle-y py-2 px-7 border-0"
+                      >
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M12 5C18.263 5 21.7705 11.8337 21.9375 12.167C22.0208 12.3337 22.0208 12.6663 21.9375 12.833C21.7705 13.1663 18.263 20 12 20C5.73832 20 2.23094 13.1698 2.0625 12.917C1.97903 12.6671 1.9791 12.4169 2.0625 12.167C2.22951 11.8337 5.73695 5 12 5ZM12 6.66699C7.49088 6.66699 4.48422 11.1664 3.73242 12.5C4.56749 13.8333 7.49061 18.334 12 18.334C16.5092 18.3337 19.4315 13.8333 20.2666 12.5C19.4313 11.1663 16.5088 6.66723 12 6.66699ZM12 9.16699C13.8371 9.16699 15.3406 10.6668 15.3408 12.5C15.3408 14.3333 13.8372 15.834 12 15.834C10.163 15.8337 8.66016 14.3332 8.66016 12.5C8.66033 10.667 10.1632 9.16724 12 9.16699ZM12 10.833C11.0815 10.8331 10.3301 11.5834 10.3301 12.5C10.3303 13.4164 11.0816 14.1659 12 14.166C12.9185 14.166 13.6697 13.4165 13.6699 12.5C13.6699 11.5833 12.9186 10.833 12 10.833Z"
+                            fill="#F3F4EF"
+                          />
+                          <path
+                            d="M2.45933 2.45962C2.71317 2.20578 3.19838 2.27944 3.54309 2.62414L21.4992 20.5803C21.8439 20.925 21.9176 21.4102 21.6637 21.664C21.4099 21.9179 20.9247 21.8442 20.58 21.4995L2.62385 3.54338C2.27914 3.19868 2.20549 2.71346 2.45933 2.45962Z"
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            fill="#F3F4EF"
+                          />
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="mb-1">
+                    <p class="fs-8 text-grey-200 fw-normal text-center">
+                      註冊即表示同意會員隱私條款及會員權益
+                    </p>
+                  </div>
+                  <!-- CTA -->
+                  <button
+                    type="submit"
+                    class="btn btn-primary-400-custom w-100"
+                  >
+                    註冊
+                  </button>
+                </form>
+                <!-- 或 -->
+                <div class="mb-3 d-flex align-items-center">
+                  <hr class="w-100 me-3" />
+                  <p class="fs-8 text-text-secondary fw-noraml">或</p>
+                  <hr class="w-100 ms-3" />
+                </div>
+                <!-- 其他登入按鈕 -->
+                <ul
+                  class="mb-3 list-unstyled d-flex gap-sm-8 gap-3 flex-xl-row flex-column"
+                >
+                  <li class="w-100">
+                    <button
+                      class="btn btn-sm bg-opacity-25 inner-glow backdrop-filter-30 rounded-6 d-flex gap-1 justify-content-center align-items-center w-100"
+                    >
+                      <span>
+                        <img
+                          src="../assets/images/ic_google.png"
+                          alt="google"
+                          title="google"
+                        />
+                      </span>
+                      <span class="fs-8 text-text-primay bg-normal"
+                        >Google 登入</span
+                      >
+                    </button>
+                  </li>
+                  <li class="w-100">
+                    <button
+                      class="btn btn-sm bg-opacity-25 inner-glow backdrop-filter-30 rounded-6 d-flex gap-1 justify-content-center align-items-center w-100"
+                    >
+                      <span>
+                        <img
+                          src="../assets/images/ic_line2.png"
+                          alt="line"
+                          title="line"
+                        />
+                      </span>
+                      <span class="fs-8 text-text-primay bg-normal"
+                        >Line 登入</span
+                      >
+                    </button>
+                  </li>
+                  <li class="w-100">
+                    <button
+                      class="btn btn-sm bg-opacity-25 inner-glow backdrop-filter-30 rounded-6 d-flex gap-1 justify-content-center align-items-center w-100"
+                    >
+                      <span>
+                        <img
+                          src="../assets/images/ic_fb2.png"
+                          alt="fb"
+                          title="fb"
+                        />
+                      </span>
+                      <span class="fs-8 text-text-primay bg-normal"
+                        >Facebook 登入</span
+                      >
+                    </button>
+                  </li>
+                </ul>
+                <!-- 註冊 -->
+                <div>
+                  <p class="text-end">
+                    <span class="fs-8 text-text-primay fw-normal"
+                      >已有帳號？</span
+                    >
+                    <a
+                      href="#"
+                      class="fs-8 text-primary-400 fw-bold text-decoration-underline"
+                      >登入</a
+                    >
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
     <%- include('./layout/footer'); -%>
     <script type="module" src="../main.js"></script>
   </body>
