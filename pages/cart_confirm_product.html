@@ -8,9 +8,9 @@
   </head>
   <body>
     <%- include('./layout/header'); -%>
-    <main class="pt-28">
+    <main class="pt-sm-28 pt-21">
       <!-- steps -->
-      <section class="container mb-5">
+      <section class="container mb-sm-5 mb-4">
         <ul class="list-unstyled d-flex gap-md-9 gap-2 justify-content-center">
           <!-- 確認購買商品 -->
           <li class="d-flex gap-lg-9 gap-2 align-items-center">
@@ -118,13 +118,15 @@
       <!-- products -->
       <section class="container">
         <!-- 須配送商品 -->
-        <div class="mb-9 border border-secondary-600 rounded-6">
+        <div class="mb-sm-9 mb-4 border border-secondary-600 rounded-6">
           <!-- 標題 -->
-          <div class="py-4 bg-blue-700 rounded-top-start-6 rounded-top-end-6">
+          <div
+            class="py-sm-4 py-7 bg-blue-700 rounded-top-start-6 rounded-top-end-6"
+          >
             <h2 class="fs-9 fw-bold lh-base text-center">須配送商品</h2>
           </div>
           <!-- 選取全部 -->
-          <div class="px-4 py-3 border-bottom border-blue-600">
+          <div class="px-sm-4 py-sm-3 p-7 border-bottom border-blue-600">
             <div class="form-check">
               <input class="form-check-input" type="checkbox" id="selectAll" />
               <label class="form-check-label" for="selectAll"> 選取全部 </label>
@@ -134,10 +136,10 @@
           <div>
             <ul class="list-unstyled">
               <li
-                class="p-4 d-flex justify-content-between border-bottom border-blue-600"
+                class="p-md-4 p-7 d-flex gap-3 justify-content-between border-bottom border-blue-600 flex-sm-row flex-column"
               >
                 <!-- 選取、商品 -->
-                <div class="d-flex gap-3 align-items-center">
+                <div class="d-flex gap-sm-3 gap-2 align-items-center">
                   <!-- 選取 -->
                   <div class="form-check">
                     <input
@@ -147,7 +149,7 @@
                     />
                   </div>
                   <!-- 商品 -->
-                  <div class="d-flex gap-4">
+                  <div class="d-flex gap-sm-4 gap-7">
                     <!-- 圖片 -->
                     <div>
                       <img
@@ -160,22 +162,26 @@
                     <!-- 資訊 -->
                     <div>
                       <!-- 名稱 -->
-                      <div class="mb-7">
-                        <h2 class="fs-5 fw-bold">Focus耐磨皮格拉力帶</h2>
+                      <div class="mb-sm-7 mb-6">
+                        <h2 class="fs-sm-5 fs-8 fw-bold">
+                          Focus耐磨皮格拉力帶
+                        </h2>
                       </div>
                       <!-- 顏色 -->
-                      <div class="mb-7">
-                        <p class="fs-6 text-grey-500 fw-normal">顏色：經典黑</p>
+                      <div class="mb-sm-7 mb-6">
+                        <p class="fs-sm-6 fs-7 text-grey-500 fw-normal">
+                          顏色：經典黑
+                        </p>
                       </div>
                       <!-- 尺寸 -->
-                      <div class="mb-7">
-                        <p class="fs-6 text-grey-500 fw-normal">
+                      <div class="mb-sm-7 mb-6">
+                        <p class="fs-sm-6 fs-7 text-grey-500 fw-normal">
                           尺寸：單一尺寸
                         </p>
                       </div>
                       <!-- 數量 -->
                       <div
-                        class="d-inline-lg-flex d-flex justify-content-between align-items-center bg-grey-0-o20 rounded-pill px-2"
+                        class="d-inline-lg-flex d-flex justify-content-between align-items-center bg-grey-0-o20 rounded-pill px-sm-2"
                       >
                         <!-- 增加 -->
                         <button class="btn border-none p-2 text-grey-0">
@@ -190,7 +196,7 @@
                           </svg>
                         </button>
                         <!-- 顯示數量 -->
-                        <span class="px-3">2</span>
+                        <span class="px-sm-3">2</span>
                         <!-- 減少 -->
                         <button class="btn border-none p-2 text-grey-0">
                           <svg
@@ -211,27 +217,35 @@
                   </div>
                 </div>
                 <!-- 金額、刪除 -->
-                <div class="d-flex gap-4">
+                <div
+                  class="d-flex gap-sm-4 gap-7 flex-sm-column flex-row-reverse justify-content-between"
+                >
                   <!-- 金額 -->
                   <div>
                     <!-- 價格 -->
                     <div class="mb-7">
-                      <p class="me-7">
-                        <span class="fs-5 fw-bold lh-md">NT$1,280</span>
+                      <p class="text-end">
+                        <span class="me-md-2 fs-sm-5 fs-8 fw-bold lh-md"
+                          >NT$1,280</span
+                        >
                         <span
-                          class="fs-6 text-grey-500 fw-bold text-decoration-line-through"
+                          class="fs-sm-6 fs-7 text-grey-500 fw-bold text-decoration-line-through"
                           >NT$1,280</span
                         >
                       </p>
                     </div>
                     <!-- 省下 -->
                     <div class="mb-7">
-                      <p class="fs-6 text-alert-warning-dark fw-normal">
+                      <p
+                        class="fs-sm-6 fs-7 text-alert-warning-dark fw-normal text-end"
+                      >
                         為您省下17%
                       </p>
                     </div>
                     <!-- 商品狀態 -->
-                    <p class="fs-6 text-primary-500 fw-normal">現貨</p>
+                    <p class="fs-sm-6 fs-7 text-primary-500 fw-normal text-end">
+                      現貨
+                    </p>
                   </div>
                   <!-- 刪除 -->
                   <div class="align-self-end">
@@ -253,10 +267,10 @@
                 </div>
               </li>
               <li
-                class="p-4 d-flex justify-content-between border-bottom border-blue-600"
+                class="p-md-4 p-7 d-flex gap-3 justify-content-between border-bottom border-blue-600 flex-sm-row flex-column"
               >
                 <!-- 選取、商品 -->
-                <div class="d-flex gap-3 align-items-center">
+                <div class="d-flex gap-sm-3 gap-2 align-items-center">
                   <!-- 選取 -->
                   <div class="form-check">
                     <input
@@ -266,36 +280,39 @@
                     />
                   </div>
                   <!-- 商品 -->
-                  <div class="d-flex gap-4">
+                  <div class="d-flex gap-sm-4 gap-7">
                     <!-- 圖片 -->
                     <div>
                       <img
-                        class="h-100 object-fit-cover rounded-3"
+                        class="h-100 object-fit-cover rounded-3 mw-6"
                         src="../assets/images/products/pulling straps/pulling straps-1.png"
                         alt="商品"
                         title="商品"
-                        style="max-width: 160px"
                       />
                     </div>
                     <!-- 資訊 -->
                     <div>
                       <!-- 名稱 -->
-                      <div class="mb-7">
-                        <h2 class="fs-5 fw-bold">Focus耐磨皮格拉力帶</h2>
+                      <div class="mb-sm-7 mb-6">
+                        <h2 class="fs-sm-5 fs-8 fw-bold">
+                          Focus耐磨皮格拉力帶
+                        </h2>
                       </div>
                       <!-- 顏色 -->
-                      <div class="mb-7">
-                        <p class="fs-6 text-grey-500 fw-normal">顏色：經典黑</p>
+                      <div class="mb-sm-7 mb-6">
+                        <p class="fs-sm-6 fs-7 text-grey-500 fw-normal">
+                          顏色：經典黑
+                        </p>
                       </div>
                       <!-- 尺寸 -->
-                      <div class="mb-7">
-                        <p class="fs-6 text-grey-500 fw-normal">
+                      <div class="mb-sm-7 mb-6">
+                        <p class="fs-sm-6 fs-7 text-grey-500 fw-normal">
                           尺寸：單一尺寸
                         </p>
                       </div>
                       <!-- 數量 -->
                       <div
-                        class="d-inline-lg-flex d-flex justify-content-between align-items-center bg-grey-0-o20 rounded-pill px-2"
+                        class="d-inline-lg-flex d-flex justify-content-between align-items-center bg-grey-0-o20 rounded-pill px-sm-2"
                       >
                         <!-- 增加 -->
                         <button class="btn border-none p-2 text-grey-0">
@@ -310,7 +327,7 @@
                           </svg>
                         </button>
                         <!-- 顯示數量 -->
-                        <span class="px-3">2</span>
+                        <span class="px-sm-3">2</span>
                         <!-- 減少 -->
                         <button class="btn border-none p-2 text-grey-0">
                           <svg
@@ -331,27 +348,35 @@
                   </div>
                 </div>
                 <!-- 金額、刪除 -->
-                <div class="d-flex gap-4">
+                <div
+                  class="d-flex gap-sm-4 gap-7 flex-sm-column flex-row-reverse justify-content-between"
+                >
                   <!-- 金額 -->
                   <div>
                     <!-- 價格 -->
                     <div class="mb-7">
-                      <p class="me-7">
-                        <span class="fs-5 fw-bold lh-md">NT$1,280</span>
+                      <p class="text-end">
+                        <span class="me-md-2 fs-sm-5 fs-8 fw-bold lh-md"
+                          >NT$1,280</span
+                        >
                         <span
-                          class="fs-6 text-grey-500 fw-bold text-decoration-line-through"
+                          class="fs-sm-6 fs-7 text-grey-500 fw-bold text-decoration-line-through"
                           >NT$1,280</span
                         >
                       </p>
                     </div>
                     <!-- 省下 -->
                     <div class="mb-7">
-                      <p class="fs-6 text-alert-warning-dark fw-normal">
+                      <p
+                        class="fs-sm-6 fs-7 text-alert-warning-dark fw-normal text-end"
+                      >
                         為您省下17%
                       </p>
                     </div>
                     <!-- 商品狀態 -->
-                    <p class="fs-6 text-primary-500 fw-normal">現貨</p>
+                    <p class="fs-sm-6 fs-7 text-primary-500 fw-normal text-end">
+                      現貨
+                    </p>
                   </div>
                   <!-- 刪除 -->
                   <div class="align-self-end">
@@ -375,23 +400,20 @@
             </ul>
           </div>
           <!-- 免運門檻 -->
-          <div class="py-9 px-17">
+          <div class="py-sm-9 px-sm-17 p-7">
             <p class="fs-8 text-primary-200 fw-normal">已達宅配免運門檻</p>
           </div>
         </div>
         <!-- 免配送商品 -->
-        <div class="mb-9 border border-secondary-600 rounded-6">
+        <div class="mb-sm-9 mb-4 border border-secondary-600 rounded-6">
           <!-- 標題 -->
-          <div class="py-4 bg-blue-700 rounded-top-start-6 rounded-top-end-6">
-            <div class="mb-1">
-              <h2 class="fs-9 fw-bold lh-base text-center">免配送商品</h2>
-            </div>
-            <p class="fs-7 text-secondary-400 fw-normal text-center">
-              請至實體門市櫃台出示訂單編號，並辦理相關手續
-            </p>
+          <div
+            class="py-sm-4 py-7 bg-blue-700 rounded-top-start-6 rounded-top-end-6"
+          >
+            <h2 class="fs-9 fw-bold lh-base text-center">免配送商品</h2>
           </div>
           <!-- 選取全部 -->
-          <div class="px-4 py-3 border-bottom border-blue-600">
+          <div class="px-sm-4 py-sm-3 p-7 border-bottom border-blue-600">
             <div class="form-check">
               <input class="form-check-input" type="checkbox" id="selectAll" />
               <label class="form-check-label" for="selectAll"> 選取全部 </label>
@@ -401,10 +423,10 @@
           <div>
             <ul class="list-unstyled">
               <li
-                class="p-4 d-flex justify-content-between border-bottom border-blue-600"
+                class="p-md-4 p-7 d-flex gap-3 justify-content-between border-bottom border-blue-600 flex-sm-row flex-column"
               >
                 <!-- 選取、商品 -->
-                <div class="d-flex gap-3 align-items-center">
+                <div class="d-flex gap-sm-3 gap-2 align-items-center">
                   <!-- 選取 -->
                   <div class="form-check">
                     <input
@@ -414,33 +436,25 @@
                     />
                   </div>
                   <!-- 商品 -->
-                  <div class="d-flex gap-4">
+                  <div class="d-flex gap-sm-4 gap-7">
                     <!-- 圖片 -->
                     <div>
                       <img
                         class="h-100 object-fit-cover rounded-3 mw-6"
-                        src="../assets/images/products/pulling straps/pulling straps-1.png"
-                        alt="商品"
-                        title="商品"
+                        src="../assets/images/lesson-3.png"
+                        alt="課程"
+                        title="課程"
                       />
                     </div>
                     <!-- 資訊 -->
                     <div>
                       <!-- 名稱 -->
-                      <div class="mb-7">
-                        <h2 class="fs-5 fw-bold">戰鬥有氧</h2>
-                      </div>
-                      <!-- 櫃檯 -->
-                      <div class="mb-31">
-                        <p
-                          class="fs-7 text-secondary-400 fw-normal text-center"
-                        >
-                          請至實體門市櫃台出示訂單編號，並辦理相關手續
-                        </p>
+                      <div class="mb-sm-7 mb-6">
+                        <h2 class="fs-sm-5 fs-8 fw-bold">戰鬥有氧</h2>
                       </div>
                       <!-- 數量 -->
                       <div
-                        class="d-inline-lg-flex d-flex justify-content-between align-items-center bg-grey-0-o20 rounded-pill px-2"
+                        class="mb-sm-7 mb-6 d-inline-lg-flex d-flex justify-content-between align-items-center bg-grey-0-o20 rounded-pill px-sm-2"
                       >
                         <!-- 增加 -->
                         <button class="btn border-none p-2 text-grey-0">
@@ -455,7 +469,7 @@
                           </svg>
                         </button>
                         <!-- 顯示數量 -->
-                        <span class="px-3">2</span>
+                        <span class="px-sm-3">2</span>
                         <!-- 減少 -->
                         <button class="btn border-none p-2 text-grey-0">
                           <svg
@@ -472,31 +486,45 @@
                           </svg>
                         </button>
                       </div>
+                      <!-- 提醒 -->
+                      <div class="mb-sm-7 mb-6">
+                        <p class="fs-sm-6 fs-7 text-grey-500 fw-normal">
+                          請至實體門市櫃台出示訂單編號，並辦理相關手續
+                        </p>
+                      </div>
                     </div>
                   </div>
                 </div>
                 <!-- 金額、刪除 -->
-                <div class="d-flex gap-4">
+                <div
+                  class="d-flex gap-sm-4 gap-7 flex-sm-column flex-row-reverse justify-content-between"
+                >
                   <!-- 金額 -->
                   <div>
                     <!-- 價格 -->
                     <div class="mb-7">
-                      <p class="me-7">
-                        <span class="fs-5 fw-bold lh-md">NT$1,280</span>
+                      <p class="text-end">
+                        <span class="me-md-2 fs-sm-5 fs-8 fw-bold lh-md"
+                          >NT$1,280</span
+                        >
                         <span
-                          class="fs-6 text-grey-500 fw-bold text-decoration-line-through"
+                          class="fs-sm-6 fs-7 text-grey-500 fw-bold text-decoration-line-through"
                           >NT$1,280</span
                         >
                       </p>
                     </div>
                     <!-- 省下 -->
                     <div class="mb-7">
-                      <p class="fs-6 text-alert-warning-dark fw-normal">
+                      <p
+                        class="fs-sm-6 fs-7 text-alert-warning-dark fw-normal text-end"
+                      >
                         為您省下17%
                       </p>
                     </div>
                     <!-- 商品狀態 -->
-                    <p class="fs-6 text-primary-500 fw-normal">現貨</p>
+                    <p class="fs-sm-6 fs-7 text-primary-500 fw-normal text-end">
+                      現貨
+                    </p>
                   </div>
                   <!-- 刪除 -->
                   <div class="align-self-end">
@@ -518,10 +546,10 @@
                 </div>
               </li>
               <li
-                class="p-4 d-flex justify-content-between border-bottom border-blue-600"
+                class="p-md-4 p-7 d-flex gap-3 justify-content-between border-bottom border-blue-600 flex-sm-row flex-column"
               >
                 <!-- 選取、商品 -->
-                <div class="d-flex gap-3 align-items-center">
+                <div class="d-flex gap-sm-3 gap-2 align-items-center">
                   <!-- 選取 -->
                   <div class="form-check">
                     <input
@@ -531,36 +559,25 @@
                     />
                   </div>
                   <!-- 商品 -->
-                  <div class="d-flex gap-4">
+                  <div class="d-flex gap-sm-4 gap-7">
                     <!-- 圖片 -->
                     <div>
                       <img
-                        class="h-100 object-fit-cover rounded-3"
-                        src="../assets/images/products/pulling straps/pulling straps-1.png"
-                        alt="商品"
-                        title="商品"
-                        style="max-width: 160px"
+                        class="h-100 object-fit-cover rounded-3 mw-6"
+                        src="../assets/images/lesson-2.png"
+                        alt="課程"
+                        title="課程"
                       />
                     </div>
                     <!-- 資訊 -->
                     <div>
                       <!-- 名稱 -->
-                      <div class="mb-7">
-                        <h2 class="fs-5 fw-bold">Focus耐磨皮格拉力帶</h2>
-                      </div>
-                      <!-- 顏色 -->
-                      <div class="mb-7">
-                        <p class="fs-6 text-grey-500 fw-normal">顏色：經典黑</p>
-                      </div>
-                      <!-- 尺寸 -->
-                      <div class="mb-7">
-                        <p class="fs-6 text-grey-500 fw-normal">
-                          尺寸：單一尺寸
-                        </p>
+                      <div class="mb-sm-7 mb-6">
+                        <h2 class="fs-sm-5 fs-8 fw-bold">混合有氧</h2>
                       </div>
                       <!-- 數量 -->
                       <div
-                        class="d-inline-lg-flex d-flex justify-content-between align-items-center bg-grey-0-o20 rounded-pill px-2"
+                        class="mb-sm-7 mb-6 d-inline-lg-flex d-flex justify-content-between align-items-center bg-grey-0-o20 rounded-pill px-sm-2"
                       >
                         <!-- 增加 -->
                         <button class="btn border-none p-2 text-grey-0">
@@ -575,7 +592,7 @@
                           </svg>
                         </button>
                         <!-- 顯示數量 -->
-                        <span class="px-3">2</span>
+                        <span class="px-sm-3">2</span>
                         <!-- 減少 -->
                         <button class="btn border-none p-2 text-grey-0">
                           <svg
@@ -592,31 +609,45 @@
                           </svg>
                         </button>
                       </div>
+                      <!-- 提醒 -->
+                      <div class="mb-sm-7 mb-6">
+                        <p class="fs-sm-6 fs-7 text-grey-500 fw-normal">
+                          請至實體門市櫃台出示訂單編號，並辦理相關手續
+                        </p>
+                      </div>
                     </div>
                   </div>
                 </div>
                 <!-- 金額、刪除 -->
-                <div class="d-flex gap-4">
+                <div
+                  class="d-flex gap-sm-4 gap-7 flex-sm-column flex-row-reverse justify-content-between"
+                >
                   <!-- 金額 -->
                   <div>
                     <!-- 價格 -->
                     <div class="mb-7">
-                      <p class="me-7">
-                        <span class="fs-5 fw-bold lh-md">NT$1,280</span>
+                      <p class="text-end">
+                        <span class="me-md-2 fs-sm-5 fs-8 fw-bold lh-md"
+                          >NT$1,280</span
+                        >
                         <span
-                          class="fs-6 text-grey-500 fw-bold text-decoration-line-through"
+                          class="fs-sm-6 fs-7 text-grey-500 fw-bold text-decoration-line-through"
                           >NT$1,280</span
                         >
                       </p>
                     </div>
                     <!-- 省下 -->
                     <div class="mb-7">
-                      <p class="fs-6 text-alert-warning-dark fw-normal">
+                      <p
+                        class="fs-sm-6 fs-7 text-alert-warning-dark fw-normal text-end"
+                      >
                         為您省下17%
                       </p>
                     </div>
                     <!-- 商品狀態 -->
-                    <p class="fs-6 text-primary-500 fw-normal">現貨</p>
+                    <p class="fs-sm-6 fs-7 text-primary-500 fw-normal text-end">
+                      現貨
+                    </p>
                   </div>
                   <!-- 刪除 -->
                   <div class="align-self-end">
@@ -642,7 +673,7 @@
         </div>
         <!-- 優惠券、總金額 -->
         <div
-          class="p-9 mb-9 border border-secondary-600 rounded-6 d-flex flex-column align-items-end gap-7"
+          class="p-md-9 p-7 mb-sm-9 mb-4 border border-secondary-600 rounded-6 d-flex flex-column align-items-end gap-7"
         >
           <!-- 優惠券按鈕 -->
           <div>
@@ -657,25 +688,31 @@
             </p>
           </div>
           <!-- 總金額 -->
-          <div class="d-flex gap-5">
-            <p>
-              <span class="fs-6 text-text-muted fw-normal">商品金額：</span>
+          <div
+            class="d-flex gap-md-5 gap-7 flex-md-row flex-column justify-content-end w-100"
+          >
+            <p class="d-flex justify-content-between flex-row">
+              <span class="fs-6 text-text-muted fw-normal">商品金額:</span>
               <span class="fs-6 fw-bold">NT$4,320</span>
             </p>
-            <p>
-              <span class="fs-6 text-text-muted fw-normal">優惠券折抵：</span>
-              <span class="fs-6 text-alert-warning-dark fw-bold">-NT$100</span>
+            <p class="d-flex justify-content-between flex-row">
+              <span class="fs-6 text-text-muted fw-normal">優惠券折抵:</span>
+              <span class="fs-6 text-alert-warning-dark fw-bold text-nowrap"
+                >-NT$100</span
+              >
             </p>
-            <p>
-              <span class="fs-6 text-text-muted fw-normal">商品總金額：</span>
+            <p class="d-flex justify-content-between flex-row">
+              <span class="fs-6 text-text-muted fw-normal">商品總金額:</span>
               <span class="fs-6 text-primary-400 fw-bold">NT$4,220</span>
             </p>
           </div>
         </div>
         <!-- 免配送商品提醒、CTA -->
-        <div class="d-flex justify-content-between">
+        <div
+          class="d-flex justify-content-between gap-4 flex-lg-row flex-column"
+        >
           <!-- 免配送商品提醒 -->
-          <div class="d-flex align-items-center gap-1">
+          <div class="d-flex align-items-sm-center gap-1">
             <!-- 選取 -->
             <div class="form-check">
               <input
@@ -697,7 +734,9 @@
             </div>
           </div>
           <!-- CTA -->
-          <div class="d-flex gap-7">
+          <div
+            class="d-flex gap-7 justify-content-sm-end justify-content-center"
+          >
             <button class="btn btn-lg btn-primary-50-o20-custom">
               繼續購物
             </button>
