@@ -186,7 +186,9 @@ $spacers: map-merge(
     // 22px
     29: $spacer-29,
     // 6px
-    30: $spacer-30
+    30: $spacer-30,
+    // 50px
+    31: $spacer-31
   )
 );
 
@@ -231,6 +233,8 @@ $max-width: (
   4: $max-width-390,
   // 306px
   5: $max-width-306,
+  // 160px
+  6: $max-width-160,
 );
 
 /*
