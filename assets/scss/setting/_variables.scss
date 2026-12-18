@@ -257,6 +257,8 @@ $spacer-28: $spacer-base * 12.75;
 $spacer-29: $spacer-base * 1.375;
 // 6px
 $spacer-30: $spacer-base * 0.375;
+// 50px
+$spacer-31: $spacer-base * 3.125;
 
 /* 
   ===============
@@ -383,7 +385,7 @@ $input-placeholder-color: $grey-300;
 
 /*
 ===========
-rodio
+rodio、checkbox
 ===========
 */
 $form-check-input-checked-color: $grey-900;
@@ -406,6 +408,8 @@ $max-width-200: $spacer-base * 12.5;
 $max-width-390: $spacer-base * 24.375;
 // 306px
 $max-width-306: $spacer-base * 19.125;
+// 160px
+$max-width-160: $spacer-base * 10;
 
 /*
 ===========
