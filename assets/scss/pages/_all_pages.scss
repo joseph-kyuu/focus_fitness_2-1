@@ -122,3 +122,9 @@
 .accordion-collapse.show {
   border-top: 0;
 }
+
+// cart_order_data
+textarea.form-control {
+  min-height: $min-height-208;
+  resize: none;
+}
