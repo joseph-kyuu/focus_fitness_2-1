@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>訂單查詢</title>
+  </head>
+  <body>
+    <%- include('./layout/header'); -%>
+    <main class="pt-sm-26 pt-21">
+      <section class="container">
+        <!-- 選單、訂單列表 -->
+        <div class="row flex-md-row flex-column">
+          <!-- 選單 -->
+          <div class="col-md-3 col">
+            <!-- 手風琴式選單(電腦版) -->
+            <nav class="d-md-block d-none">
+              <ul
+                class="list-unstyled d-flex flex-md-column flex-row gap-md-8 gap-7"
+              >
+                <li>
+                  <button
+                    class="btn btn-lg btn-grey-0-o20-custom px-7 w-100 text-start active-1"
+                  >
+                    所有商品
+                  </button>
+                </li>
+                <li>
+                  <div class="accordion" id="accordionExample">
+                    <div class="accordion-item">
+                      <!-- 按鈕 -->
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button fs-9 fw-bold lh-base hover-2"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#collapseOne"
+                          aria-expanded="true"
+                          aria-controls="collapseOne"
+                        >
+                          健身裝備
+                        </button>
+                      </h2>
+                      <div
+                        id="collapseOne"
+                        class="accordion-collapse collapse show"
+                        data-bs-parent="#accordionExample"
+                      >
+                        <div>
+                          <ul class="list-unstyled">
+                            <li>
+                              <button
+                                class="btn btn-lg fs-6 text-grey-200 px-7 w-100 text-start hover-2"
+                              >
+                                重量訓練專區
+                              </button>
+                            </li>
+                            <li>
+                              <button
+                                class="btn btn-lg fs-6 text-grey-200 px-7 w-100 text-start hover-2"
+                              >
+                                瑜伽伸展專區
+                              </button>
+                            </li>
+                            <li>
+                              <button
+                                class="btn btn-lg fs-6 text-grey-200 px-7 w-100 text-start hover-2"
+                              >
+                                核心訓練專區
+                              </button>
+                            </li>
+                            <li>
+                              <button
+                                class="btn btn-lg fs-6 text-grey-200 px-7 w-100 text-start hover-2"
+                              >
+                                有氧訓練專區
+                              </button>
+                            </li>
+                            <li>
+                              <button
+                                class="btn btn-lg fs-6 text-grey-200 px-7 w-100 text-start hover-2"
+                              >
+                                按摩放鬆專區
+                              </button>
+                            </li>
+                            <li>
+                              <button
+                                class="btn btn-lg fs-6 text-grey-200 px-7 w-100 text-start hover-2"
+                              >
+                                輔助訓練專區
+                              </button>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <div class="accordion" id="accordionExample">
+                    <div class="accordion-item">
+                      <!-- 按鈕 -->
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button fs-9 fw-bold lh-base hover-2"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#collapseTwo"
+                          aria-expanded="true"
+                          aria-controls="collapseTwo"
+                        >
+                          健身課程
+                        </button>
+                      </h2>
+                      <div
+                        id="collapseTwo"
+                        class="accordion-collapse collapse show"
+                        data-bs-parent="#accordionExample"
+                      >
+                        <div class="">
+                          <ul class="list-unstyled">
+                            <li>
+                              <button
+                                class="btn btn-lg fs-6 text-grey-200 px-7 w-100 text-start hover-2"
+                              >
+                                重量訓練專區
+                              </button>
+                            </li>
+                            <li>
+                              <button
+                                class="btn btn-lg fs-6 text-grey-200 px-7 w-100 text-start hover-2"
+                              >
+                                瑜伽伸展專區
+                              </button>
+                            </li>
+                            <li>
+                              <button
+                                class="btn btn-lg fs-6 text-grey-200 px-7 w-100 text-start hover-2"
+                              >
+                                核心訓練專區
+                              </button>
+                            </li>
+                            <li>
+                              <button
+                                class="btn btn-lg fs-6 text-grey-200 px-7 w-100 text-start hover-2"
+                              >
+                                有氧訓練專區
+                              </button>
+                            </li>
+                            <li>
+                              <button
+                                class="btn btn-lg fs-6 text-grey-200 px-7 w-100 text-start hover-2"
+                              >
+                                按摩放鬆專區
+                              </button>
+                            </li>
+                            <li>
+                              <button
+                                class="btn btn-lg fs-6 text-grey-200 px-7 w-100 text-start hover-2"
+                              >
+                                輔助訓練專區
+                              </button>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <div class="accordion" id="accordionExample">
+                    <div class="accordion-item">
+                      <!-- 按鈕 -->
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button fs-9 fw-bold lh-base hover-2"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#collapseThree"
+                          aria-expanded="true"
+                          aria-controls="collapseThree"
+                        >
+                          入場方案
+                        </button>
+                      </h2>
+                      <div
+                        id="collapseThree"
+                        class="accordion-collapse collapse show"
+                        data-bs-parent="#accordionExample"
+                      >
+                        <div class="">
+                          <ul class="list-unstyled">
+                            <li>
+                              <button
+                                class="btn btn-lg fs-6 text-grey-200 px-7 w-100 text-start hover-2"
+                              >
+                                重量訓練專區
+                              </button>
+                            </li>
+                            <li>
+                              <button
+                                class="btn btn-lg fs-6 text-grey-200 px-7 w-100 text-start hover-2"
+                              >
+                                瑜伽伸展專區
+                              </button>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </nav>
+            <!-- 下拉選單(手機版) -->
+            <nav class="d-md-none d-block mb-7">
+              <ul class="list-unstyled d-flex gap-7 no-scrollbar">
+                <li class="flex-shrink-0">
+                  <button
+                    class="btn btn-sm px-7 fs-8 btn-grey-0-o20-custom rounded-3 text-start active-1"
+                  >
+                    所有商品
+                  </button>
+                </li>
+                <li class="flex-shrink-0">
+                  <!-- 下拉選單 -->
+                  <div class="dropdown">
+                    <button
+                      class="btn btn-grey-0-o20-custom fs-8 rounded-3 px-7 bg-grey-0-o20 border-none d-flex align-items-center justify-content-between"
+                      type="button"
+                      data-bs-toggle="dropdown"
+                      aria-expanded="false"
+                    >
+                      <span>健身裝備</span>
+                      <span>
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M18 9L11.5 16L5 9"
+                            stroke-linecap="square"
+                            stroke="white"
+                          />
+                        </svg>
+                      </span>
+                    </button>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item fs-8">重量訓練專區</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item fs-8" href="#">瑜伽伸展專區</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item fs-8" href="#">核心訓練專區</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item fs-8" href="#">有氧訓練專區</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item fs-8" href="#">按摩放鬆專區</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item fs-8" href="#">輔助訓練專區</a>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="flex-shrink-0">
+                  <!-- 下拉選單 -->
+                  <div class="dropdown">
+                    <button
+                      class="btn btn-grey-0-o20-custom fs-8 rounded-3 px-7 bg-grey-0-o20 border-none d-flex align-items-center justify-content-between"
+                      type="button"
+                      data-bs-toggle="dropdown"
+                      aria-expanded="false"
+                    >
+                      <span>健身課程</span>
+                      <span>
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M18 9L11.5 16L5 9"
+                            stroke-linecap="square"
+                            stroke="white"
+                          />
+                        </svg>
+                      </span>
+                    </button>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item fs-8">重量訓練</a>
+                      </li>
+                      <li><a class="dropdown-item fs-8" href="#">瑜珈</a></li>
+                      <li>
+                        <a class="dropdown-item fs-8" href="#">有氧</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item fs-8" href="#">筋膜放鬆</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item fs-8" href="#">知識講座</a>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="flex-shrink-0">
+                  <!-- 下拉選單 -->
+                  <div class="dropdown">
+                    <button
+                      class="btn btn-grey-0-o20-custom fs-8 rounded-3 px-7 bg-grey-0-o20 border-none d-flex align-items-center justify-content-between"
+                      type="button"
+                      data-bs-toggle="dropdown"
+                      aria-expanded="false"
+                    >
+                      <span>入場方案</span>
+                      <span>
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M18 9L11.5 16L5 9"
+                            stroke-linecap="square"
+                            stroke="white"
+                          />
+                        </svg>
+                      </span>
+                    </button>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item fs-8">單次入場</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item fs-8" href="#">包月入場</a>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+              </ul>
+            </nav>
+          </div>
+          <!-- 訂單列表 -->
+          <div class="col">
+            <!-- 頁碼 -->
+            <nav aria-label="Page navigation ">
+              <ul
+                class="pagination justify-content-center align-items-center gap-7"
+              >
+                <li class="page-item">
+                  <a
+                    class="page-link pagination-sm rounded-2 text-text-primay"
+                    href="#"
+                  >
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M15 19L8 12.5L15 6"
+                        stroke-linecap="square"
+                        stroke="currentColor"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li class="page-item">
+                  <a class="page-link pagination-sm active-2 rounded-2">1</a>
+                </li>
+                <li class="page-item">
+                  <a class="page-link pagination-sm rounded-2" href="#">2</a>
+                </li>
+                <li class="page-item">
+                  <a class="page-link pagination-sm rounded-2" href="#">3</a>
+                </li>
+                <li class="page-item">
+                  <a class="page-link pagination-sm rounded-2" href="#">...</a>
+                </li>
+                <li class="page-item">
+                  <a class="page-link pagination-sm rounded-2" href="#">15</a>
+                </li>
+                <li class="page-item">
+                  <a
+                    class="page-link pagination-sm rounded-2 text-text-primay"
+                    href="#"
+                  >
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M8 19L15 12.5L8 6"
+                        stroke-linecap="square"
+                        stroke="currentColor"
+                      />
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </section>
+    </main>
+    <%- include('./layout/footer'); -%>
+    <script type="module" src="../main.js"></script>
+  </body>
+</html>
