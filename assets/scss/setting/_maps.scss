@@ -132,7 +132,7 @@ $spacers: map-merge(
   $spacers,
   (
     // 0: 0,
-    // 1: $spacer * .25, 50px
+    // 1: $spacer * .25, 4px
     // 2: $spacer * .5, 8px
     // 3: $spacer, 16px
     // 4: $spacer * 1.5, 24px
@@ -237,6 +237,8 @@ $max-width: (
   6: $max-width-160,
   // 80px
   7: $max-width-80,
+  // 16px
+  8: $max-width-16,
 );
 
 /*
@@ -253,6 +255,18 @@ $min-width: (
   4: $min-width-312,
   5: $min-width-176,
   6: $min-width-195,
+);
+
+/*
+===========
+!!!!! max-height !!!!!
+===========
+*/
+
+// BS5 沒有 maps
+$max-height: (
+  // 16px
+  1: $max-height-16
 );
 
 /*
