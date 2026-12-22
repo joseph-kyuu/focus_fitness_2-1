@@ -412,6 +412,8 @@ $max-width-306: $spacer-base * 19.125;
 $max-width-160: $spacer-base * 10;
 // 80px
 $max-width-80: $spacer-base * 5;
+// 16px
+$max-width-16: $spacer-base;
 
 /*
 ===========
@@ -430,6 +432,14 @@ $min-width-312: $spacer-base * 19.5;
 $min-width-176: $spacer-base * 11;
 // 195
 $min-width-195: $spacer-base * 12.1875;
+
+/*
+===========
+!!!!! min-height !!!!!
+===========
+*/
+// 16px
+$max-height-16: $spacer-base;
 
 /*
 ===========
@@ -538,3 +548,11 @@ $pagination-hover-border-color: $primary-400;
 $pagination-active-color: $grey-900;
 $pagination-active-bg: $primary-400;
 $pagination-active-border-color: $primary-400;
+
+/*
+===========
+!!!!! table !!!!!
+===========
+*/
+
+$table-bg: transparent;

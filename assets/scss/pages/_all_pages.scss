@@ -104,6 +104,10 @@
   background-color: $grey-0-o20;
 }
 
+.border-grey-0-o20 {
+  border-color: $grey-0-o20;
+}
+
 // product_detail
 
 .hover-4:hover {
@@ -123,8 +127,35 @@
   border-top: 0;
 }
 
+// accordion
+.accordion-custom {
+  --bs-accordion-bg: transparent;
+  --bs-accordion-border-radius: 0px;
+  --bs-accordion-inner-border-radius: 0px;
+}
+
 // cart_order_data
 textarea.form-control {
   min-height: $min-height-208;
   resize: none;
+}
+
+// member_order_search
+
+/* 奇數列 */
+table tbody tr:nth-child(odd) {
+  background-color: $blue-900;
+}
+
+/* 偶數列 */
+table tbody tr:nth-child(even) {
+  background-color: $blue-800;
+}
+
+table tbody tr:hover {
+  background-color: $blue-600;
+}
+
+.border-color-transparent {
+  border-color: transparent;
 }
