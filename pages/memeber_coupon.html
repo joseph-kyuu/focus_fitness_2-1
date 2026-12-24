@@ -46,22 +46,67 @@
               </div>
               <!-- 按鈕 -->
               <ul class="mb-4 list-unstyled d-flex flex-md-column flex-row">
-                <li>
-                  <a
-                    class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start border-bottom border-grey-0-o20 active-1 hover-2"
-                    href="#"
-                  >
-                    訂單查詢
-                  </a>
-                </li>
+                <!-- 訂單查詢 -->
                 <li>
                   <a
                     class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start border-bottom border-grey-0-o20 hover-2"
                     href="#"
                   >
-                    優惠券
+                    訂單查詢
                   </a>
                 </li>
+                <!-- 優惠券 -->
+                <li>
+                  <div class="accordion accordion-custom" id="accordionExample">
+                    <div class="accordion-item border-0">
+                      <!-- 按鈕 -->
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button fs-9 fw-bold lh-base hover-2 border-bottom border-grey-0-o20"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#collapseOne"
+                          aria-expanded="true"
+                          aria-controls="collapseOne"
+                        >
+                          優惠券
+                        </button>
+                      </h2>
+                      <div
+                        id="collapseOne"
+                        class="accordion-collapse collapse show"
+                        data-bs-parent="#accordionExample"
+                      >
+                        <div>
+                          <ul class="list-unstyled">
+                            <li>
+                              <a
+                                class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start hover-2 active-1"
+                              >
+                                所有優惠券
+                              </a>
+                            </li>
+                            <li>
+                              <a
+                                class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start hover-2"
+                              >
+                                可使用
+                              </a>
+                            </li>
+                            <li>
+                              <a
+                                class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start hover-2 border-bottom border-grey-0-o20"
+                              >
+                                已失效
+                              </a>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <!-- 收藏清單 -->
                 <li>
                   <div class="accordion accordion-custom" id="accordionExample">
                     <div class="accordion-item border-0">
@@ -105,6 +150,7 @@
                     </div>
                   </div>
                 </li>
+                <!-- 個人資料 -->
                 <li>
                   <a
                     class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start border-bottom border-grey-0-o20 hover-2"
@@ -113,6 +159,7 @@
                     個人資料
                   </a>
                 </li>
+                <!-- 修改密碼 -->
                 <li>
                   <a
                     class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start border-bottom border-grey-0-o20 hover-2"
@@ -154,18 +201,19 @@
             </div>
             <!-- 共有 -->
             <div class="mb-4 d-flex justify-content-between align-items-center">
+              <!-- 標題 -->
               <p class="fs-sm-8 fs-7 fw-bold">
                 共有<span class="px-2 fs-9 fw-bold"> 65 </span>張
               </p>
               <!-- 下拉選單 -->
-              <div class="dropdown">
+              <div class="dropdown d-md-none">
                 <button
                   class="btn btn-grey-0-o20-custom px-7 fs-sm-6 fs-7 bg-grey-0-o20 border-none min-w-2 d-flex align-items-center justify-content-between"
                   type="button"
                   data-bs-toggle="dropdown"
                   aria-expanded="false"
                 >
-                  <span>會員資訊</span>
+                  <span>所有優惠券</span>
                   <span>
                     <svg
                       width="24"
@@ -184,27 +232,177 @@
                 </button>
                 <ul class="dropdown-menu">
                   <li>
-                    <a class="dropdown-item fs-sm-6 fs-7">訂單查詢</a>
+                    <a class="dropdown-item fs-sm-6 fs-7">所有優惠券</a>
                   </li>
                   <li>
-                    <a class="dropdown-item fs-sm-6 fs-7" href="#">優惠券</a>
+                    <a class="dropdown-item fs-sm-6 fs-7" href="#">可使用</a>
                   </li>
                   <li>
-                    <a class="dropdown-item fs-sm-6 fs-7" href="#">商品收藏</a>
-                  </li>
-                  <li>
-                    <a class="dropdown-item fs-sm-6 fs-7" href="#">文章收藏</a>
-                  </li>
-                  <li>
-                    <a class="dropdown-item fs-sm-6 fs-7" href="#">個人資料</a>
-                  </li>
-                  <li>
-                    <a class="dropdown-item fs-sm-6 fs-7" href="#">修改密碼</a>
+                    <a class="dropdown-item fs-sm-6 fs-7" href="#">已失效</a>
                   </li>
                 </ul>
               </div>
             </div>
             <!-- 列表 -->
+            <div class="mb-4">
+              <ul class="list-unstyled d-flex flex-column gap-4">
+                <li
+                  class="p-4 d-flex justify-content-between align-items-lg-center bg-blue-700 rounded-4 flex-lg-row flex-column gap-7"
+                >
+                  <!-- 折扣說明 -->
+                  <div class="d-flex gap-8">
+                    <!-- 折扣金額 -->
+                    <div class="p-4 bg-grey-0-o20 rounded-3">
+                      <h2 class="fs-1 text-primary-400 fw-bold lh-md">$40</h2>
+                    </div>
+                    <!-- 折抵方式 -->
+                    <div>
+                      <div class="mb-1">
+                        <h2 class="fs-4 fw-bold lh-md">滿​ 1000 折​抵 40</h2>
+                      </div>
+                      <div class="mb-1">
+                        <p class="fs-9 text-grey-200 fw-normal">
+                          單次消費超過 $1000 即可使用
+                        </p>
+                      </div>
+                      <p class="fs-9 text-grey-200 fw-normal">
+                        有效期限：即日起 ~ 2025/07/31
+                      </p>
+                    </div>
+                  </div>
+                  <!-- 查看詳情按鈕 -->
+                  <button
+                    class="btn btn-lg btn-primary-50-o20-custom w-lg-auto w-100"
+                  >
+                    查看詳情
+                  </button>
+                </li>
+                <li
+                  class="p-4 d-flex justify-content-between align-items-lg-center bg-blue-700 rounded-4 flex-lg-row flex-column gap-7"
+                >
+                  <!-- 折扣說明 -->
+                  <div class="d-flex gap-8">
+                    <!-- 折扣金額 -->
+                    <div class="p-4 bg-grey-0-o20 rounded-3">
+                      <h2 class="fs-1 text-primary-400 fw-bold lh-md">$40</h2>
+                    </div>
+                    <!-- 折抵方式 -->
+                    <div>
+                      <div class="mb-1">
+                        <h2 class="fs-4 fw-bold lh-md">滿​ 1000 折​抵 40</h2>
+                      </div>
+                      <div class="mb-1">
+                        <p class="fs-9 text-grey-200 fw-normal">
+                          單次消費超過 $1000 即可使用
+                        </p>
+                      </div>
+                      <p class="fs-9 text-grey-200 fw-normal">
+                        有效期限：即日起 ~ 2025/07/31
+                      </p>
+                    </div>
+                  </div>
+                  <!-- 查看詳情按鈕 -->
+                  <button
+                    class="btn btn-lg btn-primary-50-o20-custom w-lg-auto w-100"
+                  >
+                    查看詳情
+                  </button>
+                </li>
+                <li
+                  class="p-4 d-flex justify-content-between align-items-lg-center bg-blue-700 rounded-4 flex-lg-row flex-column gap-7"
+                >
+                  <!-- 折扣說明 -->
+                  <div class="d-flex gap-8">
+                    <!-- 折扣金額 -->
+                    <div class="p-4 bg-grey-0-o20 rounded-3">
+                      <h2 class="fs-1 text-primary-400 fw-bold lh-md">$40</h2>
+                    </div>
+                    <!-- 折抵方式 -->
+                    <div>
+                      <div class="mb-1">
+                        <h2 class="fs-4 fw-bold lh-md">滿​ 1000 折​抵 40</h2>
+                      </div>
+                      <div class="mb-1">
+                        <p class="fs-9 text-grey-200 fw-normal">
+                          單次消費超過 $1000 即可使用
+                        </p>
+                      </div>
+                      <p class="fs-9 text-grey-200 fw-normal">
+                        有效期限：即日起 ~ 2025/07/31
+                      </p>
+                    </div>
+                  </div>
+                  <!-- 查看詳情按鈕 -->
+                  <button
+                    class="btn btn-lg btn-primary-50-o20-custom w-lg-auto w-100"
+                  >
+                    查看詳情
+                  </button>
+                </li>
+                <li
+                  class="p-4 d-flex justify-content-between align-items-lg-center bg-blue-700 rounded-4 flex-lg-row flex-column gap-7"
+                >
+                  <!-- 折扣說明 -->
+                  <div class="d-flex gap-8">
+                    <!-- 折扣金額 -->
+                    <div class="p-4 bg-grey-0-o20 rounded-3">
+                      <h2 class="fs-1 text-primary-400 fw-bold lh-md">$40</h2>
+                    </div>
+                    <!-- 折抵方式 -->
+                    <div>
+                      <div class="mb-1">
+                        <h2 class="fs-4 fw-bold lh-md">滿​ 1000 折​抵 40</h2>
+                      </div>
+                      <div class="mb-1">
+                        <p class="fs-9 text-grey-200 fw-normal">
+                          單次消費超過 $1000 即可使用
+                        </p>
+                      </div>
+                      <p class="fs-9 text-grey-200 fw-normal">
+                        有效期限：即日起 ~ 2025/07/31
+                      </p>
+                    </div>
+                  </div>
+                  <!-- 查看詳情按鈕 -->
+                  <button
+                    class="btn btn-lg btn-primary-50-o20-custom w-lg-auto w-100"
+                  >
+                    查看詳情
+                  </button>
+                </li>
+                <li
+                  class="p-4 d-flex justify-content-between align-items-lg-center bg-alert-danger-dark rounded-4 flex-lg-row flex-column gap-7"
+                >
+                  <!-- 折扣說明 -->
+                  <div class="d-flex gap-8">
+                    <!-- 折扣金額 -->
+                    <div class="p-4 bg-grey-0-o20 rounded-3">
+                      <h2 class="fs-1 text-primary-400 fw-bold lh-md">$40</h2>
+                    </div>
+                    <!-- 折抵方式 -->
+                    <div>
+                      <div class="mb-1">
+                        <h2 class="fs-4 fw-bold lh-md">滿​ 1000 折​抵 40</h2>
+                      </div>
+                      <div class="mb-1">
+                        <p class="fs-9 text-grey-200 fw-normal">
+                          單次消費超過 $1000 即可使用
+                        </p>
+                      </div>
+                      <p class="fs-9 text-grey-200 fw-normal">
+                        有效期限：即日起 ~ 2025/07/31
+                      </p>
+                    </div>
+                  </div>
+                  <!-- 查看詳情按鈕 -->
+                  <button
+                    class="btn btn-lg btn-primary-50-o20-custom w-lg-auto w-100"
+                  >
+                    已失效
+                  </button>
+                </li>
+              </ul>
+            </div>
             <!-- 頁碼 -->
             <nav aria-label="Page navigation ">
               <ul

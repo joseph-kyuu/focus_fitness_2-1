@@ -29,6 +29,12 @@ $utilities: map-merge(
       values: $min-width,
       responsive: true,
     ),
+    "width": (
+      property: width,
+      class: w,
+      values: $width,
+      responsive: true,
+    ),
     "max-height": (
       property: max-height,
       class: mh,
