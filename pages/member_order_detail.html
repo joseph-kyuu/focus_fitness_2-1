@@ -9,565 +9,519 @@
   <body>
     <%- include('./layout/header'); -%>
     <main class="pt-sm-26 pt-21">
-      <section class="container">
-        <!-- 選單、訂單列表 -->
-        <div class="row flex-md-row flex-column">
-          <!-- 選單 -->
-          <div class="col-md-3 col">
-            <!-- 手風琴式選單(電腦版) -->
-            <nav class="p-lg-4 p-3 d-md-block d-none bg-grey-0-o20 rounded-4">
-              <!-- 會員 -->
-              <div class="mb-4">
-                <!-- 照片、等級、姓名 -->
-                <div
-                  class="mb-3 d-flex gap-lg-3 gap-2 align-items-lg-stretch align-items-center flex-lg-row flex-column"
-                >
-                  <div>
-                    <img
-                      src="../assets/images/avatar-1.png"
-                      alt="會員"
-                      title="會員"
-                    />
-                  </div>
-                  <div class="text-lg-start text-center">
-                    <span
-                      class="badge mb-2 fs-8 text-alert-warning-normal fw-bold rounded-pill border border-alert-warning-normal"
-                      >VIP 會員</span
-                    >
-                    <h2 class="fs-lg-4 fs-6 fw-bold lh-md">Selina Chen</h2>
-                  </div>
-                </div>
-                <!-- 消費累積 -->
-                <div>
-                  <p class="fs-8 text-text-secondary fw-normal">
-                    再消費 $5,498，即升級為VVIP會員
-                  </p>
-                </div>
-              </div>
-              <!-- 按鈕 -->
-              <ul class="mb-4 list-unstyled d-flex flex-md-column flex-row">
-                <li>
-                  <a
-                    class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start border-bottom border-grey-0-o20 active-1 hover-2"
-                    href="#"
-                  >
-                    訂單查詢
-                  </a>
-                </li>
-                <li>
-                  <a
-                    class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start border-bottom border-grey-0-o20 hover-2"
-                    href="#"
-                  >
-                    優惠券
-                  </a>
-                </li>
-                <li>
-                  <div class="accordion accordion-custom" id="accordionExample">
-                    <div class="accordion-item border-0">
-                      <!-- 按鈕 -->
-                      <h2 class="accordion-header">
-                        <button
-                          class="accordion-button fs-9 fw-bold lh-base hover-2 border-bottom border-grey-0-o20"
-                          type="button"
-                          data-bs-toggle="collapse"
-                          data-bs-target="#collapseOne"
-                          aria-expanded="true"
-                          aria-controls="collapseOne"
-                        >
-                          收藏清單
-                        </button>
-                      </h2>
-                      <div
-                        id="collapseOne"
-                        class="accordion-collapse collapse show"
-                        data-bs-parent="#accordionExample"
-                      >
-                        <div>
-                          <ul class="list-unstyled">
-                            <li>
-                              <a
-                                class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start hover-2"
-                              >
-                                商品收藏
-                              </a>
-                            </li>
-                            <li>
-                              <a
-                                class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start hover-2 border-bottom border-grey-0-o20"
-                              >
-                                文章收藏
-                              </a>
-                            </li>
-                          </ul>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </li>
-                <li>
-                  <a
-                    class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start border-bottom border-grey-0-o20 hover-2"
-                    href="#"
-                  >
-                    個人資料
-                  </a>
-                </li>
-                <li>
-                  <a
-                    class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start border-bottom border-grey-0-o20 hover-2"
-                    href="#"
-                  >
-                    修改密碼
-                  </a>
-                </li>
-              </ul>
-              <!-- 登出 -->
-              <div>
-                <button
-                  class="btn bg-lg btn-primary-50-o20-custom d-flex justify-content-center align-items-center gap-2 w-100"
-                >
-                  <span>
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M12 3.83984C12.5301 3.83993 12.9599 4.26968 12.96 4.7998C12.96 5.28921 12.5935 5.69271 12.1201 5.75195L12 5.75977H6C5.88954 5.75977 5.7965 5.83494 5.76855 5.93652L5.75977 6V18C5.75984 18.1104 5.83499 18.2035 5.93652 18.2314L6 18.2402H12C12.5301 18.2403 12.96 18.6701 12.96 19.2002C12.9598 19.6894 12.5934 20.0931 12.1201 20.1523L12 20.1602H6C4.86671 20.1602 3.93679 19.2868 3.84668 18.1768L3.83984 18V6C3.83984 4.86685 4.71238 3.93698 5.82227 3.84668L6 3.83984H12ZM14.8838 7.99609C15.2076 7.63365 15.7449 7.57409 16.1367 7.83887L16.2393 7.91895L19.8398 11.1357C20.2306 11.4851 20.2635 12.0748 19.9385 12.4648L19.8408 12.5664L16.2412 15.7969C15.8467 16.1508 15.2399 16.1178 14.8857 15.7236C14.5612 15.362 14.561 14.8212 14.8672 14.4609L14.959 14.3672L16.5273 12.958L9.60059 12.96C9.07039 12.9601 8.6398 12.5302 8.63965 12C8.63957 11.5106 9.00619 11.1062 9.47949 11.0469L9.59961 11.04L16.8477 11.0381L14.96 9.35156C14.5975 9.02777 14.5389 8.49042 14.8037 8.09863L14.8838 7.99609Z"
-                        fill="#F3F4EF"
-                      />
-                    </svg>
-                  </span>
-                  <span class="text-nowrap">會員登出</span>
-                </button>
-              </div>
-            </nav>
+      <!-- 訂單資訊 -->
+      <section class="container mb-sm-12 mb-4">
+        <!-- 訂單詳情 -->
+        <div class="mb-4">
+          <h2 class="fs-2 fw-bold lh-md">訂單詳情</h2>
+        </div>
+        <!-- 訂單編號 -->
+        <div class="mb-4">
+          <div class="mb-1">
+            <h3 class="fs-9 fw-normal">訂單編號：WEB240121000976</h3>
           </div>
-          <!-- 訂單列表 -->
-          <div class="col">
-            <!-- 訂單查詢 -->
-            <div class="mb-4">
-              <h2 class="fs-2 fw-bold lh-md">訂單查詢</h2>
-            </div>
-            <!-- 共有 -->
-            <div class="mb-4 d-flex justify-content-between align-items-center">
-              <p class="fs-sm-8 fs-7 fw-bold">
-                共有<span class="px-2 fs-9 fw-bold"> 65 </span>筆
-              </p>
-              <!-- 下拉選單 -->
-              <div class="dropdown">
-                <button
-                  class="btn btn-grey-0-o20-custom px-7 fs-sm-6 fs-7 bg-grey-0-o20 border-none min-w-2 d-flex align-items-center justify-content-between"
-                  type="button"
-                  data-bs-toggle="dropdown"
-                  aria-expanded="false"
-                >
-                  <span>會員資訊</span>
-                  <span>
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M18 9L11.5 16L5 9"
-                        stroke-linecap="square"
-                        stroke="white"
-                      />
-                    </svg>
-                  </span>
-                </button>
-                <ul class="dropdown-menu">
-                  <li>
-                    <a class="dropdown-item fs-sm-6 fs-7">訂單查詢</a>
+          <h3 class="fs-9 fw-normal">訂單日期：2025/07/11</h3>
+        </div>
+        <!-- 訂單狀態 -->
+        <div class="mb-sm-9 mb-4 border border-secondary-600 rounded-6">
+          <!-- 標題 -->
+          <div
+            class="py-sm-4 py-7 bg-blue-700 rounded-top-start-6 rounded-top-end-6"
+          >
+            <h2 class="fs-9 fw-bold lh-base text-center">訂單狀態</h2>
+          </div>
+          <!-- 收件資訊、出貨狀態與付款方式 -->
+          <div class="p-4">
+            <div class="row flex-sm-row flex-column gap-3">
+              <!-- 收件資訊 -->
+              <div class="col">
+                <ul class="list-unstyled mb-3">
+                  <li class="mb-4 fs-9 text-alert-info-normal fw-bold">
+                    收件資訊
                   </li>
-                  <li>
-                    <a class="dropdown-item fs-sm-6 fs-7" href="#">優惠券</a>
+                  <li class="mb-3 d-flex flex-row gap-7">
+                    <span class="fs-6 fw-medium"> 姓名: </span>
+                    <span class="fs-6 fw-normal">王X明</span>
                   </li>
-                  <li>
-                    <a class="dropdown-item fs-sm-6 fs-7" href="#">商品收藏</a>
+                  <li class="mb-3 d-flex flex-row gap-7">
+                    <span lass="fs-6 fw-medium">地址:</span>
+                    <span class="fs-6 fw-normal"> 台X市XX區XX路123號 </span>
                   </li>
-                  <li>
-                    <a class="dropdown-item fs-sm-6 fs-7" href="#">文章收藏</a>
+                  <li class="mb-3 d-flex flex-row gap-7">
+                    <span lass="fs-6   fw-medium">電話:</span>
+                    <span class="fs-6 fw-normal">0900123123</span>
                   </li>
-                  <li>
-                    <a class="dropdown-item fs-sm-6 fs-7" href="#">個人資料</a>
+                </ul>
+                <ul></ul>
+              </div>
+              <!-- 出貨狀態與付款方式 -->
+              <div class="col">
+                <ul class="list-unstyled">
+                  <li class="mb-4 fs-9 text-alert-info-normal fw-bold">
+                    出貨狀態與付款方式
                   </li>
-                  <li>
-                    <a class="dropdown-item fs-sm-6 fs-7" href="#">修改密碼</a>
+                  <li class="mb-3 d-flex flex-row gap-7">
+                    <span class="fs-6 fw-medium">狀態:</span>
+                    <span class="fs-6 fw-normal">已出貨</span>
+                  </li>
+                  <li class="mb-3 d-flex flex-row gap-7">
+                    <span lass="fs-6 fw-medium">出貨日期:</span>
+                    <span class="fs-6 fw-normal"> 2025/07/11 </span>
+                  </li>
+                  <li class="mb-3 d-flex flex-row gap-7">
+                    <span lass="fs-6 fw-medium">付款方式:</span>
+                    <span class="fs-6 fw-normal">信用卡</span>
+                  </li>
+                  <li class="mb-3 d-flex flex-row gap-7">
+                    <span lass="fs-6 fw-medium">配送方式:</span>
+                    <span class="fs-6 fw-normal">宅配</span>
+                  </li>
+                  <li class="mb-3 d-flex flex-row gap-7">
+                    <span lass="fs-6 fw-medium">配送編號:</span>
+                    <span class="fs-6 fw-normal">0000056789</span>
                   </li>
                 </ul>
               </div>
             </div>
-            <!-- 訂單電腦版 -->
-            <div class="mb-4 px-lg-31 px-sm-50 d-sm-block d-none">
-              <table class="w-100 text-center">
-                <thead>
-                  <tr>
-                    <th
-                      class="py-3 fs-9 fw-bold bg-blue-600 rounded-top-start-4"
-                      scope="col"
-                    >
-                      商品資訊
-                    </th>
-                    <th class="py-3 fs-9 fw-bold bg-blue-600" scope="col">
-                      訂單日期
-                    </th>
-                    <th class="py-3 fs-9 fw-bold bg-blue-600" scope="col">
-                      狀態
-                    </th>
-                    <th class="py-3 fs-9 fw-bold bg-blue-600" scope="col">
-                      總金額
-                    </th>
-                    <th
-                      class="py-3 pe-7 fs-9 fw-bold bg-blue-600 rounded-top-end-4"
-                      scope="col"
-                    >
-                      物流狀態
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th scope="row">
-                      <a
-                        class="py-3 fs-6 text-alert-warning-dark fw-normal"
-                        href="#"
-                      >
-                        WEB240121000976</a
-                      >
-                    </th>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">
-                      2025/07/11
-                    </td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">已出貨</td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">$500</td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">物流狀態</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">
-                      <a
-                        class="py-3 fs-6 text-alert-warning-dark fw-normal"
-                        href="#"
-                      >
-                        WEB240121000976</a
-                      >
-                    </th>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">
-                      2025/07/11
-                    </td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">已出貨</td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">$500</td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">物流狀態</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">
-                      <a
-                        class="py-3 fs-6 text-alert-warning-dark fw-normal"
-                        href="#"
-                      >
-                        WEB240121000976</a
-                      >
-                    </th>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">
-                      2025/07/11
-                    </td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">已出貨</td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">$500</td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">物流狀態</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">
-                      <a
-                        class="py-3 fs-6 text-alert-warning-dark fw-normal"
-                        href="#"
-                      >
-                        WEB240121000976</a
-                      >
-                    </th>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">
-                      2025/07/11
-                    </td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">已出貨</td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">$500</td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">物流狀態</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">
-                      <a
-                        class="py-3 fs-6 text-alert-warning-dark fw-normal"
-                        href="#"
-                      >
-                        WEB240121000976</a
-                      >
-                    </th>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">
-                      2025/07/11
-                    </td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">已出貨</td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">$500</td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">物流狀態</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">
-                      <a
-                        class="py-3 fs-6 text-alert-warning-dark fw-normal"
-                        href="#"
-                      >
-                        WEB240121000976</a
-                      >
-                    </th>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">
-                      2025/07/11
-                    </td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">已出貨</td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">$500</td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">物流狀態</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">
-                      <a
-                        class="py-3 fs-6 text-alert-warning-dark fw-normal"
-                        href="#"
-                      >
-                        WEB240121000976</a
-                      >
-                    </th>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">
-                      2025/07/11
-                    </td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">已出貨</td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">$500</td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">物流狀態</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">
-                      <a
-                        class="py-3 fs-6 text-alert-warning-dark fw-normal"
-                        href="#"
-                      >
-                        WEB240121000976</a
-                      >
-                    </th>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">
-                      2025/07/11
-                    </td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">已出貨</td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">$500</td>
-                    <td class="py-3 fs-6 text-grey-200 fw-medium">物流狀態</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <!-- 訂單手機版 -->
-            <div class="mb-4 d-sm-none">
-              <ul class="list-unstyled d-flex flex-column gap-2">
-                <li class="d-flex">
-                  <div class="p-4 bg-blue-600">
-                    <div class="mb-3">
-                      <p>商品資訊</p>
-                    </div>
-                    <div class="mb-3">
-                      <p>狀態</p>
-                    </div>
-                    <div class="mb-3">
-                      <p>總金額</p>
-                    </div>
-                    <div class="mb-3">
-                      <p>物流狀態</p>
-                    </div>
-                    <p>訂單日期</p>
-                  </div>
-                  <div class="p-4 bg-blue-800 flex-grow-1">
-                    <div class="mb-3">
-                      <p class="fs-6 text-alert-warning-dark fw-normal">
-                        WEB240121000976
-                      </p>
-                    </div>
-                    <div class="mb-3">
-                      <p class="text-grey-200 fw-medium">已出貨</p>
-                    </div>
-                    <div class="mb-3">
-                      <p class="text-grey-200 fw-medium">$500</p>
-                    </div>
-                    <div class="mb-3">
-                      <p class="text-grey-200 fw-medium">物流狀態</p>
-                    </div>
-                    <p class="text-grey-200 fw-medium">2025/07/11</p>
-                  </div>
-                </li>
-                <li class="d-flex">
-                  <div class="p-4 bg-blue-600">
-                    <div class="mb-3">
-                      <p>商品資訊</p>
-                    </div>
-                    <div class="mb-3">
-                      <p>狀態</p>
-                    </div>
-                    <div class="mb-3">
-                      <p>總金額</p>
-                    </div>
-                    <div class="mb-3">
-                      <p>物流狀態</p>
-                    </div>
-                    <p>訂單日期</p>
-                  </div>
-                  <div class="p-4 bg-blue-800 flex-grow-1">
-                    <div class="mb-3">
-                      <p class="fs-6 text-alert-warning-dark fw-normal">
-                        WEB240121000976
-                      </p>
-                    </div>
-                    <div class="mb-3">
-                      <p class="text-grey-200 fw-medium">已出貨</p>
-                    </div>
-                    <div class="mb-3">
-                      <p class="text-grey-200 fw-medium">$500</p>
-                    </div>
-                    <div class="mb-3">
-                      <p class="text-grey-200 fw-medium">物流狀態</p>
-                    </div>
-                    <p class="text-grey-200 fw-medium">2025/07/11</p>
-                  </div>
-                </li>
-                <li class="d-flex">
-                  <div class="p-4 bg-blue-600">
-                    <div class="mb-3">
-                      <p>商品資訊</p>
-                    </div>
-                    <div class="mb-3">
-                      <p>狀態</p>
-                    </div>
-                    <div class="mb-3">
-                      <p>總金額</p>
-                    </div>
-                    <div class="mb-3">
-                      <p>物流狀態</p>
-                    </div>
-                    <p>訂單日期</p>
-                  </div>
-                  <div class="p-4 bg-blue-800 flex-grow-1">
-                    <div class="mb-3">
-                      <p class="fs-6 text-alert-warning-dark fw-normal">
-                        WEB240121000976
-                      </p>
-                    </div>
-                    <div class="mb-3">
-                      <p class="text-grey-200 fw-medium">已出貨</p>
-                    </div>
-                    <div class="mb-3">
-                      <p class="text-grey-200 fw-medium">$500</p>
-                    </div>
-                    <div class="mb-3">
-                      <p class="text-grey-200 fw-medium">物流狀態</p>
-                    </div>
-                    <p class="text-grey-200 fw-medium">2025/07/11</p>
-                  </div>
-                </li>
-                <li class="d-flex">
-                  <div class="p-4 bg-blue-600">
-                    <div class="mb-3">
-                      <p>商品資訊</p>
-                    </div>
-                    <div class="mb-3">
-                      <p>狀態</p>
-                    </div>
-                    <div class="mb-3">
-                      <p>總金額</p>
-                    </div>
-                    <div class="mb-3">
-                      <p>物流狀態</p>
-                    </div>
-                    <p>訂單日期</p>
-                  </div>
-                  <div class="p-4 bg-blue-800 flex-grow-1">
-                    <div class="mb-3">
-                      <p class="fs-6 text-alert-warning-dark fw-normal">
-                        WEB240121000976
-                      </p>
-                    </div>
-                    <div class="mb-3">
-                      <p class="text-grey-200 fw-medium">已出貨</p>
-                    </div>
-                    <div class="mb-3">
-                      <p class="text-grey-200 fw-medium">$500</p>
-                    </div>
-                    <div class="mb-3">
-                      <p class="text-grey-200 fw-medium">物流狀態</p>
-                    </div>
-                    <p class="text-grey-200 fw-medium">2025/07/11</p>
-                  </div>
-                </li>
-              </ul>
-            </div>
-
-            <!-- 頁碼 -->
-            <nav aria-label="Page navigation ">
-              <ul
-                class="pagination justify-content-center align-items-center gap-7"
+          </div>
+        </div>
+        <!-- 須配送商品 -->
+        <div class="mb-sm-9 mb-4 border border-secondary-600 rounded-6">
+          <!-- 標題 -->
+          <div
+            class="py-sm-4 py-7 bg-blue-700 rounded-top-start-6 rounded-top-end-6"
+          >
+            <h2 class="fs-9 fw-bold lh-base text-center">須配送商品</h2>
+          </div>
+          <!-- 商品列表 -->
+          <div>
+            <ul class="list-unstyled">
+              <li
+                class="p-md-4 p-7 d-flex gap-3 justify-content-between border-bottom border-blue-600 flex-sm-row flex-column"
               >
-                <li class="page-item">
-                  <a
-                    class="page-link pagination-sm rounded-2 text-text-primay"
-                    href="#"
-                  >
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M15 19L8 12.5L15 6"
-                        stroke-linecap="square"
-                        stroke="currentColor"
+                <!-- 商品 -->
+                <div class="d-flex gap-sm-3 gap-2 align-items-center">
+                  <!-- 商品 -->
+                  <div class="d-flex gap-sm-4 gap-7">
+                    <!-- 圖片 -->
+                    <div>
+                      <img
+                        class="h-100 object-fit-cover rounded-3 mw-6"
+                        src="../assets/images/products/pulling straps/pulling straps-1.png"
+                        alt="商品"
+                        title="商品"
                       />
-                    </svg>
-                  </a>
-                </li>
-                <li class="page-item">
-                  <a class="page-link pagination-sm active-2 rounded-2">1</a>
-                </li>
-                <li class="page-item">
-                  <a class="page-link pagination-sm rounded-2" href="#">2</a>
-                </li>
-                <li class="page-item">
-                  <a class="page-link pagination-sm rounded-2" href="#">3</a>
-                </li>
-                <li class="page-item">
-                  <a class="page-link pagination-sm rounded-2" href="#">...</a>
-                </li>
-                <li class="page-item">
-                  <a class="page-link pagination-sm rounded-2" href="#">15</a>
-                </li>
-                <li class="page-item">
-                  <a
-                    class="page-link pagination-sm rounded-2 text-text-primay"
-                    href="#"
-                  >
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M8 19L15 12.5L8 6"
-                        stroke-linecap="square"
-                        stroke="currentColor"
+                    </div>
+                    <!-- 資訊 -->
+                    <div>
+                      <!-- 名稱 -->
+                      <div class="mb-sm-7 mb-6">
+                        <h2 class="fs-sm-5 fs-8 fw-bold">
+                          Focus耐磨皮格拉力帶
+                        </h2>
+                      </div>
+                      <!-- 顏色 -->
+                      <div class="mb-sm-7 mb-6">
+                        <p class="fs-sm-6 fs-7 text-grey-500 fw-normal">
+                          顏色：經典黑
+                        </p>
+                      </div>
+                      <!-- 尺寸 -->
+                      <div class="mb-sm-7 mb-6">
+                        <p class="fs-sm-6 fs-7 text-grey-500 fw-normal">
+                          尺寸：單一尺寸
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- 金額 -->
+                <div
+                  class="d-flex gap-sm-4 gap-7 flex-sm-column flex-row-reverse justify-content-between"
+                >
+                  <!-- 金額 -->
+                  <div>
+                    <!-- 價格 -->
+                    <div class="mb-7">
+                      <p class="text-end">
+                        <span class="me-md-2 fs-sm-5 fs-8 fw-bold lh-md"
+                          >NT$1,280</span
+                        >
+                        <span
+                          class="fs-sm-6 fs-7 text-grey-500 fw-bold text-decoration-line-through"
+                          >NT$1,280</span
+                        >
+                      </p>
+                    </div>
+                    <!-- 省下 -->
+                    <div class="mb-7">
+                      <p
+                        class="fs-sm-6 fs-7 text-alert-warning-dark fw-normal text-end"
+                      >
+                        為您省下17%
+                      </p>
+                    </div>
+                    <!-- 商品狀態 -->
+                    <p class="fs-sm-6 fs-7 text-grey-500 fw-normal text-end">
+                      數量:1
+                    </p>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="p-md-4 p-7 d-flex gap-3 justify-content-between border-bottom border-blue-600 flex-sm-row flex-column"
+              >
+                <!-- 商品 -->
+                <div class="d-flex gap-sm-3 gap-2 align-items-center">
+                  <!-- 商品 -->
+                  <div class="d-flex gap-sm-4 gap-7">
+                    <!-- 圖片 -->
+                    <div>
+                      <img
+                        class="h-100 object-fit-cover rounded-3 mw-6"
+                        src="../assets/images/products/nylon booty band/nylon booty band.png"
+                        alt="商品"
+                        title="商品"
                       />
-                    </svg>
-                  </a>
-                </li>
-              </ul>
-            </nav>
+                    </div>
+                    <!-- 資訊 -->
+                    <div>
+                      <!-- 名稱 -->
+                      <div class="mb-sm-7 mb-6">
+                        <h2 class="fs-sm-5 fs-8 fw-bold">尼龍翹臀圈</h2>
+                      </div>
+                      <!-- 顏色 -->
+                      <div class="mb-sm-7 mb-6">
+                        <p class="fs-sm-6 fs-7 text-grey-500 fw-normal">
+                          顏色：彌豆紫
+                        </p>
+                      </div>
+                      <!-- 尺寸 -->
+                      <div class="mb-sm-7 mb-6">
+                        <p class="fs-sm-6 fs-7 text-grey-500 fw-normal">
+                          尺寸：中
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- 金額 -->
+                <div
+                  class="d-flex gap-sm-4 gap-7 flex-sm-column flex-row-reverse justify-content-between"
+                >
+                  <!-- 金額 -->
+                  <div>
+                    <!-- 價格 -->
+                    <div class="mb-7">
+                      <p class="text-end">
+                        <span class="me-md-2 fs-sm-5 fs-8 fw-bold lh-md"
+                          >NT$1,280</span
+                        >
+                        <span
+                          class="fs-sm-6 fs-7 text-grey-500 fw-bold text-decoration-line-through"
+                          >NT$1,280</span
+                        >
+                      </p>
+                    </div>
+                    <!-- 省下 -->
+                    <div class="mb-7">
+                      <p
+                        class="fs-sm-6 fs-7 text-alert-warning-dark fw-normal text-end"
+                      >
+                        為您省下17%
+                      </p>
+                    </div>
+                    <!-- 商品狀態 -->
+                    <p class="fs-sm-6 fs-7 text-grey-500 fw-normal text-end">
+                      數量:1
+                    </p>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="p-md-4 p-7 d-flex gap-3 justify-content-between border-bottom border-blue-600 flex-sm-row flex-column"
+              >
+                <!-- 商品 -->
+                <div class="d-flex gap-sm-3 gap-2 align-items-center">
+                  <!-- 商品 -->
+                  <div class="d-flex gap-sm-4 gap-7">
+                    <!-- 圖片 -->
+                    <div>
+                      <img
+                        class="h-100 object-fit-cover rounded-3 mw-6"
+                        src="../assets/images/products/massage ball/massage ball.png"
+                        alt="商品"
+                        title="商品"
+                      />
+                    </div>
+                    <!-- 資訊 -->
+                    <div>
+                      <!-- 名稱 -->
+                      <div class="mb-sm-7 mb-6">
+                        <h2 class="fs-sm-5 fs-8 fw-bold">筋膜球</h2>
+                      </div>
+                      <!-- 顏色 -->
+                      <div class="mb-sm-7 mb-6">
+                        <p class="fs-sm-6 fs-7 text-grey-500 fw-normal">
+                          顏色：炭治藍
+                        </p>
+                      </div>
+                      <!-- 尺寸 -->
+                      <div class="mb-sm-7 mb-6">
+                        <p class="fs-sm-6 fs-7 text-grey-500 fw-normal">
+                          尺寸：大
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- 金額 -->
+                <div
+                  class="d-flex gap-sm-4 gap-7 flex-sm-column flex-row-reverse justify-content-between"
+                >
+                  <!-- 金額 -->
+                  <div>
+                    <!-- 價格 -->
+                    <div class="mb-7">
+                      <p class="text-end">
+                        <span class="me-md-2 fs-sm-5 fs-8 fw-bold lh-md"
+                          >NT$1,280</span
+                        >
+                        <span
+                          class="fs-sm-6 fs-7 text-grey-500 fw-bold text-decoration-line-through"
+                          >NT$1,280</span
+                        >
+                      </p>
+                    </div>
+                    <!-- 省下 -->
+                    <div class="mb-7">
+                      <p
+                        class="fs-sm-6 fs-7 text-alert-warning-dark fw-normal text-end"
+                      >
+                        為您省下17%
+                      </p>
+                    </div>
+                    <!-- 商品狀態 -->
+                    <p class="fs-sm-6 fs-7 text-grey-500 fw-normal text-end">
+                      數量:1
+                    </p>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <!-- 總金額 -->
+          <div class="p-sm-4 p-7">
+            <div>
+              <p class="mb-7 d-flex justify-content-between">
+                <span class="fs-8 text-grey-500"
+                  >商品金額 (<span class="text-primary-500 fw-normal"> 3 </span
+                  >件商品)</span
+                >
+                <span class="fs-5 fw-bold lh-md">NT$2,722</span>
+              </p>
+              <p class="d-flex justify-content-between">
+                <span class="fs-8 text-grey-500 fw-normal">宅配運費</span>
+                <span class="fs-8 text-alert-warning-normal fw-bold">免運</span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- 免配送商品 -->
+        <div class="mb-sm-9 mb-4 border border-secondary-600 rounded-6">
+          <!-- 標題 -->
+          <div
+            class="py-sm-4 py-7 bg-blue-700 rounded-top-start-6 rounded-top-end-6"
+          >
+            <h2 class="fs-9 fw-bold lh-base text-center">須配送商品</h2>
+          </div>
+          <!-- 商品列表 -->
+          <div>
+            <ul class="list-unstyled">
+              <li
+                class="p-md-4 p-7 d-flex gap-3 justify-content-between border-bottom border-blue-600 flex-sm-row flex-column"
+              >
+                <!-- 商品 -->
+                <div class="d-flex gap-sm-3 gap-2 align-items-center">
+                  <!-- 商品 -->
+                  <div class="d-flex gap-sm-4 gap-7">
+                    <!-- 圖片 -->
+                    <div>
+                      <img
+                        class="h-100 object-fit-cover rounded-3 mw-6"
+                        src="../assets/images/lesson-3.png"
+                        alt="課程"
+                        title="課程"
+                      />
+                    </div>
+                    <!-- 資訊 -->
+                    <div>
+                      <!-- 名稱 -->
+                      <div class="mb-sm-7 mb-6">
+                        <h2 class="fs-sm-5 fs-8 fw-bold">戰鬥有氧</h2>
+                      </div>
+                      <!-- 櫃檯申辦提醒 -->
+                      <div class="mb-sm-7 mb-6">
+                        <p class="fs-sm-6 fs-7 text-secondary-400 fw-normal">
+                          請至實體門市櫃台出示訂單編號，並辦理相關手續
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- 金額 -->
+                <div
+                  class="d-flex gap-sm-4 gap-7 flex-sm-column flex-row-reverse justify-content-between"
+                >
+                  <!-- 金額 -->
+                  <div>
+                    <!-- 價格 -->
+                    <div class="mb-7">
+                      <p class="text-end">
+                        <span class="me-md-2 fs-sm-5 fs-8 fw-bold lh-md"
+                          >NT$1,280</span
+                        >
+                        <span
+                          class="fs-sm-6 fs-7 text-grey-500 fw-bold text-decoration-line-through"
+                          >NT$1,280</span
+                        >
+                      </p>
+                    </div>
+                    <!-- 省下 -->
+                    <div class="mb-7">
+                      <p
+                        class="fs-sm-6 fs-7 text-alert-warning-dark fw-normal text-end"
+                      >
+                        為您省下17%
+                      </p>
+                    </div>
+                    <!-- 商品狀態 -->
+                    <p class="fs-sm-6 fs-7 text-grey-500 fw-normal text-end">
+                      數量:1
+                    </p>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="p-md-4 p-7 d-flex gap-3 justify-content-between border-bottom border-blue-600 flex-sm-row flex-column"
+              >
+                <!-- 商品 -->
+                <div class="d-flex gap-sm-3 gap-2 align-items-center">
+                  <!-- 商品 -->
+                  <div class="d-flex gap-sm-4 gap-7">
+                    <!-- 圖片 -->
+                    <div>
+                      <img
+                        class="h-100 object-fit-cover rounded-3 mw-6"
+                        src="../assets/images/lesson-2.png"
+                        alt="課程"
+                        title="課程"
+                      />
+                    </div>
+                    <!-- 資訊 -->
+                    <div>
+                      <!-- 名稱 -->
+                      <div class="mb-sm-7 mb-6">
+                        <h2 class="fs-sm-5 fs-8 fw-bold">混合有氧</h2>
+                      </div>
+                      <!-- 櫃檯申辦提醒 -->
+                      <div class="mb-sm-7 mb-6">
+                        <p class="fs-sm-6 fs-7 text-secondary-400 fw-normal">
+                          請至實體門市櫃台出示訂單編號，並辦理相關手續
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- 金額 -->
+                <div
+                  class="d-flex gap-sm-4 gap-7 flex-sm-column flex-row-reverse justify-content-between"
+                >
+                  <!-- 金額 -->
+                  <div>
+                    <!-- 價格 -->
+                    <div class="mb-7">
+                      <p class="text-end">
+                        <span class="me-md-2 fs-sm-5 fs-8 fw-bold lh-md"
+                          >NT$1,280</span
+                        >
+                        <span
+                          class="fs-sm-6 fs-7 text-grey-500 fw-bold text-decoration-line-through"
+                          >NT$1,280</span
+                        >
+                      </p>
+                    </div>
+                    <!-- 省下 -->
+                    <div class="mb-7">
+                      <p
+                        class="fs-sm-6 fs-7 text-alert-warning-dark fw-normal text-end"
+                      >
+                        為您省下17%
+                      </p>
+                    </div>
+                    <!-- 商品狀態 -->
+                    <p class="fs-sm-6 fs-7 text-grey-500 fw-normal text-end">
+                      數量:1
+                    </p>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <!-- 總金額 -->
+          <div class="p-sm-4 p-7">
+            <div>
+              <p class="mb-7 d-flex justify-content-between">
+                <span class="fs-8 text-grey-500"
+                  >商品金額 (<span class="text-primary-500 fw-normal"> 3 </span
+                  >件商品)</span
+                >
+                <span class="fs-5 fw-bold lh-md">NT$2,722</span>
+              </p>
+              <p class="d-flex justify-content-between">
+                <span class="fs-8 text-grey-500 fw-normal">宅配運費</span>
+                <span class="fs-8 text-alert-warning-normal fw-bold">免運</span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- 總金額 -->
+        <div class="mb-sm-9 mb-4 border border-secondary-600 rounded-6">
+          <!-- 標題 -->
+          <div
+            class="py-sm-4 py-7 bg-blue-700 rounded-top-start-6 rounded-top-end-6"
+          >
+            <h2 class="fs-9 fw-bold lh-base text-center">訂單金額總計</h2>
+          </div>
+          <!-- 內容 -->
+          <div class="p-3">
+            <!-- 總金額 -->
+            <div class="d-flex flex-column align-items-end">
+              <div class="d-flex flex-column gap-7">
+                <!-- 商品金額 -->
+                <p class="d-flex justify-content-between flex-row gap-7">
+                  <span class="fs-6 fw-normal">商品金額:</span>
+                  <span class="fs-6 fw-bold">NT$4,320</span>
+                </p>
+                <!-- 優惠券折抵 -->
+                <p class="d-flex justify-content-between flex-row gap-7">
+                  <span class="fs-6 fw-normal">優惠券折抵:</span>
+                  <span class="fs-6 text-alert-warning-dark fw-bold text-nowrap"
+                    >-NT$100</span
+                  >
+                </p>
+                <!-- 運費 -->
+                <p class="d-flex justify-content-between flex-row gap-7">
+                  <span class="fs-6 fw-normal">運費:</span>
+                  <span class="fs-6 fw-bold">NT$0</span>
+                </p>
+                <!-- 商品總金額 -->
+                <p class="d-flex justify-content-between flex-row gap-7">
+                  <span class="fs-6 fw-normal">結帳總金額:</span>
+                  <span class="fs-6 text-primary-400 fw-bold">NT$4,220</span>
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
