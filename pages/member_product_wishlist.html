@@ -81,7 +81,7 @@
                           <ul class="list-unstyled">
                             <li>
                               <a
-                                class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start hover-2 active-1"
+                                class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start hover-2"
                               >
                                 所有優惠券
                               </a>
@@ -132,7 +132,7 @@
                           <ul class="list-unstyled">
                             <li>
                               <a
-                                class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start hover-2"
+                                class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start hover-2 active-1"
                               >
                                 商品收藏
                               </a>
@@ -193,17 +193,17 @@
               </div>
             </nav>
           </div>
-          <!-- 優惠券列表 -->
+          <!-- 商品收藏列表 -->
           <div class="col">
-            <!-- 優惠券標題 -->
+            <!-- 商品收藏標題 -->
             <div class="mb-4">
-              <h2 class="fs-2 fw-bold lh-md">優惠券</h2>
+              <h2 class="fs-2 fw-bold lh-md">收藏清單-商品收藏</h2>
             </div>
             <!-- 共有 -->
             <div class="mb-4 d-flex justify-content-between align-items-center">
               <!-- 標題 -->
               <p class="fs-sm-8 fs-7 fw-bold">
-                共有<span class="px-2 fs-9 fw-bold"> 65 </span>張
+                共有<span class="px-2 fs-9 fw-bold"> 65 </span>筆
               </p>
               <!-- 下拉選單 -->
               <div class="dropdown d-md-none">
@@ -213,7 +213,7 @@
                   data-bs-toggle="dropdown"
                   aria-expanded="false"
                 >
-                  <span>所有優惠券</span>
+                  <span>收藏清單</span>
                   <span>
                     <svg
                       width="24"
@@ -232,18 +232,679 @@
                 </button>
                 <ul class="dropdown-menu">
                   <li>
-                    <a class="dropdown-item fs-sm-6 fs-7">所有優惠券</a>
+                    <a class="dropdown-item fs-sm-6 fs-7">商品收藏</a>
                   </li>
                   <li>
-                    <a class="dropdown-item fs-sm-6 fs-7" href="#">可使用</a>
-                  </li>
-                  <li>
-                    <a class="dropdown-item fs-sm-6 fs-7" href="#">已失效</a>
+                    <a class="dropdown-item fs-sm-6 fs-7" href="#">文章收藏</a>
                   </li>
                 </ul>
               </div>
             </div>
-
+            <!-- 收藏卡片 -->
+            <div>
+              <ul
+                class="list-unstyled row row-cols-lg-3 row-cols-2 g-md-4 g-7 mb-sm-3 mb-2"
+              >
+                <li class="col">
+                  <a href="#">
+                    <div class="card position-relative rounded-3 border-0">
+                      <!-- 標籤、收藏 -->
+                      <div>
+                        <!-- 標籤 -->
+                        <div
+                          class="position-absolute top-sm-1 start-sm-1 top-2 start-2"
+                        >
+                          <span
+                            class="badge bg-alert-danger-normal fs-sm-8 fs-7 px-sm-7 px-2"
+                            >熱銷</span
+                          >
+                          <span
+                            class="badge text-blue-900 bg-primary-400 fs-sm-8 fs-7 px-sm-7 px-2"
+                            >最新上市</span
+                          >
+                        </div>
+                        <!-- 收藏 -->
+                        <div>
+                          <span
+                            class="p-2 rounded-top-start-0 rounded-top-end-3 rounded-bottom-start-3 rounded-bottom-end-0 bg-grey-900 bg-opacity-25 backdrop-filter-30 position-absolute top-0 end-0 hover-3"
+                          >
+                            <svg
+                              class="empty-favorite"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M6.19094 21.8547C5.6948 22.2117 5.00293 21.8571 5.00293 21.2459V6.25C5.00293 4.45507 6.458 3 8.25293 3H15.7513C17.5462 3 19.0013 4.45507 19.0013 6.25V21.2459C19.0013 21.8571 18.3094 22.2117 17.8133 21.8547L12.0021 17.6738L6.19094 21.8547ZM17.5013 6.25C17.5013 5.2835 16.7178 4.5 15.7513 4.5H8.25293C7.28643 4.5 6.50293 5.2835 6.50293 6.25V19.7824L11.5641 16.141C11.8258 15.9528 12.1785 15.9528 12.4401 16.141L17.5013 19.7824V6.25Z"
+                                fill="#E1FF00"
+                                stroke-width="0.5"
+                                stroke="#E1FF00"
+                              />
+                            </svg>
+                            <svg
+                              class="solid-favorite"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M15.751 2.5C17.822 2.5 19.501 4.17892 19.501 6.25V21.2461C19.5008 22.2645 18.3483 22.8555 17.5215 22.2607L12.002 18.29L6.4834 22.2607C5.6565 22.8557 4.50308 22.2646 4.50293 21.2461V6.25C4.50293 4.17893 6.18186 2.5 8.25293 2.5H15.751Z"
+                                fill="#E1FF00"
+                              />
+                            </svg>
+                          </span>
+                        </div>
+                        <!-- 圖片 -->
+                        <img
+                          src="../assets/images/lesson-4.png"
+                          class="card-img-top rounded-top-start-3 rounded-top-end-3"
+                          alt="深蹲護膝"
+                          title="深蹲護膝"
+                        />
+                      </div>
+                      <!-- 名稱、價格、折扣 -->
+                      <div class="card-body p-sm-3 p-2 bg-blue-600">
+                        <div class="card-text mb-2">
+                          <div class="mb-sm-2 mb-1">
+                            <p class="fs-sm-5 fs-8 text-text-primay fw-bold">
+                              深蹲護膝
+                            </p>
+                          </div>
+                          <div class="d-flex justify-content-between">
+                            <p class="fs-sm-6 fs-8 text-text-primay fw-bold">
+                              <span class="me-1">$799</span>
+                              <span
+                                class="fs-8 text-grey-500 text-decoration-line-through"
+                                >$1,099</span
+                              >
+                            </p>
+                            <span
+                              class="badge px-sm-7 px-2 fs-sm-8 fs-7 text-alert-warning-normal bg-transparent border border-alert-warning-normal"
+                              >68 折</span
+                            >
+                          </div>
+                        </div>
+                        <!-- CTA -->
+                        <button
+                          type="button"
+                          class="btn btn-primary-400-custom w-100"
+                        >
+                          立即購物
+                        </button>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+                <li class="col">
+                  <a href="#">
+                    <div class="card position-relative rounded-3 border-0">
+                      <!-- 標籤、收藏 -->
+                      <div>
+                        <!-- 標籤 -->
+                        <div
+                          class="position-absolute top-sm-1 start-sm-1 top-2 start-2"
+                        >
+                          <span
+                            class="badge bg-alert-danger-normal fs-sm-8 fs-7 px-sm-7 px-2"
+                            >熱銷</span
+                          >
+                          <span
+                            class="badge text-blue-900 bg-primary-400 fs-sm-8 fs-7 px-sm-7 px-2"
+                            >最新上市</span
+                          >
+                        </div>
+                        <!-- 收藏 -->
+                        <div>
+                          <span
+                            class="p-2 rounded-top-start-0 rounded-top-end-3 rounded-bottom-start-3 rounded-bottom-end-0 bg-grey-900 bg-opacity-25 backdrop-filter-30 position-absolute top-0 end-0 hover-3"
+                          >
+                            <svg
+                              class="empty-favorite"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M6.19094 21.8547C5.6948 22.2117 5.00293 21.8571 5.00293 21.2459V6.25C5.00293 4.45507 6.458 3 8.25293 3H15.7513C17.5462 3 19.0013 4.45507 19.0013 6.25V21.2459C19.0013 21.8571 18.3094 22.2117 17.8133 21.8547L12.0021 17.6738L6.19094 21.8547ZM17.5013 6.25C17.5013 5.2835 16.7178 4.5 15.7513 4.5H8.25293C7.28643 4.5 6.50293 5.2835 6.50293 6.25V19.7824L11.5641 16.141C11.8258 15.9528 12.1785 15.9528 12.4401 16.141L17.5013 19.7824V6.25Z"
+                                fill="#E1FF00"
+                                stroke-width="0.5"
+                                stroke="#E1FF00"
+                              />
+                            </svg>
+                            <svg
+                              class="solid-favorite"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M15.751 2.5C17.822 2.5 19.501 4.17892 19.501 6.25V21.2461C19.5008 22.2645 18.3483 22.8555 17.5215 22.2607L12.002 18.29L6.4834 22.2607C5.6565 22.8557 4.50308 22.2646 4.50293 21.2461V6.25C4.50293 4.17893 6.18186 2.5 8.25293 2.5H15.751Z"
+                                fill="#E1FF00"
+                              />
+                            </svg>
+                          </span>
+                        </div>
+                        <!-- 圖片 -->
+                        <img
+                          src="../assets/images/lesson-4.png"
+                          class="card-img-top rounded-top-start-3 rounded-top-end-3"
+                          alt="深蹲護膝"
+                          title="深蹲護膝"
+                        />
+                      </div>
+                      <!-- 名稱、價格、折扣 -->
+                      <div class="card-body p-sm-3 p-2 bg-blue-600">
+                        <div class="card-text mb-2">
+                          <div class="mb-sm-2 mb-1">
+                            <p class="fs-sm-5 fs-8 text-text-primay fw-bold">
+                              深蹲護膝
+                            </p>
+                          </div>
+                          <div class="d-flex justify-content-between">
+                            <p class="fs-sm-6 fs-8 text-text-primay fw-bold">
+                              <span class="me-1">$799</span>
+                              <span
+                                class="fs-8 text-grey-500 text-decoration-line-through"
+                                >$1,099</span
+                              >
+                            </p>
+                            <span
+                              class="badge px-sm-7 px-2 fs-sm-8 fs-7 text-alert-warning-normal bg-transparent border border-alert-warning-normal"
+                              >68 折</span
+                            >
+                          </div>
+                        </div>
+                        <!-- CTA -->
+                        <button
+                          type="button"
+                          class="btn btn-primary-400-custom w-100"
+                        >
+                          立即購物
+                        </button>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+                <li class="col">
+                  <a href="#">
+                    <div class="card position-relative rounded-3 border-0">
+                      <!-- 標籤、收藏 -->
+                      <div>
+                        <!-- 標籤 -->
+                        <div
+                          class="position-absolute top-sm-1 start-sm-1 top-2 start-2"
+                        >
+                          <span
+                            class="badge bg-alert-danger-normal fs-sm-8 fs-7 px-sm-7 px-2"
+                            >熱銷</span
+                          >
+                          <span
+                            class="badge text-blue-900 bg-primary-400 fs-sm-8 fs-7 px-sm-7 px-2"
+                            >最新上市</span
+                          >
+                        </div>
+                        <!-- 收藏 -->
+                        <div>
+                          <span
+                            class="p-2 rounded-top-start-0 rounded-top-end-3 rounded-bottom-start-3 rounded-bottom-end-0 bg-grey-900 bg-opacity-25 backdrop-filter-30 position-absolute top-0 end-0 hover-3"
+                          >
+                            <svg
+                              class="empty-favorite"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M6.19094 21.8547C5.6948 22.2117 5.00293 21.8571 5.00293 21.2459V6.25C5.00293 4.45507 6.458 3 8.25293 3H15.7513C17.5462 3 19.0013 4.45507 19.0013 6.25V21.2459C19.0013 21.8571 18.3094 22.2117 17.8133 21.8547L12.0021 17.6738L6.19094 21.8547ZM17.5013 6.25C17.5013 5.2835 16.7178 4.5 15.7513 4.5H8.25293C7.28643 4.5 6.50293 5.2835 6.50293 6.25V19.7824L11.5641 16.141C11.8258 15.9528 12.1785 15.9528 12.4401 16.141L17.5013 19.7824V6.25Z"
+                                fill="#E1FF00"
+                                stroke-width="0.5"
+                                stroke="#E1FF00"
+                              />
+                            </svg>
+                            <svg
+                              class="solid-favorite"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M15.751 2.5C17.822 2.5 19.501 4.17892 19.501 6.25V21.2461C19.5008 22.2645 18.3483 22.8555 17.5215 22.2607L12.002 18.29L6.4834 22.2607C5.6565 22.8557 4.50308 22.2646 4.50293 21.2461V6.25C4.50293 4.17893 6.18186 2.5 8.25293 2.5H15.751Z"
+                                fill="#E1FF00"
+                              />
+                            </svg>
+                          </span>
+                        </div>
+                        <!-- 圖片 -->
+                        <img
+                          src="../assets/images/lesson-4.png"
+                          class="card-img-top rounded-top-start-3 rounded-top-end-3"
+                          alt="深蹲護膝"
+                          title="深蹲護膝"
+                        />
+                      </div>
+                      <!-- 名稱、價格、折扣 -->
+                      <div class="card-body p-sm-3 p-2 bg-blue-600">
+                        <div class="card-text mb-2">
+                          <div class="mb-sm-2 mb-1">
+                            <p class="fs-sm-5 fs-8 text-text-primay fw-bold">
+                              深蹲護膝
+                            </p>
+                          </div>
+                          <div class="d-flex justify-content-between">
+                            <p class="fs-sm-6 fs-8 text-text-primay fw-bold">
+                              <span class="me-1">$799</span>
+                              <span
+                                class="fs-8 text-grey-500 text-decoration-line-through"
+                                >$1,099</span
+                              >
+                            </p>
+                            <span
+                              class="badge px-sm-7 px-2 fs-sm-8 fs-7 text-alert-warning-normal bg-transparent border border-alert-warning-normal"
+                              >68 折</span
+                            >
+                          </div>
+                        </div>
+                        <!-- CTA -->
+                        <button
+                          type="button"
+                          class="btn btn-primary-400-custom w-100"
+                        >
+                          立即購物
+                        </button>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+                <li class="col">
+                  <a href="#">
+                    <div class="card position-relative rounded-3 border-0">
+                      <!-- 標籤、收藏 -->
+                      <div>
+                        <!-- 標籤 -->
+                        <div
+                          class="position-absolute top-sm-1 start-sm-1 top-2 start-2"
+                        >
+                          <span
+                            class="badge bg-alert-danger-normal fs-sm-8 fs-7 px-sm-7 px-2"
+                            >熱銷</span
+                          >
+                          <span
+                            class="badge text-blue-900 bg-primary-400 fs-sm-8 fs-7 px-sm-7 px-2"
+                            >最新上市</span
+                          >
+                        </div>
+                        <!-- 收藏 -->
+                        <div>
+                          <span
+                            class="p-2 rounded-top-start-0 rounded-top-end-3 rounded-bottom-start-3 rounded-bottom-end-0 bg-grey-900 bg-opacity-25 backdrop-filter-30 position-absolute top-0 end-0 hover-3"
+                          >
+                            <svg
+                              class="empty-favorite"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M6.19094 21.8547C5.6948 22.2117 5.00293 21.8571 5.00293 21.2459V6.25C5.00293 4.45507 6.458 3 8.25293 3H15.7513C17.5462 3 19.0013 4.45507 19.0013 6.25V21.2459C19.0013 21.8571 18.3094 22.2117 17.8133 21.8547L12.0021 17.6738L6.19094 21.8547ZM17.5013 6.25C17.5013 5.2835 16.7178 4.5 15.7513 4.5H8.25293C7.28643 4.5 6.50293 5.2835 6.50293 6.25V19.7824L11.5641 16.141C11.8258 15.9528 12.1785 15.9528 12.4401 16.141L17.5013 19.7824V6.25Z"
+                                fill="#E1FF00"
+                                stroke-width="0.5"
+                                stroke="#E1FF00"
+                              />
+                            </svg>
+                            <svg
+                              class="solid-favorite"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M15.751 2.5C17.822 2.5 19.501 4.17892 19.501 6.25V21.2461C19.5008 22.2645 18.3483 22.8555 17.5215 22.2607L12.002 18.29L6.4834 22.2607C5.6565 22.8557 4.50308 22.2646 4.50293 21.2461V6.25C4.50293 4.17893 6.18186 2.5 8.25293 2.5H15.751Z"
+                                fill="#E1FF00"
+                              />
+                            </svg>
+                          </span>
+                        </div>
+                        <!-- 圖片 -->
+                        <img
+                          src="../assets/images/lesson-4.png"
+                          class="card-img-top rounded-top-start-3 rounded-top-end-3"
+                          alt="深蹲護膝"
+                          title="深蹲護膝"
+                        />
+                      </div>
+                      <!-- 名稱、價格、折扣 -->
+                      <div class="card-body p-sm-3 p-2 bg-blue-600">
+                        <div class="card-text mb-2">
+                          <div class="mb-sm-2 mb-1">
+                            <p class="fs-sm-5 fs-8 text-text-primay fw-bold">
+                              深蹲護膝
+                            </p>
+                          </div>
+                          <div class="d-flex justify-content-between">
+                            <p class="fs-sm-6 fs-8 text-text-primay fw-bold">
+                              <span class="me-1">$799</span>
+                              <span
+                                class="fs-8 text-grey-500 text-decoration-line-through"
+                                >$1,099</span
+                              >
+                            </p>
+                            <span
+                              class="badge px-sm-7 px-2 fs-sm-8 fs-7 text-alert-warning-normal bg-transparent border border-alert-warning-normal"
+                              >68 折</span
+                            >
+                          </div>
+                        </div>
+                        <!-- CTA -->
+                        <button
+                          type="button"
+                          class="btn btn-primary-400-custom w-100"
+                        >
+                          立即購物
+                        </button>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+                <li class="col">
+                  <a href="#">
+                    <div class="card position-relative rounded-3 border-0">
+                      <!-- 標籤、收藏 -->
+                      <div>
+                        <!-- 標籤 -->
+                        <div
+                          class="position-absolute top-sm-1 start-sm-1 top-2 start-2"
+                        >
+                          <span
+                            class="badge bg-alert-danger-normal fs-sm-8 fs-7 px-sm-7 px-2"
+                            >熱銷</span
+                          >
+                          <span
+                            class="badge text-blue-900 bg-primary-400 fs-sm-8 fs-7 px-sm-7 px-2"
+                            >最新上市</span
+                          >
+                        </div>
+                        <!-- 收藏 -->
+                        <div>
+                          <span
+                            class="p-2 rounded-top-start-0 rounded-top-end-3 rounded-bottom-start-3 rounded-bottom-end-0 bg-grey-900 bg-opacity-25 backdrop-filter-30 position-absolute top-0 end-0 hover-3"
+                          >
+                            <svg
+                              class="empty-favorite"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M6.19094 21.8547C5.6948 22.2117 5.00293 21.8571 5.00293 21.2459V6.25C5.00293 4.45507 6.458 3 8.25293 3H15.7513C17.5462 3 19.0013 4.45507 19.0013 6.25V21.2459C19.0013 21.8571 18.3094 22.2117 17.8133 21.8547L12.0021 17.6738L6.19094 21.8547ZM17.5013 6.25C17.5013 5.2835 16.7178 4.5 15.7513 4.5H8.25293C7.28643 4.5 6.50293 5.2835 6.50293 6.25V19.7824L11.5641 16.141C11.8258 15.9528 12.1785 15.9528 12.4401 16.141L17.5013 19.7824V6.25Z"
+                                fill="#E1FF00"
+                                stroke-width="0.5"
+                                stroke="#E1FF00"
+                              />
+                            </svg>
+                            <svg
+                              class="solid-favorite"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M15.751 2.5C17.822 2.5 19.501 4.17892 19.501 6.25V21.2461C19.5008 22.2645 18.3483 22.8555 17.5215 22.2607L12.002 18.29L6.4834 22.2607C5.6565 22.8557 4.50308 22.2646 4.50293 21.2461V6.25C4.50293 4.17893 6.18186 2.5 8.25293 2.5H15.751Z"
+                                fill="#E1FF00"
+                              />
+                            </svg>
+                          </span>
+                        </div>
+                        <!-- 圖片 -->
+                        <img
+                          src="../assets/images/lesson-4.png"
+                          class="card-img-top rounded-top-start-3 rounded-top-end-3"
+                          alt="深蹲護膝"
+                          title="深蹲護膝"
+                        />
+                      </div>
+                      <!-- 名稱、價格、折扣 -->
+                      <div class="card-body p-sm-3 p-2 bg-blue-600">
+                        <div class="card-text mb-2">
+                          <div class="mb-sm-2 mb-1">
+                            <p class="fs-sm-5 fs-8 text-text-primay fw-bold">
+                              深蹲護膝
+                            </p>
+                          </div>
+                          <div class="d-flex justify-content-between">
+                            <p class="fs-sm-6 fs-8 text-text-primay fw-bold">
+                              <span class="me-1">$799</span>
+                              <span
+                                class="fs-8 text-grey-500 text-decoration-line-through"
+                                >$1,099</span
+                              >
+                            </p>
+                            <span
+                              class="badge px-sm-7 px-2 fs-sm-8 fs-7 text-alert-warning-normal bg-transparent border border-alert-warning-normal"
+                              >68 折</span
+                            >
+                          </div>
+                        </div>
+                        <!-- CTA -->
+                        <button
+                          type="button"
+                          class="btn btn-primary-400-custom w-100"
+                        >
+                          立即購物
+                        </button>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+                <li class="col">
+                  <a href="#">
+                    <div class="card position-relative rounded-3 border-0">
+                      <!-- 標籤、收藏 -->
+                      <div>
+                        <!-- 標籤 -->
+                        <div
+                          class="position-absolute top-sm-1 start-sm-1 top-2 start-2"
+                        >
+                          <span
+                            class="badge bg-alert-danger-normal fs-sm-8 fs-7 px-sm-7 px-2"
+                            >熱銷</span
+                          >
+                          <span
+                            class="badge text-blue-900 bg-primary-400 fs-sm-8 fs-7 px-sm-7 px-2"
+                            >最新上市</span
+                          >
+                        </div>
+                        <!-- 收藏 -->
+                        <div>
+                          <span
+                            class="p-2 rounded-top-start-0 rounded-top-end-3 rounded-bottom-start-3 rounded-bottom-end-0 bg-grey-900 bg-opacity-25 backdrop-filter-30 position-absolute top-0 end-0 hover-3"
+                          >
+                            <svg
+                              class="empty-favorite"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M6.19094 21.8547C5.6948 22.2117 5.00293 21.8571 5.00293 21.2459V6.25C5.00293 4.45507 6.458 3 8.25293 3H15.7513C17.5462 3 19.0013 4.45507 19.0013 6.25V21.2459C19.0013 21.8571 18.3094 22.2117 17.8133 21.8547L12.0021 17.6738L6.19094 21.8547ZM17.5013 6.25C17.5013 5.2835 16.7178 4.5 15.7513 4.5H8.25293C7.28643 4.5 6.50293 5.2835 6.50293 6.25V19.7824L11.5641 16.141C11.8258 15.9528 12.1785 15.9528 12.4401 16.141L17.5013 19.7824V6.25Z"
+                                fill="#E1FF00"
+                                stroke-width="0.5"
+                                stroke="#E1FF00"
+                              />
+                            </svg>
+                            <svg
+                              class="solid-favorite"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M15.751 2.5C17.822 2.5 19.501 4.17892 19.501 6.25V21.2461C19.5008 22.2645 18.3483 22.8555 17.5215 22.2607L12.002 18.29L6.4834 22.2607C5.6565 22.8557 4.50308 22.2646 4.50293 21.2461V6.25C4.50293 4.17893 6.18186 2.5 8.25293 2.5H15.751Z"
+                                fill="#E1FF00"
+                              />
+                            </svg>
+                          </span>
+                        </div>
+                        <!-- 圖片 -->
+                        <img
+                          src="../assets/images/lesson-4.png"
+                          class="card-img-top rounded-top-start-3 rounded-top-end-3"
+                          alt="深蹲護膝"
+                          title="深蹲護膝"
+                        />
+                      </div>
+                      <!-- 名稱、價格、折扣 -->
+                      <div class="card-body p-sm-3 p-2 bg-blue-600">
+                        <div class="card-text mb-2">
+                          <div class="mb-sm-2 mb-1">
+                            <p class="fs-sm-5 fs-8 text-text-primay fw-bold">
+                              深蹲護膝
+                            </p>
+                          </div>
+                          <div class="d-flex justify-content-between">
+                            <p class="fs-sm-6 fs-8 text-text-primay fw-bold">
+                              <span class="me-1">$799</span>
+                              <span
+                                class="fs-8 text-grey-500 text-decoration-line-through"
+                                >$1,099</span
+                              >
+                            </p>
+                            <span
+                              class="badge px-sm-7 px-2 fs-sm-8 fs-7 text-alert-warning-normal bg-transparent border border-alert-warning-normal"
+                              >68 折</span
+                            >
+                          </div>
+                        </div>
+                        <!-- CTA -->
+                        <button
+                          type="button"
+                          class="btn btn-primary-400-custom w-100"
+                        >
+                          立即購物
+                        </button>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+                <li class="col">
+                  <a href="#">
+                    <div class="card position-relative rounded-3 border-0">
+                      <!-- 標籤、收藏 -->
+                      <div>
+                        <!-- 標籤 -->
+                        <div
+                          class="position-absolute top-sm-1 start-sm-1 top-2 start-2"
+                        >
+                          <span
+                            class="badge bg-alert-danger-normal fs-sm-8 fs-7 px-sm-7 px-2"
+                            >熱銷</span
+                          >
+                          <span
+                            class="badge text-blue-900 bg-primary-400 fs-sm-8 fs-7 px-sm-7 px-2"
+                            >最新上市</span
+                          >
+                        </div>
+                        <!-- 收藏 -->
+                        <div>
+                          <span
+                            class="p-2 rounded-top-start-0 rounded-top-end-3 rounded-bottom-start-3 rounded-bottom-end-0 bg-grey-900 bg-opacity-25 backdrop-filter-30 position-absolute top-0 end-0 hover-3"
+                          >
+                            <svg
+                              class="empty-favorite"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M6.19094 21.8547C5.6948 22.2117 5.00293 21.8571 5.00293 21.2459V6.25C5.00293 4.45507 6.458 3 8.25293 3H15.7513C17.5462 3 19.0013 4.45507 19.0013 6.25V21.2459C19.0013 21.8571 18.3094 22.2117 17.8133 21.8547L12.0021 17.6738L6.19094 21.8547ZM17.5013 6.25C17.5013 5.2835 16.7178 4.5 15.7513 4.5H8.25293C7.28643 4.5 6.50293 5.2835 6.50293 6.25V19.7824L11.5641 16.141C11.8258 15.9528 12.1785 15.9528 12.4401 16.141L17.5013 19.7824V6.25Z"
+                                fill="#E1FF00"
+                                stroke-width="0.5"
+                                stroke="#E1FF00"
+                              />
+                            </svg>
+                            <svg
+                              class="solid-favorite"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M15.751 2.5C17.822 2.5 19.501 4.17892 19.501 6.25V21.2461C19.5008 22.2645 18.3483 22.8555 17.5215 22.2607L12.002 18.29L6.4834 22.2607C5.6565 22.8557 4.50308 22.2646 4.50293 21.2461V6.25C4.50293 4.17893 6.18186 2.5 8.25293 2.5H15.751Z"
+                                fill="#E1FF00"
+                              />
+                            </svg>
+                          </span>
+                        </div>
+                        <!-- 圖片 -->
+                        <img
+                          src="../assets/images/lesson-4.png"
+                          class="card-img-top rounded-top-start-3 rounded-top-end-3"
+                          alt="深蹲護膝"
+                          title="深蹲護膝"
+                        />
+                      </div>
+                      <!-- 名稱、價格、折扣 -->
+                      <div class="card-body p-sm-3 p-2 bg-blue-600">
+                        <div class="card-text mb-2">
+                          <div class="mb-sm-2 mb-1">
+                            <p class="fs-sm-5 fs-8 text-text-primay fw-bold">
+                              深蹲護膝
+                            </p>
+                          </div>
+                          <div class="d-flex justify-content-between">
+                            <p class="fs-sm-6 fs-8 text-text-primay fw-bold">
+                              <span class="me-1">$799</span>
+                              <span
+                                class="fs-8 text-grey-500 text-decoration-line-through"
+                                >$1,099</span
+                              >
+                            </p>
+                            <span
+                              class="badge px-sm-7 px-2 fs-sm-8 fs-7 text-alert-warning-normal bg-transparent border border-alert-warning-normal"
+                              >68 折</span
+                            >
+                          </div>
+                        </div>
+                        <!-- CTA -->
+                        <button
+                          type="button"
+                          class="btn btn-primary-400-custom w-100"
+                        >
+                          立即購物
+                        </button>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </div>
             <!-- 頁碼 -->
             <nav aria-label="Page navigation ">
               <ul
