@@ -14,7 +14,7 @@
         <div class="row flex-md-row flex-column">
           <!-- 選單 -->
           <div class="col-md-3 col">
-            <!-- 手風琴式選單(電腦版) -->
+            <!-- 手風琴式選單 -->
             <nav class="p-lg-4 p-3 d-md-block d-none bg-grey-0-o20 rounded-4">
               <!-- 會員 -->
               <div class="mb-4">
@@ -132,7 +132,7 @@
                           <ul class="list-unstyled">
                             <li>
                               <a
-                                class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start hover-2 active-1"
+                                class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start hover-2"
                               >
                                 商品收藏
                               </a>
@@ -153,7 +153,7 @@
                 <!-- 個人資料 -->
                 <li>
                   <a
-                    class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start border-bottom border-grey-0-o20 hover-2"
+                    class="py-3 px-7 fs-9 text-grey-200 fw-bold w-100 text-start border-bottom border-grey-0-o20 hover-2 active-1"
                     href="#"
                   >
                     個人資料
@@ -200,7 +200,65 @@
               <h2 class="fs-2 fw-bold lh-md">個人資料</h2>
             </div>
             <!-- 表單 -->
-            <div></div>
+            <div class="p-4 border border-secondary-600 rounded-6">
+              <form class="mw-4 mx-auto">
+                <!-- 姓名 -->
+                <div class="mb-3">
+                  <label for="name" class="form-label">姓名</label>
+                  <input
+                    type="text"
+                    class="form-control px-7"
+                    id="name"
+                    aria-describedby="name"
+                    placeholder="請輸入姓名"
+                  />
+                </div>
+                <!-- 信箱 -->
+                <div class="mb-3">
+                  <label for="email" class="form-label">信箱</label>
+                  <input
+                    type="email"
+                    class="form-control px-7"
+                    id="email"
+                    aria-describedby="email"
+                    value="xxx@gmail.com"
+                    disabled
+                  />
+                </div>
+                <!-- 聯絡電話 -->
+                <div class="mb-3">
+                  <label for="phone" class="form-label">電話</label>
+                  <input
+                    type="text"
+                    class="form-control px-7"
+                    id="phone"
+                    aria-describedby="phone"
+                    value="0900123456"
+                    disabled
+                  />
+                </div>
+                <!-- 地址 -->
+                <div class="mb-9">
+                  <label for="address" class="form-label">地址</label>
+                  <input
+                    type="text"
+                    class="form-control px-7"
+                    id="address"
+                    aria-describedby="address"
+                    placeholder="請輸入配送地址"
+                  />
+                </div>
+                <!-- CTA -->
+                <div class="d-flex justify-content-center align-items-center">
+                  <button
+                    type="submit"
+                    class="btn btn-lg btn-primary-400-custom w-auto"
+                  >
+                    儲存變更
+                  </button>
+                </div>
+              </form>
+            </div>
           </div>
         </div>
       </section>
