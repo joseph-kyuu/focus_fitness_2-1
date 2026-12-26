@@ -161,3 +161,11 @@ table tbody tr:hover {
 }
 
 // member_coupon
+
+.line-clamp-2 {
+  display: -webkit-box; // 啟用舊式 WebKit Box 排版模式
+  -webkit-box-orient: vertical; // 設定垂直排列方向
+  -webkit-line-clamp: 2; //限制最多顯示兩行
+  line-clamp: 2; //限制最多顯示兩行
+  overflow: hidden; // 隱藏超出範圍的內容
+}
