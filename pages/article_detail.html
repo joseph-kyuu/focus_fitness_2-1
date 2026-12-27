@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>文章內容</title>
+  </head>
+  <body>
+    <%- include('./layout/header'); -%>
+    <main class="pt-sm-26 pt-21">
+      <section class="container">
+        <!-- 麵包屑 -->
+        <div>
+          <nav aria-label="breadcrumb ">
+            <ol class="breadcrumb mb-sm-8 mb-7">
+              <li class="breadcrumb-item">
+                <a
+                  class="fs-sm-6 fs-7 text-grey-200 fw-bold hover-1"
+                  href="./index.html"
+                  >首頁</a
+                >
+              </li>
+              <li class="breadcrumb-item">
+                <a class="fs-sm-6 fs-7 text-grey-200 fw-bold hover-1" href="#"
+                  >知識專欄</a
+                >
+              </li>
+              <li class="breadcrumb-item">
+                <a
+                  class="fs-sm-6 fs-7 text-grey-200 fw-bold active-1 hover-1"
+                  href="#"
+                  >所有文章</a
+                >
+              </li>
+            </ol>
+          </nav>
+        </div>
+      </section>
+    </main>
+    <%- include('./layout/footer'); -%>
+    <script type="module" src="../main.js"></script>
+  </body>
+</html>
